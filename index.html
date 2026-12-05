@@ -1,591 +1,561 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Catastrophy - Modern Feline Care, Stories & Cat Gear</title>
-  <meta name="description" content="Discover actionable feline health guides, heartwarming cat stories, behavioral advice, and curated cat essentials on Catastrophy.">
-  <meta property="og:title" content="Catastrophy - Modern Feline Care, Stories & Cat Gear">
-  <meta property="og:description" content="Your daily companion for cat wellness, behavior enrichment, and trusted feline gear.">
+  <title>Catastrophy — Thoughtful, Research-Backed Gear Reviews for Indoor Cats</title>
+  <meta name="description" content="Independent, research-backed cat product reviews, comparisons, and practical indoor cat care guides across toys, scratchers, beds, fountains, and litter care.">
+  <link rel="canonical" href="https://catastrophy.protechsystems.lk/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#FAF6F0">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Catastrophy">
+  <meta property="og:title" content="Catastrophy — Thoughtful, Research-Backed Gear Reviews for Indoor Cats">
+  <meta property="og:description" content="Independent, research-backed cat product reviews, comparisons, and practical indoor cat care guides across toys, scratchers, beds, fountains, and litter care.">
   <meta property="og:url" content="https://catastrophy.protechsystems.lk/">
-  <meta property="og:image" content="https://images.pexels.com/photos/1741205/pexels-photo-1741205.jpeg?auto=compress&cs=tinysrgb&w=1200">
-  
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Catastrophy — Thoughtful, Research-Backed Gear Reviews for Indoor Cats">
+  <meta name="twitter:description" content="Independent, research-backed cat product reviews, comparisons, and practical indoor cat care guides across toys, scratchers, beds, fountains, and litter care.">
   <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            catAmber: {
-              50: '#fffbeb',
-              100: '#fef3c7',
-              500: '#f59e0b',
-              600: '#d97706',
-              700: '#b45309'
-            }
-          }
-        }
-      }
-    };
+    (function(){try{var t=localStorage.getItem("catastrophy_theme");if(t==="dark"||(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();
   </script>
-  <!-- Pre-render theme check to prevent flash on mobile & desktop -->
-  <script>
-    (function() {
-      const saved = localStorage.getItem('theme');
-      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-      if (saved === 'dark' || (!saved && prefersDark)) {
-        document.documentElement.classList.add('dark');
-      } else {
-        document.documentElement.classList.remove('dark');
-      }
-    })();
-  </script>
-
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4053455129940957" crossorigin="anonymous"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Federant&display=swap" rel="stylesheet">
-  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Catastrophy","url":"https://catastrophy.protechsystems.lk","logo":"https://catastrophy.protechsystems.lk/favicon.svg","sameAs":["https://facebook.com/755219111014730"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Catastrophy","url":"https://catastrophy.protechsystems.lk"}</script>
 </head>
-<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans flex flex-col min-h-screen transition-colors duration-200">
+<body class="">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Header -->
-  <header class="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 sticky top-0 z-50 transition-colors">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
-      
-      <!-- Brand Logo -->
-      <a href="/index.html" class="flex items-center gap-2.5 text-2xl font-black text-amber-600 dark:text-amber-500 tracking-tight group">
-        <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-amber-500 to-amber-600 text-white flex items-center justify-center shadow-md shadow-amber-500/20 group-hover:scale-105 transition transform">
-          <i class="fa-solid fa-cat text-xl"></i>
-        </div>
-        <span class="tracking-wider text-2xl font-bold" style="font-family: 'Federant', serif;">CATASTROPHY</span>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/">
+        <img class="brand-logo" src="/favicon.svg" alt="" width="38" height="38">
+        <span>Catastrophy</span>
       </a>
 
-      <!-- Navigation & Controls -->
-      <div class="flex items-center gap-4 sm:gap-6">
-        <nav class="hidden sm:flex items-center gap-6 text-sm font-semibold text-slate-700 dark:text-slate-200">
-          <a href="/index.html" class="text-amber-600 dark:text-amber-400 font-bold">Home</a>
-          <a href="/shop.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition flex items-center gap-1.5">
-            <i class="fa-solid fa-store text-amber-500 text-xs"></i> Cat Shop
-          </a>
-          <a href="/about.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">About</a>
-          <a href="/contact.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Contact</a>
-        </nav>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a class="nav-link" href="/" aria-current="page">Home</a><a class="nav-link" href="/shop.html">Shop</a><a class="nav-link" href="/guides/">Guides</a><a class="nav-link" href="/quiz.html">Product Finder</a><a class="nav-link" href="/about.html">About</a>
+      </nav>
 
-        <!-- Theme Toggle Button -->
-        <button id="theme-toggle" type="button" aria-label="Toggle Dark / Light Mode" 
-          class="w-10 h-10 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 hover:text-amber-600 dark:hover:text-amber-400 transition flex items-center justify-center shadow-sm" onclick="window.catastrophyToggleTheme && window.catastrophyToggleTheme()">
-          <i id="theme-toggle-dark-icon" class="fa-solid fa-moon text-sm hidden"></i>
-          <i id="theme-toggle-light-icon" class="fa-solid fa-sun text-sm hidden text-amber-400"></i>
+      <div class="header-actions">
+        <button id="open-search" type="button" class="icon-btn" aria-label="Search products and guides">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="sr-only">Search</span>
         </button>
-
-        <!-- Mobile Menu Quick Button -->
-        <a href="/shop.html" class="sm:hidden text-xs font-bold px-3 py-1.5 rounded-xl bg-amber-500 text-white flex items-center gap-1 shadow-sm">
-          <i class="fa-solid fa-store text-[10px]"></i> Shop
-        </a>
+        <button id="open-favorites" type="button" class="icon-btn" aria-label="Open saved favorites">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <span id="fav-count" class="badge-count" data-count="0" aria-live="polite">0</span>
+        </button>
+        <button id="theme-toggle" type="button" class="icon-btn" aria-pressed="false" aria-label="Switch to dark mode">
+          <svg data-icon-moon width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg data-icon-sun width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <button id="mobile-menu-toggle" type="button" class="icon-btn mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
       </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+        <a class="nav-link" href="/" aria-current="page">Home</a><a class="nav-link" href="/shop.html">Shop</a><a class="nav-link" href="/guides/">Guides</a><a class="nav-link" href="/quiz.html">Product Finder</a><a class="nav-link" href="/about.html">About</a>
+        <a class="nav-link" href="/contact.html">Contact</a>
+      </nav>
     </div>
   </header>
 
-  <!-- Top AdSense Banner (Desktop & Mobile) -->
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-4">
-    <div class="bg-white dark:bg-slate-900 border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-2xl py-3 px-4 text-center text-xs text-slate-400 dark:text-slate-500 font-medium">
-      <i class="fa-solid fa-rectangle-ad mr-1.5"></i> Advertisement Area (Google AdSense Responsive Unit)
+  <main id="main-content">
+    
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="pill pill-accent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg> Independent Research Reviews</span>
+        </div>
+        <h1>Calm, Honest Gear Reviews for Happier Indoor Cats.</h1>
+        <p class="hero-lead">No flashy gimmicks, no fragile gadgets, and no filler. We analyze thousands of long-term cat owner reviews, materials, and durability specs to highlight 20 low-risk essentials that earn their space in your home.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/shop.html">Browse All 20 Picks <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <a class="btn btn-secondary" href="/quiz.html">Take the 30-Second Cat Quiz</a>
+        </div>
+        <div class="trust-strip">
+          <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Research-based editorial process</span>
+          <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Zero food, meds or recalled items</span>
+          <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Clear pros, cons &amp; who should skip</span>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Catastrophy at a glance">
+        <span class="pill pill-primary">Curated &amp; Low-Risk</span>
+        <h2 style="margin-top:12px;font-size:1.45rem;">What Makes Our Shortlist Different</h2>
+        <p style="font-size:0.93rem;color:var(--ink-muted);">Every product featured on Catastrophy is chosen from proven, widely reviewed cat staples across 20 distinct brands—excluding ingestibles, veterinary meds, and failure-prone electronics.</p>
+        <div class="hero-stat-grid">
+          <div class="hero-stat"><span class="hero-stat-num">20</span><span class="hero-stat-label">Researched Essentials</span></div>
+          <div class="hero-stat"><span class="hero-stat-num">5</span><span class="hero-stat-label">Core Care Categories</span></div>
+          <div class="hero-stat"><span class="hero-stat-num">12</span><span class="hero-stat-label">In-Depth Care Guides</span></div>
+          <div class="hero-stat"><span class="hero-stat-num">100%</span><span class="hero-stat-label">Transparent Pros &amp; Cons</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <aside class="disclosure-bar" aria-label="Affiliate disclosure">
+  <div><strong>Reader Transparency:</strong> As an Amazon Associate I earn from qualifying purchases. We research owner reviews, materials, and specs independently.</div>
+  <a href="/disclaimer.html">Full disclosure</a>
+</aside>
+      <div class="section-head">
+        <div>
+          <h2>Explore by Category</h2>
+          <p class="section-sub">Four carefully vetted essentials in every everyday indoor cat category.</p>
+        </div>
+        <a class="btn btn-secondary btn-sm" href="/shop.html">View full directory</a>
+      </div>
+      <div class="grid-5">
+        
+          <a class="cat-tile" href="/shop.html?category=toys">
+            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 8.5c2 2 5 2 7 0"/><path d="M8.5 15.5c2-2 5-2 7 0"/><circle cx="12" cy="12" r="2"/></svg></span>
+            <span class="cat-tile-title">Toys</span>
+            <span class="cat-tile-count">4 reviewed picks</span>
+          </a>
+          <a class="cat-tile" href="/shop.html?category=scratchers">
+            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="4" width="6" height="14" rx="1"/><path d="M5 20h14"/><path d="M9 8h6"/><path d="M9 11.5h6"/><path d="M9 15h6"/></svg></span>
+            <span class="cat-tile-title">Scratchers &amp; Trees</span>
+            <span class="cat-tile-count">4 reviewed picks</span>
+          </a>
+          <a class="cat-tile" href="/shop.html?category=beds">
+            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14c0-4 3.5-7 9-7s9 3 9 7v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3Z"/><path d="M7 15c1.5-1.2 3.2-1.8 5-1.8s3.5.6 5 1.8"/></svg></span>
+            <span class="cat-tile-title">Beds &amp; Hammocks</span>
+            <span class="cat-tile-count">4 reviewed picks</span>
+          </a>
+          <a class="cat-tile" href="/shop.html?category=fountains">
+            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s4.5 5 4.5 8.5a4.5 4.5 0 0 1-9 0C7.5 8 12 3 12 3Z"/><path d="M4 18h16"/><path d="M6 21h12"/></svg></span>
+            <span class="cat-tile-title">Fountains &amp; Feeders</span>
+            <span class="cat-tile-count">4 reviewed picks</span>
+          </a>
+          <a class="cat-tile" href="/shop.html?category=grooming">
+            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="2"/><path d="M7 11v5"/><path d="M10.3 11v5"/><path d="M13.7 11v5"/><path d="M17 11v5"/><path d="M9 20h6"/></svg></span>
+            <span class="cat-tile-title">Grooming &amp; Litter Accessories</span>
+            <span class="cat-tile-count">4 reviewed picks</span>
+          </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tinted">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Category Top Picks</h2>
+          <p class="section-sub">One standout performer from each category based on durability, material hygiene, and long-term owner feedback.</p>
+        </div>
+        <a class="btn btn-primary btn-sm" href="/shop.html">Compare all 20 items</a>
+      </div>
+      <div class="grid-3">
+        <article class="card" data-product-card data-cat="toys" data-tier="budget" data-slug="catstages-tower-of-tracks" data-name="Catstages Tower of Tracks Interactive Cat Toy" data-index="0" data-search="Catstages Tower of Tracks Interactive Cat Toy Catstages Toys Budget-Friendly Indoor Cats Kittens Solo Play Multi-Cat Homes A remarkably simple three-tier ball track that keeps solo indoor cats batting and swatting for months with zero batteries or electronics to wear out.">
+  <div class="product-visual" data-cat="toys">
+  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B00DT2WL26 -->
+  <span class="pill pill-accent product-visual-badge">Top Pick</span>
+  <button type="button" class="fav-toggle" data-fav-slug="catstages-tower-of-tracks" data-fav-name="Catstages Tower of Tracks Interactive Cat Toy" aria-pressed="false" aria-label="Save Catstages Tower of Tracks Interactive Cat Toy to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
+  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 8.5c2 2 5 2 7 0"/><path d="M8.5 15.5c2-2 5-2 7 0"/><circle cx="12" cy="12" r="2"/></svg></div>
+  <span class="product-visual-brand">Catstages</span>
+  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Toys</span>
+</div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>Catstages</span>
+      <span class="pill pill-neutral">Budget-Friendly</span>
+    </div>
+    <h3 class="card-title"><a href="/products/catstages-tower-of-tracks.html">Catstages Tower of Tracks Interactive Cat Toy</a></h3>
+    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">A remarkably simple three-tier ball track that keeps solo indoor cats batting and swatting for months with zero batteries or electronics to wear out.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+      <span class="pill pill-neutral" style="font-size:0.7rem;">Indoor Cats</span><span class="pill pill-neutral" style="font-size:0.7rem;">Kittens</span>
+    </div>
+    <div class="card-footer">
+      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B00DT2WL26?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/catstages-tower-of-tracks.html">Read Full Review</a>
     </div>
   </div>
-
-  <!-- Hero Magazine Section (Fills Left & Right on Desktop) -->
-  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-      
-      <!-- Left Column: Featured Hero Banner (8 cols) -->
-      <div class="lg:col-span-8 flex">
-        <div class="relative w-full rounded-3xl overflow-hidden shadow-xl border border-slate-200/80 dark:border-slate-800 bg-slate-900 text-white min-h-[380px] sm:min-h-[460px] flex items-end group" id="hero-story-container">
-          <!-- Featured Image -->
-          <img id="hero-img" src="https://images.pexels.com/photos/1741205/pexels-photo-1741205.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Featured Story" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition duration-700">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
-          
-          <!-- Content Overlay -->
-          <div class="relative z-10 p-6 sm:p-10 max-w-3xl space-y-3.5">
-            <div class="flex items-center gap-3">
-              <span class="inline-block px-3 py-1 bg-amber-500 text-white text-xs font-black rounded-full uppercase tracking-wider shadow-sm">
-                <i class="fa-solid fa-star text-[10px] mr-1"></i> Featured Story
-              </span>
-              <span id="hero-date" class="text-xs text-slate-300 font-medium">Updated Today</span>
-            </div>
-
-            <h1 id="hero-title" class="text-2xl sm:text-4xl font-black leading-tight text-white drop-shadow">
-              Understanding Feline Hydration: Why Cats Need Running Water
-            </h1>
-
-            <p id="hero-excerpt" class="text-slate-200 text-sm sm:text-base line-clamp-2 leading-relaxed">
-              Many domestic cats suffer from chronic dehydration without their owners realizing it. Discover why running water activates your cat's natural instincts.
-            </p>
-
-            <div class="pt-2 flex flex-wrap items-center gap-4">
-              <a id="hero-link" href="/posts/understanding-feline-hydration-why-cats-need-running-water.html" class="inline-flex items-center gap-2 px-6 py-3 bg-amber-500 hover:bg-amber-600 text-white font-extrabold rounded-2xl transition duration-200 shadow-lg shadow-amber-500/25">
-                Read Full Story <i class="fa-solid fa-arrow-right text-xs"></i>
-              </a>
-              <span id="hero-time" class="text-xs text-slate-300 font-semibold"><i class="fa-regular fa-clock mr-1"></i> 4 min read</span>
-              <span class="text-xs text-slate-400 font-semibold">•</span>
-              <span id="hero-views" class="text-xs text-amber-300 font-semibold flex items-center gap-1"><i class="fa-regular fa-eye"></i> <span id="hero-views-count">1.4k</span> views</span>
-            </div>
-          </div>
-        </div>
+</article><article class="card" data-product-card data-cat="scratchers" data-tier="premium" data-slug="smartcat-ultimate-scratching-post" data-name="SmartCat Ultimate Scratching Post (32-Inch)" data-index="1" data-search="SmartCat Ultimate Scratching Post (32-Inch) SmartCat Scratchers &amp; Trees Premium Large Cats Full-Body Stretchers Furniture Protection Multi-Cat Homes The benchmark tall vertical scratching post: 32 inches of tightly woven fibrous sisal on a heavy 16x16-inch base that refuses to wobble under large cats.">
+  <div class="product-visual" data-cat="scratchers">
+  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B000634MH8 -->
+  <span class="pill pill-accent product-visual-badge">Top Pick</span>
+  <button type="button" class="fav-toggle" data-fav-slug="smartcat-ultimate-scratching-post" data-fav-name="SmartCat Ultimate Scratching Post (32-Inch)" aria-pressed="false" aria-label="Save SmartCat Ultimate Scratching Post (32-Inch) to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
+  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="4" width="6" height="14" rx="1"/><path d="M5 20h14"/><path d="M9 8h6"/><path d="M9 11.5h6"/><path d="M9 15h6"/></svg></div>
+  <span class="product-visual-brand">SmartCat</span>
+  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Scratchers &amp; Trees</span>
+</div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>SmartCat</span>
+      <span class="pill pill-neutral">Premium</span>
+    </div>
+    <h3 class="card-title"><a href="/products/smartcat-ultimate-scratching-post.html">SmartCat Ultimate Scratching Post (32-Inch)</a></h3>
+    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">The benchmark tall vertical scratching post: 32 inches of tightly woven fibrous sisal on a heavy 16x16-inch base that refuses to wobble under large cats.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+      <span class="pill pill-neutral" style="font-size:0.7rem;">Large Cats</span><span class="pill pill-neutral" style="font-size:0.7rem;">Full-Body Stretchers</span>
+    </div>
+    <div class="card-footer">
+      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B000634MH8?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/smartcat-ultimate-scratching-post.html">Read Full Review</a>
+    </div>
+  </div>
+</article><article class="card" data-product-card data-cat="beds" data-tier="mid" data-slug="kh-ez-mount-window-bed" data-name="K&amp;H Pet Products EZ Mount Window Bed" data-index="2" data-search="K&amp;H Pet Products EZ Mount Window Bed K&amp;H Pet Products Beds &amp; Hammocks Mid-Range Sunbathers Bird Watchers Small Apartments Large Cats The most trusted window-mounted cat hammock, engineered with heavy-duty suction cups, a rigid frame, and zero floor footprint for daily bird-watching.">
+  <div class="product-visual" data-cat="beds">
+  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B00YGZACQ2 -->
+  <span class="pill pill-accent product-visual-badge">Top Pick</span>
+  <button type="button" class="fav-toggle" data-fav-slug="kh-ez-mount-window-bed" data-fav-name="K&amp;H Pet Products EZ Mount Window Bed" aria-pressed="false" aria-label="Save K&amp;H Pet Products EZ Mount Window Bed to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
+  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14c0-4 3.5-7 9-7s9 3 9 7v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3Z"/><path d="M7 15c1.5-1.2 3.2-1.8 5-1.8s3.5.6 5 1.8"/></svg></div>
+  <span class="product-visual-brand">K&amp;H Pet Products</span>
+  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Beds &amp; Hammocks</span>
+</div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>K&amp;H Pet Products</span>
+      <span class="pill pill-neutral">Mid-Range</span>
+    </div>
+    <h3 class="card-title"><a href="/products/kh-ez-mount-window-bed.html">K&amp;H Pet Products EZ Mount Window Bed</a></h3>
+    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">The most trusted window-mounted cat hammock, engineered with heavy-duty suction cups, a rigid frame, and zero floor footprint for daily bird-watching.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+      <span class="pill pill-neutral" style="font-size:0.7rem;">Sunbathers</span><span class="pill pill-neutral" style="font-size:0.7rem;">Bird Watchers</span>
+    </div>
+    <div class="card-footer">
+      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B00YGZACQ2?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/kh-ez-mount-window-bed.html">Read Full Review</a>
+    </div>
+  </div>
+</article><article class="card" data-product-card data-cat="fountains" data-tier="mid" data-slug="veken-stainless-steel-cat-water-fountain" data-name="Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)" data-index="3" data-search="Veken Stainless Steel Cat Water Fountain (95oz / 2.8L) Veken Fountains &amp; Feeders Mid-Range Picky Drinkers Multi-Cat Homes Chin Acne Prevention Everyday Hydration A hygienic 304 stainless steel fountain with a generous 95oz reservoir, whisper-quiet low-voltage pump, and easy disassembly for weekly scrubbing.">
+  <div class="product-visual" data-cat="fountains">
+  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B0CK1MXC7J -->
+  <span class="pill pill-accent product-visual-badge">Top Pick</span>
+  <button type="button" class="fav-toggle" data-fav-slug="veken-stainless-steel-cat-water-fountain" data-fav-name="Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)" aria-pressed="false" aria-label="Save Veken Stainless Steel Cat Water Fountain (95oz / 2.8L) to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
+  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s4.5 5 4.5 8.5a4.5 4.5 0 0 1-9 0C7.5 8 12 3 12 3Z"/><path d="M4 18h16"/><path d="M6 21h12"/></svg></div>
+  <span class="product-visual-brand">Veken</span>
+  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Fountains &amp; Feeders</span>
+</div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>Veken</span>
+      <span class="pill pill-neutral">Mid-Range</span>
+    </div>
+    <h3 class="card-title"><a href="/products/veken-stainless-steel-cat-water-fountain.html">Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)</a></h3>
+    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">A hygienic 304 stainless steel fountain with a generous 95oz reservoir, whisper-quiet low-voltage pump, and easy disassembly for weekly scrubbing.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+      <span class="pill pill-neutral" style="font-size:0.7rem;">Picky Drinkers</span><span class="pill pill-neutral" style="font-size:0.7rem;">Multi-Cat Homes</span>
+    </div>
+    <div class="card-footer">
+      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B0CK1MXC7J?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/veken-stainless-steel-cat-water-fountain.html">Read Full Review</a>
+    </div>
+  </div>
+</article><article class="card" data-product-card data-cat="grooming" data-tier="mid" data-slug="chomchom-roller-pet-hair-remover" data-name="ChomChom Roller Pet Hair Remover" data-index="4" data-search="ChomChom Roller Pet Hair Remover ChomChom Grooming &amp; Litter Accessories Mid-Range Shedding Seasons Sofas &amp; Bedding Multi-Cat Homes Eco-Minded Owners A brilliantly engineered reusable furniture hair roller that lifts embedded cat fur off sofas, cat trees, and duvets without ever buying sticky tape refills.">
+  <div class="product-visual" data-cat="grooming">
+  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B00BAGTNAQ -->
+  <span class="pill pill-accent product-visual-badge">Top Pick</span>
+  <button type="button" class="fav-toggle" data-fav-slug="chomchom-roller-pet-hair-remover" data-fav-name="ChomChom Roller Pet Hair Remover" aria-pressed="false" aria-label="Save ChomChom Roller Pet Hair Remover to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
+  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="2"/><path d="M7 11v5"/><path d="M10.3 11v5"/><path d="M13.7 11v5"/><path d="M17 11v5"/><path d="M9 20h6"/></svg></div>
+  <span class="product-visual-brand">ChomChom</span>
+  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Grooming &amp; Litter Accessories</span>
+</div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span>ChomChom</span>
+      <span class="pill pill-neutral">Mid-Range</span>
+    </div>
+    <h3 class="card-title"><a href="/products/chomchom-roller-pet-hair-remover.html">ChomChom Roller Pet Hair Remover</a></h3>
+    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">A brilliantly engineered reusable furniture hair roller that lifts embedded cat fur off sofas, cat trees, and duvets without ever buying sticky tape refills.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+      <span class="pill pill-neutral" style="font-size:0.7rem;">Shedding Seasons</span><span class="pill pill-neutral" style="font-size:0.7rem;">Sofas &amp; Bedding</span>
+    </div>
+    <div class="card-footer">
+      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B00BAGTNAQ?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/chomchom-roller-pet-hair-remover.html">Read Full Review</a>
+    </div>
+  </div>
+</article>
       </div>
 
-      <!-- Right Column: Trending Top Reads Widget (4 cols - Fills Right Side!) -->
-      <div class="lg:col-span-4 flex flex-col justify-between space-y-4 bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm">
-        <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-          <h2 class="text-base font-black text-slate-900 dark:text-white uppercase tracking-wider flex items-center gap-2">
-            <i class="fa-solid fa-fire text-amber-500"></i> Trending Today
-          </h2>
-          <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-700 dark:text-amber-400">Top Reads</span>
-        </div>
-
-        <!-- Trending Items List -->
-        <div class="space-y-4 flex-grow flex flex-col justify-around" id="trending-list">
-          <!-- Populated dynamically via JS -->
-          <div class="animate-pulse space-y-3">
-            <div class="h-14 bg-slate-100 dark:bg-slate-800 rounded-xl"></div>
-            <div class="h-14 bg-slate-100 dark:bg-slate-800 rounded-xl"></div>
-            <div class="h-14 bg-slate-100 dark:bg-slate-800 rounded-xl"></div>
-          </div>
-        </div>
-
-        <!-- Quick Cat Shop Pill -->
-        <div class="pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs">
-          <span class="text-slate-500 dark:text-slate-400">Need cat gear?</span>
-          <a href="/shop.html" class="font-bold text-amber-600 dark:text-amber-400 hover:underline flex items-center gap-1">
-            Browse eBay Shop <i class="fa-solid fa-chevron-right text-[10px]"></i>
-          </a>
+      <div style="margin-top:36px;">
+        <h3>Quick Top-Pick Comparison</h3>
+        <div class="table-wrap" role="region" aria-label="Top picks comparison table" tabindex="0">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Product</th>
+                <th scope="col">Category</th>
+                <th scope="col">Best For</th>
+                <th scope="col">Tier</th>
+                <th scope="col">Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="/products/catstages-tower-of-tracks.html"><strong>Catstages Tower of Tracks Interactive Cat Toy</strong></a></td>
+                <td>Toys</td>
+                <td>Indoor Cats, Kittens</td>
+                <td><span class="pill pill-neutral">Budget-Friendly</span></td>
+                <td><a href="https://www.amazon.com/dp/B00DT2WL26?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
+              </tr><tr>
+                <td><a href="/products/smartcat-ultimate-scratching-post.html"><strong>SmartCat Ultimate Scratching Post (32-Inch)</strong></a></td>
+                <td>Scratchers &amp; Trees</td>
+                <td>Large Cats, Full-Body Stretchers</td>
+                <td><span class="pill pill-neutral">Premium</span></td>
+                <td><a href="https://www.amazon.com/dp/B000634MH8?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
+              </tr><tr>
+                <td><a href="/products/kh-ez-mount-window-bed.html"><strong>K&amp;H Pet Products EZ Mount Window Bed</strong></a></td>
+                <td>Beds &amp; Hammocks</td>
+                <td>Sunbathers, Bird Watchers</td>
+                <td><span class="pill pill-neutral">Mid-Range</span></td>
+                <td><a href="https://www.amazon.com/dp/B00YGZACQ2?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
+              </tr><tr>
+                <td><a href="/products/veken-stainless-steel-cat-water-fountain.html"><strong>Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)</strong></a></td>
+                <td>Fountains &amp; Feeders</td>
+                <td>Picky Drinkers, Multi-Cat Homes</td>
+                <td><span class="pill pill-neutral">Mid-Range</span></td>
+                <td><a href="https://www.amazon.com/dp/B0CK1MXC7J?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
+              </tr><tr>
+                <td><a href="/products/chomchom-roller-pet-hair-remover.html"><strong>ChomChom Roller Pet Hair Remover</strong></a></td>
+                <td>Grooming &amp; Litter Accessories</td>
+                <td>Shedding Seasons, Sofas &amp; Bedding</td>
+                <td><span class="pill pill-neutral">Mid-Range</span></td>
+                <td><a href="https://www.amazon.com/dp/B00BAGTNAQ?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
-
     </div>
   </section>
 
-  <!-- Category Pills Strip -->
-  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
-    <div class="flex items-center gap-3 overflow-x-auto pb-2 scrollbar-none text-xs font-bold">
-      <span class="text-slate-400 dark:text-slate-500 uppercase tracking-wider shrink-0 mr-1">Topics:</span>
-      <a href="/index.html" class="px-4 py-2 rounded-2xl bg-amber-500 text-white shrink-0 shadow-sm shadow-amber-500/20">All Topics</a>
-      <a href="#articles-section" class="px-4 py-2 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-amber-400 dark:hover:border-amber-500 transition shrink-0 flex items-center gap-1.5">
-        <i class="fa-solid fa-heart-pulse text-amber-500"></i> Health & Wellness
-      </a>
-      <a href="#articles-section" class="px-4 py-2 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-amber-400 dark:hover:border-amber-500 transition shrink-0 flex items-center gap-1.5">
-        <i class="fa-solid fa-shield-cat text-amber-500"></i> Feline Behavior
-      </a>
-      <a href="#articles-section" class="px-4 py-2 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-amber-400 dark:hover:border-amber-500 transition shrink-0 flex items-center gap-1.5">
-        <i class="fa-solid fa-bowl-food text-amber-500"></i> Diet & Nutrition
-      </a>
-      <a href="/shop.html" class="px-4 py-2 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-amber-400 dark:hover:border-amber-500 transition shrink-0 flex items-center gap-1.5">
-        <i class="fa-solid fa-store text-amber-500"></i> eBay Cat Gear
-      </a>
+  <section class="section" id="quiz">
+    <div class="container">
+      <section class="quiz-box" aria-labelledby="quiz-heading">
+  <span class="pill pill-accent" style="margin-bottom:10px;">Interactive Product Matcher</span>
+  <h2 id="quiz-heading" style="margin-bottom:8px;">Find the Right Gear for Your Cat</h2>
+  <p class="section-sub">Answer four quick questions about your cat and we will match tailored picks from our 20 researched essentials.</p>
+  <form id="cat-finder-quiz">
+    <div class="quiz-grid">
+      <fieldset class="quiz-fieldset">
+        <legend>1. Cat's Life Stage</legend>
+        <div class="quiz-options">
+          <div class="quiz-option"><input type="radio" id="q-age-kitten" name="age" value="kitten"><label for="q-age-kitten">Kitten (under 1 yr)</label></div>
+          <div class="quiz-option"><input type="radio" id="q-age-adult" name="age" value="adult" checked><label for="q-age-adult">Adult (1–9 yrs)</label></div>
+          <div class="quiz-option"><input type="radio" id="q-age-senior" name="age" value="senior"><label for="q-age-senior">Senior (10+ yrs)</label></div>
+        </div>
+      </fieldset>
+      <fieldset class="quiz-fieldset">
+        <legend>2. Body Size</legend>
+        <div class="quiz-options">
+          <div class="quiz-option"><input type="radio" id="q-size-small" name="size" value="small"><label for="q-size-small">Small (under 8 lbs)</label></div>
+          <div class="quiz-option"><input type="radio" id="q-size-medium" name="size" value="medium" checked><label for="q-size-medium">Average (8–12 lbs)</label></div>
+          <div class="quiz-option"><input type="radio" id="q-size-large" name="size" value="large"><label for="q-size-large">Large (13+ lbs)</label></div>
+        </div>
+      </fieldset>
+      <fieldset class="quiz-fieldset">
+        <legend>3. Personality Streak</legend>
+        <div class="quiz-options">
+          <div class="quiz-option"><input type="radio" id="q-pers-playful" name="personality" value="playful" checked><label for="q-pers-playful">Playful Hunter</label></div>
+          <div class="quiz-option"><input type="radio" id="q-pers-curious" name="personality" value="curious"><label for="q-pers-curious">Curious Explorer</label></div>
+          <div class="quiz-option"><input type="radio" id="q-pers-lounger" name="personality" value="lounger"><label for="q-pers-lounger">Cozy Lounger</label></div>
+          <div class="quiz-option"><input type="radio" id="q-pers-shy" name="personality" value="shy"><label for="q-pers-shy">Shy Burrower</label></div>
+        </div>
+      </fieldset>
+      <fieldset class="quiz-fieldset">
+        <legend>4. Preferred Budget Tier</legend>
+        <div class="quiz-options">
+          <div class="quiz-option"><input type="radio" id="q-bud-any" name="budget" value="any" checked><label for="q-bud-any">Any Tier</label></div>
+          <div class="quiz-option"><input type="radio" id="q-bud-budget" name="budget" value="budget"><label for="q-bud-budget">Budget-Friendly</label></div>
+          <div class="quiz-option"><input type="radio" id="q-bud-mid" name="budget" value="mid"><label for="q-bud-mid">Mid-Range</label></div>
+          <div class="quiz-option"><input type="radio" id="q-bud-premium" name="budget" value="premium"><label for="q-bud-premium">Premium</label></div>
+        </div>
+      </fieldset>
+    </div>
+    <button type="submit" class="btn btn-accent">Show Tailored Recommendations <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+  </form>
+  <div id="quiz-results" aria-live="polite"></div>
+</section>
     </div>
   </section>
 
-  <!-- Main 2-Column Section (Fills Left & Right on Desktop) -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex-grow" id="articles-section">
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-
-      <!-- Left Column: Articles Grid (8 cols) -->
-      <div class="lg:col-span-8 space-y-8">
+  <section class="section section-tinted">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>Latest Research Guides &amp; Roundups</h2>
+          <p class="section-sub">Practical, jargon-free articles with comparison tables, clear trade-offs, and step-by-step advice.</p>
+        </div>
+        <a class="btn btn-secondary btn-sm" href="/guides/">Read all 12 guides</a>
+      </div>
+      <div class="grid-3">
         
-        <div class="flex items-center justify-between">
-          <div>
-            <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white tracking-tight">Latest Stories & Guides</h2>
-            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Daily veterinarian-reviewed advice, feline psychology, and heartwarming rescues</p>
-          </div>
-          <span class="hidden sm:inline-block px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-bold" id="post-count-badge">
-            Articles
-          </span>
-        </div>
-
-        <!-- Articles Grid (2 cols on tablet/desktop) -->
-        <div class="grid sm:grid-cols-2 gap-6" id="articles-grid">
-          <!-- Populated dynamically via posts.json -->
-          <div class="animate-pulse bg-white dark:bg-slate-900 h-80 rounded-3xl border border-slate-200 dark:border-slate-800"></div>
-          <div class="animate-pulse bg-white dark:bg-slate-900 h-80 rounded-3xl border border-slate-200 dark:border-slate-800"></div>
-        </div>
-
-        <!-- In-Feed AdSense Banner -->
-        <div class="my-6">
-          <div class="bg-white dark:bg-slate-900 border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-3xl py-6 px-4 text-center text-xs text-slate-400 dark:text-slate-500 font-medium">
-            <i class="fa-solid fa-rectangle-ad mr-1"></i> Advertisement Area (In-Feed AdSense Responsive Unit)
-          </div>
-        </div>
-
-        <!-- Interactive Cat Parent Trivia & Q&A Box -->
-        <div class="bg-gradient-to-br from-amber-500/10 to-orange-500/5 dark:from-slate-900 dark:to-slate-900/60 rounded-3xl p-6 sm:p-8 border border-amber-500/20 dark:border-slate-800 space-y-4">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 rounded-2xl bg-amber-500 text-white flex items-center justify-center font-black">
-              <i class="fa-solid fa-lightbulb"></i>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-accent">Roundup</span>
+                <span>7 min read</span>
+              </div>
+              <h3 class="card-title"><a href="/guides/best-cat-beds-for-senior-cats.html">Best Cat Beds and Cozy Perches for Senior Cats</a></h3>
+              <p style="font-size:0.93rem;color:var(--ink-muted);">Research-based guide to supportive donut cuddlers, breathable Merino wool caves, foldable lounge cubes, and sunny window hammocks for aging indoor cats.</p>
+              <div class="card-footer">
+                <a class="btn btn-secondary btn-sm" href="/guides/best-cat-beds-for-senior-cats.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
             </div>
-            <div>
-              <h3 class="font-extrabold text-base text-slate-900 dark:text-white">Did You Know? Feline Whiskers Trivia</h3>
-              <p class="text-xs text-slate-500 dark:text-slate-400">Whiskers are deeply rooted touch receptors that detect air currents and determine if a cat can fit into spaces!</p>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-accent">Roundup</span>
+                <span>7 min read</span>
+              </div>
+              <h3 class="card-title"><a href="/guides/best-cat-enrichment-for-small-apartments.html">Best Cat Enrichment Gear for Small Apartments</a></h3>
+              <p style="font-size:0.93rem;color:var(--ink-muted);">Smart, space-saving enrichment picks—window perches, foldable tunnels, compact tracks, and hunting feeders—that turn small apartments into thriving feline territory.</p>
+              <div class="card-footer">
+                <a class="btn btn-secondary btn-sm" href="/guides/best-cat-enrichment-for-small-apartments.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
             </div>
-          </div>
-        </div>
-
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-accent">Roundup</span>
+                <span>6 min read</span>
+              </div>
+              <h3 class="card-title"><a href="/guides/best-cat-grooming-brushes-for-shedding.html">Best Cat Grooming Brushes and Fur Removers for Heavy Shedders</a></h3>
+              <p style="font-size:0.93rem;color:var(--ink-muted);">How to control seasonal cat shedding at the source and on upholstery using research-backed undercoat tools and reusable furniture rollers.</p>
+              <div class="card-footer">
+                <a class="btn btn-secondary btn-sm" href="/guides/best-cat-grooming-brushes-for-shedding.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-accent">Roundup</span>
+                <span>7 min read</span>
+              </div>
+              <h3 class="card-title"><a href="/guides/best-cat-water-fountains-stainless-steel-ceramic.html">Best Cat Water Fountains and Hydration Setups for Picky Drinkers</a></h3>
+              <p style="font-size:0.93rem;color:var(--ink-muted);">Compare stainless steel fountains, multi-flow flower fountains, and whisker-friendly raised ceramic bowls to help indoor cats drink comfortably every day.</p>
+              <div class="card-footer">
+                <a class="btn btn-secondary btn-sm" href="/guides/best-cat-water-fountains-stainless-steel-ceramic.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-accent">Roundup</span>
+                <span>7 min read</span>
+              </div>
+              <h3 class="card-title"><a href="/guides/best-interactive-toys-for-indoor-cats.html">Best Interactive Toys for Bored Indoor Cats</a></h3>
+              <p style="font-size:0.93rem;color:var(--ink-muted);">Research-backed reviews of the best non-motorized cat toys for solo play, interactive wand sessions, foraging puzzles, and apartment ambush games.</p>
+              <div class="card-footer">
+                <a class="btn btn-secondary btn-sm" href="/guides/best-interactive-toys-for-indoor-cats.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="pill pill-accent">Roundup</span>
+                <span>7 min read</span>
+              </div>
+              <h3 class="card-title"><a href="/guides/best-scratching-posts-for-large-cats.html">Best Scratching Posts and Trees for Large Cats</a></h3>
+              <p style="font-size:0.93rem;color:var(--ink-muted);">A practical, research-backed guide to tall sisal scratching posts, wide cardboard lounges, and stable multi-level trees built for heavy indoor cats.</p>
+              <div class="card-footer">
+                <a class="btn btn-secondary btn-sm" href="/guides/best-scratching-posts-for-large-cats.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+              </div>
+            </div>
+          </article>
       </div>
-
-      <!-- Right Column: Sidebar Widgets (4 cols - Fills Right Margin!) -->
-      <aside class="lg:col-span-4 space-y-6">
-
-        <!-- Sidebar Widget 1: Curated eBay Store Spotlight -->
-        <div class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
-          <div class="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-            <h3 class="text-sm font-black text-slate-900 dark:text-white uppercase tracking-wider flex items-center gap-2">
-              <i class="fa-solid fa-bag-shopping text-amber-500"></i> Featured eBay Gear
-            </h3>
-            <a href="/shop.html" class="text-xs font-bold text-amber-600 dark:text-amber-400 hover:underline">View All</a>
-          </div>
-
-          <div class="space-y-3" id="sidebar-products">
-            <!-- Loaded dynamically from data/products.json -->
-            <div class="animate-pulse h-20 bg-slate-100 dark:bg-slate-800 rounded-2xl"></div>
-            <div class="animate-pulse h-20 bg-slate-100 dark:bg-slate-800 rounded-2xl"></div>
-          </div>
-        </div>
-
-        <!-- Sidebar Widget 2: Daily Cat Care Tip -->
-        <div class="bg-gradient-to-br from-amber-50 to-orange-50 dark:from-slate-900 dark:to-amber-950/20 p-6 rounded-3xl border border-amber-200/80 dark:border-slate-800 space-y-3 shadow-sm">
-          <div class="flex items-center gap-2.5 text-amber-800 dark:text-amber-400 text-xs font-black uppercase tracking-wider">
-            <i class="fa-solid fa-paw"></i> Daily Wellness Tip
-          </div>
-          <h4 class="text-sm font-extrabold text-slate-900 dark:text-white">Separate Food and Water Bowls</h4>
-          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-            In the wild, cats avoid drinking near their food because food can contaminate water. Moving your cat’s water bowl 3-5 feet away from their food bowl can boost their water intake by up to 30%!
-          </p>
-        </div>
-
-        <!-- Sidebar Widget 3: Sticky High-RPM AdSense Skyscraper -->
-        <div class="sticky top-20 space-y-6">
-          <div class="bg-white dark:bg-slate-900 border-2 border-dashed border-slate-200 dark:border-slate-800 rounded-3xl p-8 text-center text-xs text-slate-400 dark:text-slate-500 font-medium min-h-[300px] flex flex-col items-center justify-center">
-            <i class="fa-solid fa-rectangle-ad text-2xl mb-2 text-slate-300 dark:text-slate-600"></i>
-            <span>Advertisement Area</span>
-            <span class="text-[10px] text-slate-400 mt-1">High-Impact Sticky Unit (300x250 / 300x600)</span>
-          </div>
-
-          <!-- VIP Cat Club Newsletter Box -->
-          <div class="bg-white dark:bg-slate-900 p-6 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
-            <h4 class="text-sm font-black text-slate-900 dark:text-white flex items-center gap-2">
-              <i class="fa-regular fa-envelope text-amber-500"></i> Join 15,000+ Cat Parents
-            </h4>
-            <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
-              Get our top feline wellness guides, nutrition alerts, and exclusive eBay cat coupons delivered weekly.
-            </p>
-            <form onsubmit="event.preventDefault(); alert('Thank you for subscribing to Catastrophy!'); this.reset();" class="space-y-2">
-              <input type="email" placeholder="Your email address" required 
-                class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-amber-500">
-              <button type="submit" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs transition shadow-md shadow-amber-500/20">
-                Subscribe Free
-              </button>
-            </form>
-          </div>
-        </div>
-
-      </aside>
-
     </div>
+  </section>
+    
+    
   </main>
 
-  <!-- Full-Width eBay Shop Featured Showcase -->
-  <section class="bg-gradient-to-br from-amber-500/5 via-orange-500/5 to-transparent dark:from-slate-900/40 dark:to-slate-900 border-t border-slate-200 dark:border-slate-800 py-12 px-4 sm:px-6 lg:px-8">
-    <div class="max-w-7xl mx-auto">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+  
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
         <div>
-          <span class="inline-block px-3 py-1 bg-amber-100 dark:bg-amber-950/80 text-amber-800 dark:text-amber-300 text-xs font-black rounded-full uppercase tracking-wider mb-2">
-            <i class="fa-solid fa-store text-[10px] mr-1"></i> Verified Gear
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white tracking-tight">Hand-Picked Feline Essentials</h2>
-          <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Every item is chosen for feline safety, durability, and enrichment on eBay</p>
-        </div>
-        <a href="/shop.html" class="inline-flex items-center gap-2 px-5 py-2.5 bg-amber-500 hover:bg-amber-600 text-white text-xs font-bold rounded-2xl transition shadow-md shadow-amber-500/20 self-start sm:self-auto">
-          Explore Cat Shop <i class="fa-solid fa-arrow-right text-[10px]"></i>
-        </a>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6" id="bottom-shop-products">
-        <!-- Dynamically loaded from data/products.json -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="bg-white dark:bg-slate-950 text-slate-500 dark:text-slate-400 py-12 border-t border-slate-200 dark:border-slate-800 transition-colors">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8 pb-8 border-b border-slate-100 dark:border-slate-800">
-        <div class="md:col-span-2">
-          <a href="/index.html" class="flex items-center gap-2.5 text-2xl font-black text-amber-600 dark:text-amber-500 mb-3">
-            <div class="w-8 h-8 rounded-xl bg-amber-500 text-white flex items-center justify-center">
-              <i class="fa-solid fa-cat text-sm"></i>
-            </div>
+          <a class="brand-link" href="/" style="margin-bottom:10px;">
+            <img class="brand-logo" src="/favicon.svg" alt="" width="34" height="34">
             <span>Catastrophy</span>
           </a>
-          <p class="text-xs leading-relaxed max-w-sm text-slate-500 dark:text-slate-400">
-            Dedicated to cat health, feline behavior breakthroughs, and trustworthy gear. Giving every indoor and outdoor cat the purr-fect life.
-          </p>
+          <p style="font-size:0.92rem;color:var(--ink-muted);max-width:34ch;">Independent, research-backed indoor cat gear reviews and practical care guides built to help cat parents buy once and buy well.</p>
         </div>
         <div>
-          <h4 class="text-xs font-black text-slate-900 dark:text-white uppercase tracking-wider mb-3">Sections</h4>
-          <ul class="text-xs space-y-2 font-medium">
-            <li><a href="/index.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Latest Guides</a></li>
-            <li><a href="/shop.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">eBay Cat Store</a></li>
-            <li><a href="/about.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">About Our Mission</a></li>
-            <li><a href="/contact.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Contact Editors</a></li>
+          <h2 class="footer-heading">Categories</h2>
+          <ul class="footer-links">
+            <li><a href="/shop.html?category=toys">Toys</a></li><li><a href="/shop.html?category=scratchers">Scratchers &amp; Trees</a></li><li><a href="/shop.html?category=beds">Beds &amp; Hammocks</a></li><li><a href="/shop.html?category=fountains">Fountains &amp; Feeders</a></li><li><a href="/shop.html?category=grooming">Grooming &amp; Litter Accessories</a></li>
           </ul>
         </div>
         <div>
-          <h4 class="text-xs font-black text-slate-900 dark:text-white uppercase tracking-wider mb-3">Legal & Transparency</h4>
-          <ul class="text-xs space-y-2 font-medium">
-            <li><a href="/privacy-policy.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Privacy Policy</a></li>
-            <li><a href="/terms.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">Terms of Service</a></li>
-            <li><a href="/disclaimer.html" class="hover:text-amber-600 dark:hover:text-amber-400 transition">FTC Affiliate & Ad Disclosure</a></li>
-            <li><span class="text-slate-400 dark:text-slate-600">catastrophy.protechsystems.lk</span></li>
+          <h2 class="footer-heading">Explore</h2>
+          <ul class="footer-links">
+            <li><a href="/shop.html">All 20 Reviewed Products</a></li>
+            <li><a href="/guides/">Guides &amp; Roundups</a></li>
+            <li><a href="/quiz.html">Product Finder Quiz</a></li>
+            <li><a href="/about.html">About Our Research</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Policies</h2>
+          <ul class="footer-links">
+            <li><a href="/disclaimer.html">Affiliate Disclosure</a></li>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms.html">Terms of Service</a></li>
+            <li><a href="/sitemap.xml">XML Sitemap</a></li>
           </ul>
         </div>
       </div>
-      <div class="text-center text-xs text-slate-400 dark:text-slate-600">
-        <p>© 2026 Catastrophy (protechsystems.lk). All rights reserved. Advertisements provided via Google AdSense.</p>
+
+      <div class="footer-disclosure">
+        <strong>Amazon Affiliate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Product information is based on independent research of specifications and owner feedback; informational content is never a substitute for licensed veterinary care. <a href="/disclaimer.html">Read full disclosure</a>.
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Catastrophy (catastrophy.protechsystems.lk). All rights reserved.</span>
+        <span>Last site review: 2026-12-05</span>
       </div>
     </div>
   </footer>
 
-  <!-- Theme Toggle & Dynamic Content Script -->
-  <script>
-    // Theme Switcher & Auto Mobile Theme Listener
-    function initTheme() {
-      const toggleBtn = document.getElementById('theme-toggle');
-      const darkIcon = document.getElementById('theme-toggle-dark-icon');
-      const lightIcon = document.getElementById('theme-toggle-light-icon');
+  <!-- Global Search Modal -->
+  <div id="search-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="search-modal-title" style="margin:0;font-size:1.25rem;">Search Products &amp; Guides</h2>
+        <button id="close-search" type="button" class="icon-btn" aria-label="Close search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <label for="global-search-input" class="sr-only">Search catalog</label>
+      <input id="global-search-input" type="search" class="input" style="width:100%;" placeholder="Search scratcher, fountain, senior bed, litter mat...">
+      <ul id="global-search-results" class="search-results" aria-live="polite"></ul>
+    </div>
+  </div>
 
-      function updateIcons() {
-        const isDark = document.documentElement.classList.contains('dark');
-        if (isDark) {
-          darkIcon.classList.add('hidden');
-          lightIcon.classList.remove('hidden');
-        } else {
-          lightIcon.classList.add('hidden');
-          darkIcon.classList.remove('hidden');
-        }
-      }
+  <!-- Saved Favorites Modal -->
+  <div id="favorites-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="favorites-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="favorites-modal-title" style="margin:0;font-size:1.25rem;">Saved Shortlist</h2>
+        <button id="close-favorites" type="button" class="icon-btn" aria-label="Close saved list"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <p style="font-size:0.88rem;color:var(--ink-muted);margin-bottom:10px;">Saved locally in your browser so you can compare picks anytime.</p>
+      <ul id="favorites-list" class="search-results" aria-live="polite"></ul>
+    </div>
+  </div>
 
-      updateIcons();
+  <!-- Lightweight Privacy-Friendly Cookie Notice -->
+  <aside id="cookie-banner" class="cookie-banner" aria-label="Cookie and storage notice">
+    <p style="margin:0;color:var(--ink-muted);"><strong style="color:var(--ink);">Privacy-first notice:</strong> We use local browser storage only for your theme choice and saved shortlist. Outbound Amazon links use Amazon Associates tracking cookies. <a href="/privacy-policy.html">Privacy Policy</a></p>
+    <div style="display:flex;justify-content:flex-end;">
+      <button id="cookie-accept" type="button" class="btn btn-primary btn-sm">Got it</button>
+    </div>
+  </aside>
 
-      if (toggleBtn) {
-        toggleBtn.addEventListener('click', () => {
-          const isDark = document.documentElement.classList.contains('dark');
-          if (isDark) {
-            document.documentElement.classList.remove('dark');
-            localStorage.setItem('theme', 'light');
-          } else {
-            document.documentElement.classList.add('dark');
-            localStorage.setItem('theme', 'dark');
-          }
-          updateIcons();
-        });
-      }
-
-      // Automatically respond to Mobile Phone System Theme changes in real time
-      if (window.matchMedia) {
-        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-          if (!localStorage.getItem('theme')) {
-            if (e.matches) {
-              document.documentElement.classList.add('dark');
-            } else {
-              document.documentElement.classList.remove('dark');
-            }
-            updateIcons();
-          }
-        });
-      }
-    }
-
-    // Load Articles and Populate Hero, Trending, and Main Grid
-    // Real-Time Genuine View Counter via CounterAPI (Zero fake views)
-    async function fetchRealViews(slug) {
-      try {
-        const res = await fetch('https://counterapi.com/api/catastrophy.protechsystems.lk/view/' + encodeURIComponent(slug) + '?readOnly=true');
-        const data = await res.json();
-        return (data && typeof data.value === 'number') ? data.value : 0;
-      } catch (e) {
-        return 0;
-      }
-    }
-
-    function formatRealViews(val) {
-      if (val >= 1000) return (val / 1000).toFixed(1) + 'k';
-      return val.toLocaleString();
-    }
-
-    async function loadContent() {
-      try {
-        const res = await fetch('/posts/posts.json');
-        const posts = await res.json();
-        
-        if (!posts || !posts.length) return;
-
-        // 1. Update Hero Story with the top featured post
-        const featured = posts[0];
-        document.getElementById('hero-title').textContent = featured.title;
-        document.getElementById('hero-excerpt').textContent = featured.excerpt;
-        document.getElementById('hero-link').href = `/posts/${featured.slug}.html`;
-        document.getElementById('hero-img').src = featured.image;
-        document.getElementById('hero-img').alt = featured.title;
-        document.getElementById('hero-time').innerHTML = `<i class="fa-regular fa-clock mr-1"></i> ${featured.reading_time || 4} min read`;
-        document.getElementById('hero-date').textContent = featured.date || 'Today';
-        const heroViewsEl = document.getElementById('hero-views-count');
-        if (heroViewsEl) {
-          fetchRealViews(featured.slug).then(cnt => {
-            heroViewsEl.textContent = formatRealViews(cnt);
-          });
-        }
-
-        // 2. Populate Trending Today Widget (items 1 to 4)
-        const trendingList = document.getElementById('trending-list');
-        const trendingItems = posts.slice(1, 5);
-        if (trendingItems.length) {
-          trendingList.innerHTML = trendingItems.map((p, idx) => `
-            <a href="/posts/${p.slug}.html" class="flex items-center gap-3.5 p-2 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/60 transition group">
-              <span class="w-7 h-7 rounded-xl bg-amber-500/10 dark:bg-amber-400/10 text-amber-600 dark:text-amber-400 flex items-center justify-center font-black text-xs shrink-0">
-                #${idx + 1}
-              </span>
-              <img src="${p.image}" alt="${p.title}" class="w-14 h-14 object-cover rounded-xl shrink-0 group-hover:scale-105 transition">
-              <div class="flex-grow min-w-0">
-                <div class="flex items-center justify-between mb-0.5"><span class="text-[10px] font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider block">${p.category || 'Cat Care'}</span><span class="text-[10px] font-semibold text-slate-400 flex items-center gap-1"><i class="fa-regular fa-eye text-amber-500"></i> <span class="trend-view-cnt" data-slug="${p.slug}">0</span></span></div>
-                <h4 class="text-xs font-bold text-slate-800 dark:text-slate-100 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition line-clamp-2 leading-snug">
-                  ${p.title}
-                </h4>
-              </div>
-            </a>
-          `).join('');
-        }
-
-        // 3. Populate Main Articles Grid
-        const grid = document.getElementById('articles-grid');
-        grid.innerHTML = posts.map(p => `
-          <article class="bg-white dark:bg-slate-900 rounded-3xl overflow-hidden border border-slate-200 dark:border-slate-800 hover:shadow-xl dark:hover:shadow-slate-900/50 transition duration-300 flex flex-col group">
-            <a href="/posts/${p.slug}.html" class="block h-52 overflow-hidden bg-slate-100 dark:bg-slate-800 relative">
-              <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-              <span class="absolute top-3 left-3 px-3 py-1 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md text-amber-600 dark:text-amber-400 font-extrabold text-[11px] rounded-full uppercase tracking-wider shadow-sm">
-                ${p.category || 'Care'}
-              </span>
-            </a>
-            <div class="p-6 flex flex-col flex-grow space-y-3">
-              <div class="flex items-center justify-between text-xs text-slate-400 dark:text-slate-500">
-                <span><i class="fa-regular fa-calendar mr-1"></i> ${p.date || 'Recent'}</span>
-                <div class="flex items-center gap-2">
-                  <span><i class="fa-regular fa-clock mr-1"></i> ${p.reading_time || 4} min read</span>
-                  <span>•</span>
-                  <span class="text-amber-600 dark:text-amber-400 font-semibold flex items-center gap-1"><i class="fa-regular fa-eye"></i> <span class="grid-view-cnt" data-slug="${p.slug}">0</span> views</span>
-                </div>
-              </div>
-              <h3 class="font-black text-slate-900 dark:text-white text-base sm:text-lg leading-snug group-hover:text-amber-600 dark:group-hover:text-amber-400 transition line-clamp-2">
-                <a href="/posts/${p.slug}.html">${p.title}</a>
-              </h3>
-              <p class="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed flex-grow">
-                ${p.excerpt}
-              </p>
-              <div class="pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between mt-auto">
-                <a href="/posts/${p.slug}.html" class="text-xs font-black text-amber-600 dark:text-amber-400 hover:text-amber-700 flex items-center gap-1.5 group-hover:translate-x-1 transition duration-200">
-                  Read Full Guide <i class="fa-solid fa-arrow-right text-[10px]"></i>
-                </a>
-              </div>
-            </div>
-          </article>
-        `).join('');
-
-        document.getElementById('post-count-badge').textContent = `${posts.length} Guides Available`;
-
-        // Asynchronously populate genuine live view counts for all displayed posts
-        document.querySelectorAll('.grid-view-cnt').forEach(el => {
-          const s = el.getAttribute('data-slug');
-          if (s) {
-            fetchRealViews(s).then(cnt => {
-              el.textContent = formatRealViews(cnt);
-              const parentText = el.nextSibling;
-              if (parentText && parentText.nodeType === 3) {
-                parentText.textContent = cnt === 1 ? ' view' : ' views';
-              }
-            });
-          }
-        });
-
-        document.querySelectorAll('.trend-view-cnt').forEach(el => {
-          const s = el.getAttribute('data-slug');
-          if (s) {
-            fetchRealViews(s).then(cnt => {
-              el.textContent = formatRealViews(cnt);
-            });
-          }
-        });
-
-      } catch (e) {
-        console.error('Error loading articles:', e);
-      }
-    }
-
-    // Load Products for Sidebar and Bottom Showcase
-    async function loadShop() {
-      try {
-        const res = await fetch('/data/products.json');
-        const products = await res.json();
-        if (!products || !products.length) return;
-
-        // Sidebar 2 items
-        const sidebar = document.getElementById('sidebar-products');
-        if (sidebar) {
-          sidebar.innerHTML = products.slice(0, 2).map(p => `
-            <div class="flex items-center gap-3 p-2.5 rounded-2xl border border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40">
-              <img src="${p.image}" alt="${p.title}" class="w-14 h-14 object-cover rounded-xl shrink-0">
-              <div class="min-w-0 flex-grow">
-                <h5 class="text-xs font-bold text-slate-900 dark:text-white truncate">${p.title}</h5>
-                <span class="text-xs font-black text-amber-600 dark:text-amber-400 block">${p.price}</span>
-                <a href="${p.ebay_url}" target="_blank" rel="noopener sponsored" class="text-[10px] font-bold text-slate-500 dark:text-slate-400 hover:text-amber-600 underline">
-                  Buy on eBay &rarr;
-                </a>
-              </div>
-            </div>
-          `).join('');
-        }
-
-        // Bottom showcase 4 items
-        const bottom = document.getElementById('bottom-shop-products');
-        if (bottom) {
-          bottom.innerHTML = products.slice(0, 4).map(p => `
-            <div class="bg-white dark:bg-slate-900 rounded-3xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col hover:shadow-lg transition">
-              <div class="h-44 rounded-2xl overflow-hidden mb-3 bg-slate-100 dark:bg-slate-800">
-                <img src="${p.image}" alt="${p.title}" class="w-full h-full object-cover">
-              </div>
-              <span class="text-[10px] font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider">${p.category}</span>
-              <h4 class="font-bold text-slate-900 dark:text-white text-xs my-1 line-clamp-1">${p.title}</h4>
-              <p class="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-2 mb-3 leading-relaxed">${p.description}</p>
-              <div class="mt-auto pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
-                <span class="text-sm font-black text-slate-900 dark:text-white">${p.price}</span>
-                <a href="${p.ebay_url}" target="_blank" rel="noopener sponsored" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-600 text-white text-[11px] font-bold rounded-xl transition shadow-sm">
-                  Buy on eBay
-                </a>
-              </div>
-            </div>
-          `).join('');
-        }
-      } catch (e) {
-        console.error('Error loading shop products:', e);
-      }
-    }
-
-    initTheme();
-    loadContent();
-    loadShop();
-  </script>
-
+  <script src="/assets/js/site.js" defer></script>
 </body>
 </html>

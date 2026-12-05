@@ -1,68 +1,1295 @@
 [
   {
-    "id": "prod-1",
-    "title": "Interactive Laser & Feather Electric Cat Toy",
+    "slug": "catstages-tower-of-tracks",
+    "name": "Catstages Tower of Tracks Interactive Cat Toy",
+    "brand": "Catstages",
+    "asin": "B00DT2WL26",
     "category": "Toys",
-    "price": "$18.99",
-    "rating": "4.9",
-    "image": "https://images.pexels.com/photos/1543793/pexels-photo-1543793.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "description": "360-degree rotating interactive laser toy with automated timer to keep indoor cats exercised and entertained.",
-    "ebay_url": "https://www.ebay.com/itm/example-cat-toy-1",
-    "badge": "Best Seller"
+    "categorySlug": "toys",
+    "priceTier": "budget",
+    "badge": "Top Pick",
+    "bestFor": [
+      "Indoor Cats",
+      "Kittens",
+      "Solo Play",
+      "Multi-Cat Homes"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "playful",
+        "curious"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "A remarkably simple three-tier ball track that keeps solo indoor cats batting and swatting for months with zero batteries or electronics to wear out.",
+    "features": [
+      "Three stacked circular tracks holding brightly colored spinning balls",
+      "Closed safety bar across the center opening to prevent paws from getting trapped",
+      "Non-slip base pads that reduce sliding on hardwood and tile floors",
+      "Compact 10-inch footprint that fits neatly beside a sofa or bookshelf",
+      "Zero batteries, motors, or delicate parts required for daily play"
+    ],
+    "pros": [
+      "Holds attention across multiple cats at once without requiring human supervision",
+      "Extremely durable molded plastic stands up to rough swatting",
+      "Safety bar across the top center addresses a common pinch point on older track toys",
+      "Easy to rinse clean with warm soapy water whenever dust accumulates"
+    ],
+    "cons": [
+      "Rolling plastic balls can be noticeably audible on bare hardwood floors at night",
+      "Some low-energy adult cats lose interest unless you rotate it out of sight for a few days"
+    ],
+    "whoItsFor": "Owners of energetic kittens, curious indoor cats, or multi-cat households who want a low-maintenance solo toy that stays safely in one spot.",
+    "whoShouldSkip": "Light sleepers who keep cat toys inside the bedroom and prefer silent plush or felt toys during nighttime zoomies.",
+    "reviewBody": [
+      "When we researched tens of thousands of long-term owner reviews for solo indoor toys, the Catstages Tower of Tracks stood out for one practical reason: almost nothing on it can break. While motorized toys often lose momentum after a few weeks of battery drain or hair tangles, a stacked gravity-and-momentum ball track responds instantly every time a cat taps it.",
+      "The updated design includes a fixed safety bar across the top central cavity so curious kittens cannot wedge their heads or paws inside. Three separate levels let two cats bat different balls simultaneously from opposite sides, making it a staple for multi-cat living rooms.",
+      "Based on owner feedback, the main trade-off is noise on bare floors and occasional novelty fatigue. Placing the base on a low-pile rug dampens the rolling sound, and tucking the tower into a closet for a week every month reliably brings back fresh curiosity."
+    ],
+    "relatedGuides": [
+      "best-interactive-toys-for-indoor-cats",
+      "best-cat-enrichment-for-small-apartments",
+      "first-time-indoor-cat-starter-gear-buying-guide"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B00DT2WL26?tag=catastrophy02-20",
+    "verificationStatus": "browser_verified"
   },
   {
-    "id": "prod-2",
-    "title": "Multi-Level Sisal Cat Scratching Tree & Hammock",
-    "category": "Scratchers",
-    "price": "$49.50",
-    "rating": "4.8",
-    "image": "https://images.pexels.com/photos/1170986/pexels-photo-1170986.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "description": "Heavy-duty sisal rope scratching posts with plush resting platform and dangling pom-poms for endless scratching fun.",
-    "ebay_url": "https://www.ebay.com/itm/example-cat-scratching-post-2",
-    "badge": "Top Rated"
+    "slug": "go-cat-da-bird-feather-wand",
+    "name": "Go Cat Da Bird Feather Teaser Wand",
+    "brand": "Go Cat",
+    "asin": "B000F9JJJE",
+    "category": "Toys",
+    "categorySlug": "toys",
+    "priceTier": "budget",
+    "badge": "Best Budget",
+    "bestFor": [
+      "Interactive Play",
+      "High-Energy Cats",
+      "Overweight Indoor Cats",
+      "Shy Cats"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "playful",
+        "shy",
+        "curious"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "Widely regarded by cat owners as the most realistic flight-mimicking wand toy, ideal for structured evening play sessions that trigger healthy hunting instincts.",
+    "features": [
+      "Aerodynamic natural feather attachment mounted on a swivel clasp that spins in mid-air",
+      "Lightweight 36-inch fiberglass pole offers wide reach across living rooms",
+      "Replaceable feather refills snap onto the clasp without buying a whole new wand",
+      "Produces a faint fluttering sound as it arcs through the air"
+    ],
+    "pros": [
+      "Triggers intense stalking and leaping even in cats that ignore ordinary wands",
+      "Swivel attachment creates lifelike avian wing-flutter motion effortlessly",
+      "Refillable clasp keeps long-term replacement costs reasonable",
+      "Great for bonding with shy cats from a comfortable distance"
+    ],
+    "cons": [
+      "Always requires human supervision and must be stored in a closet after play to prevent string chewing",
+      "Natural feathers eventually fray under aggressive biters and require replacement refills"
+    ],
+    "whoItsFor": "Cat parents willing to spend 10 to 15 minutes a day running interactive hunt-catch-eat sessions to burn off evening energy.",
+    "whoShouldSkip": "Anyone looking exclusively for an unsupervised leave-out toy, since corded wand toys should never be left unattended.",
+    "reviewBody": [
+      "Across feline behavior discussions and thousands of buyer reviews, the Go Cat Da Bird consistently outperforms generic feather sticks because of physics rather than gimmicks. Its swivel-mounted feather bundle spins rapidly on a thin nylon line, replicating the erratic dart and flutter of a real bird.",
+      "That realistic movement makes it especially helpful for sedentary indoor cats that need low-stress cardiovascular exercise. Even older cats that ignore stationary mice will often track the arc visually and make short, controlled pounces when dragged low along a rug.",
+      "Because the string and feathers are enticing to chew, experienced owners universally recommend storing the wand behind a closed door the moment play finishes. Treating the feathers as consumable refills and letting your cat catch the lure every few passes keeps frustration low and play rewarding."
+    ],
+    "relatedGuides": [
+      "best-interactive-toys-for-indoor-cats",
+      "indoor-cat-enrichment-ideas-for-bored-cats"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B000F9JJJE?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
   },
   {
-    "id": "prod-3",
-    "title": "Ultra-Soft Orthopedic Faux Fur Donut Cat Bed",
-    "category": "Beds",
-    "price": "$24.95",
-    "rating": "5.0",
-    "image": "https://images.pexels.com/photos/2071873/pexels-photo-2071873.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "description": "Self-warming calming donut pet bed with elevated rim providing neck support and deep anxiety-relieving sleep.",
-    "ebay_url": "https://www.ebay.com/itm/example-calming-cat-bed-3",
-    "badge": "Staff Pick"
+    "slug": "cat-amazing-interactive-treat-maze",
+    "name": "Cat Amazing Classic Interactive Treat Maze",
+    "brand": "Cat Amazing",
+    "asin": "B009R3SFBC",
+    "category": "Toys",
+    "categorySlug": "toys",
+    "priceTier": "budget",
+    "badge": "",
+    "bestFor": [
+      "Bored Indoor Cats",
+      "Fast Eaters",
+      "Mental Enrichment",
+      "Kittens"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "curious",
+        "playful"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "A clever multi-chamber cardboard puzzle box that turns dry kibble or small toys into a rewarding mental foraging workout.",
+    "features": [
+      "Three distinct difficulty sections (Beginner, Intermediate, and Advanced) inside one box",
+      "Made from heavy-duty, recyclable corrugated cardboard with plant-based inks",
+      "Strategic paw cutouts encourage fishing, scooping, and problem-solving",
+      "Folds together without glue, tape, or tools in a few minutes"
+    ],
+    "pros": [
+      "Slows down gulping eaters while providing genuine mental stimulation",
+      "Adjustable difficulty works for both puzzle newcomers and clever problem-solvers",
+      "Works with dry kibble, small plush mice, or crinkle balls",
+      "Lightweight and recyclable at the end of its service life"
+    ],
+    "cons": [
+      "Heavy cardboard chewers may shred the cutouts over several months of heavy use",
+      "Not suitable for wet food or messy pastes since the interior is cardboard"
+    ],
+    "whoItsFor": "Smart, easily bored indoor cats that finish meals in seconds or wake owners early looking for mental stimulation.",
+    "whoShouldSkip": "Cats that aggressively eat cardboard pieces rather than pawing through openings.",
+    "reviewBody": [
+      "Mental fatigue is often just as valuable as physical sprinting for indoor cats, and our research into puzzle enrichment repeatedly pointed to the Cat Amazing Classic Treat Maze. Instead of a single shallow tray, it divides its interior into three progressive chambers so cats learn to drag items from harder alcoves toward larger exit holes.",
+      "Owners appreciate that the cardboard construction softens paw noise and feels naturally appealing to cats who already gravitate toward delivery boxes. You do not have to rely solely on treats either—dropping a small jingle ball or catnip mouse inside turns it into a calorie-free fishing game.",
+      "While cardboard will eventually show tooth marks or bent flaps after months of enthusiastic digging, its recyclable build and straightforward folding design make it a low-risk, high-engagement enrichment staple."
+    ],
+    "relatedGuides": [
+      "best-interactive-toys-for-indoor-cats",
+      "indoor-cat-enrichment-ideas-for-bored-cats",
+      "best-cat-enrichment-for-small-apartments"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B009R3SFBC?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
   },
   {
-    "id": "prod-4",
-    "title": "Automatic Ultra-Quiet Pet Water Fountain with Filter",
-    "category": "Feeders",
-    "price": "$29.99",
-    "rating": "4.7",
-    "image": "https://images.pexels.com/photos/1741205/pexels-photo-1741205.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "description": "2.5L circulating fountain with multi-stage carbon filtration to encourage proper kidney health and hydration.",
-    "ebay_url": "https://www.ebay.com/itm/example-cat-water-fountain-4",
-    "badge": "Health Essential"
+    "slug": "pawz-road-collapsible-cat-play-tunnel",
+    "name": "PAWZ Road 51-Inch Collapsible Cat Play Tunnel",
+    "brand": "PAWZ Road",
+    "asin": "B0C36RQR4C",
+    "category": "Toys",
+    "categorySlug": "toys",
+    "priceTier": "mid",
+    "badge": "Best Premium",
+    "bestFor": [
+      "Shy Cats",
+      "Apartment Living",
+      "Multi-Cat Chase Games",
+      "Large Cats"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "playful",
+        "shy",
+        "curious"
+      ],
+      "budget": "mid"
+    },
+    "verdict": "A roomier, soft-lined collapsible tunnel that doubles as an ambush runway during zoomies and a quiet hideout for shy cats, then folds flat for storage.",
+    "features": [
+      "Generous 51-inch length with a wide diameter accommodating larger adult cats",
+      "Soft suede-like exterior with crinkle sound lining and center peekaboo hole",
+      "Spring-steel wire frame pops open immediately and folds down flat",
+      "Hanging pom-pom toy at the entrance for batting and ambush play"
+    ],
+    "pros": [
+      "Much quieter and warmer than thin nylon crinkle tubes, doubling as a nap spot",
+      "Spacious interior avoids cramped turns for heavier or long-bodied cats",
+      "Collapses cleanly behind a couch or under a bed when guests visit",
+      "Neutral fabric tones blend better with living room decor than neon plastic tunnels"
+    ],
+    "cons": [
+      "Takes up noticeable floor length when fully extended in tight hallways",
+      "Surface fur requires occasional vacuuming or rolling to stay tidy"
+    ],
+    "whoItsFor": "Apartment cat owners and multi-cat households looking for an ambush play tunnel that blends into home decor and stows away easily.",
+    "whoShouldSkip": "Owners who want a machine-washable tunnel, as spring-wire frames must be spot-cleaned by hand.",
+    "reviewBody": [
+      "Ambush play sits right at the heart of feline hunting behavior, and a long tunnel gives indoor cats a safe way to stalk, hide, and burst out during evening bursts of energy. In our comparison of collapsible tunnels, the PAWZ Road 51-inch model stood out for its softer fabric finish and wider entry diameter.",
+      "Standard budget tunnels often collapse awkwardly or feel too narrow for 12-to-15-pound cats. The spring-steel structure here holds its circular shape reliably through high-speed dashes, while the top peekaboo cutout lets owners wave a feather wand overhead for interactive pouncing.",
+      "When playtime ends, many cats curl up inside the shaded middle section for an afternoon nap. Because the frame folds flat with simple ties, apartment dwellers can reclaim floor space in seconds whenever needed."
+    ],
+    "relatedGuides": [
+      "best-interactive-toys-for-indoor-cats",
+      "best-cat-enrichment-for-small-apartments",
+      "indoor-cat-enrichment-ideas-for-bored-cats"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B0C36RQR4C?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
   },
   {
-    "id": "prod-5",
-    "title": "Undercoat Deshedding Brush & Self-Cleaning Slicker",
-    "category": "Grooming",
-    "price": "$14.50",
-    "rating": "4.9",
-    "image": "https://images.pexels.com/photos/45201/kitty-cat-kitten-pet-45201.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "description": "Gentle stainless steel grooming comb that removes loose fur and prevents hairballs without scratching sensitive skin.",
-    "ebay_url": "https://www.ebay.com/itm/example-cat-grooming-brush-5",
-    "badge": "Grooming Favorite"
+    "slug": "smartcat-ultimate-scratching-post",
+    "name": "SmartCat Ultimate Scratching Post (32-Inch)",
+    "brand": "SmartCat",
+    "asin": "B000634MH8",
+    "category": "Scratchers & Trees",
+    "categorySlug": "scratchers",
+    "priceTier": "premium",
+    "badge": "Top Pick",
+    "bestFor": [
+      "Large Cats",
+      "Full-Body Stretchers",
+      "Furniture Protection",
+      "Multi-Cat Homes"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "playful",
+        "curious",
+        "lounger"
+      ],
+      "budget": "premium"
+    },
+    "verdict": "The benchmark tall vertical scratching post: 32 inches of tightly woven fibrous sisal on a heavy 16x16-inch base that refuses to wobble under large cats.",
+    "features": [
+      "Full 32-inch vertical height lets even large cats stretch completely upward",
+      "Woven fibrous sisal fabric instead of loose wound rope for longer durability",
+      "Heavy 16 x 16 inch wooden base minimizes tipping and rocking",
+      "Simple two-screw assembly takes only a couple of minutes"
+    ],
+    "pros": [
+      "Tall enough for full spinal stretching, which short 18-inch posts fail to deliver",
+      "Woven sisal shreds far more slowly than twisted rope and creates less mess",
+      "Rock-solid footprint inspires confidence in heavy breeds like Maine Coons and Ragdolls",
+      "Clean, minimalist column fits discreetly next to couch arms"
+    ],
+    "cons": [
+      "Sits in the premium tier compared to basic short posts",
+      "No attached perch or hammock—strictly focused on vertical scratching"
+    ],
+    "whoItsFor": "Any cat owner tired of replacing flimsy, short scratching posts—especially households with large cats or sofa-arm scratchers.",
+    "whoShouldSkip": "Owners specifically wanting a multi-platform climbing tower with elevated sleeping beds rather than a dedicated floor scratcher.",
+    "reviewBody": [
+      "Most cats reject store-bought scratching posts for two predictable reasons: the post is too short for a full vertical stretch, or it wobbles the moment they dig their claws in. Across thousands of verified buyer reviews spanning years of use, the SmartCat Ultimate Scratching Post solves both problems decisively.",
+      "Standing 32 inches tall on a weighted 16-by-16-inch square base, it lets adult and large-breed cats extend their front legs completely without pulling the post over. Just as important is the scratching material: SmartCat wraps the column in woven sisal mat rather than thin rope, which resists unraveling and lasts years in single-cat homes.",
+      "Placing this post directly beside a targeted sofa corner gives cats a taller, more satisfying surface than upholstery. While it sits in the premium price tier for a single post, owner longevity reports indicate it frequently outlasts three or four cheaper posts combined."
+    ],
+    "relatedGuides": [
+      "best-scratching-posts-for-large-cats",
+      "how-to-stop-cat-scratching-furniture",
+      "first-time-indoor-cat-starter-gear-buying-guide"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B000634MH8?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
   },
   {
-    "id": "prod-6",
-    "title": "Cozy Window Perch Hammock with Heavy-Duty Suction Cups",
-    "category": "Beds",
-    "price": "$22.00",
-    "rating": "4.8",
-    "image": "https://images.pexels.com/photos/1314550/pexels-photo-1314550.jpeg?auto=compress&cs=tinysrgb&w=600",
-    "description": "Sturdy sunbathing window hammock that holds up to 35 lbs, perfect for bird-watching and cat naps.",
-    "ebay_url": "https://www.ebay.com/itm/example-cat-window-perch-6",
-    "badge": "Popular"
+    "slug": "petfusion-ultimate-cat-scratcher-lounge",
+    "name": "PetFusion Ultimate Cat Scratcher Lounge",
+    "brand": "PetFusion",
+    "asin": "B004X6UEH6",
+    "category": "Scratchers & Trees",
+    "categorySlug": "scratchers",
+    "priceTier": "mid",
+    "badge": "",
+    "bestFor": [
+      "Horizontal Scratchers",
+      "Loungers",
+      "Large Cats",
+      "Design-Conscious Homes"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "lounger",
+        "curious"
+      ],
+      "budget": "mid"
+    },
+    "verdict": "A sleek, reversible infinity-curve cardboard lounge that satisfies horizontal scratchers and doubles as a sculptural afternoon napping bench.",
+    "features": [
+      "Generous 34-inch curved infinity shape built from dense recycled corrugated cardboard",
+      "Fully reversible design doubles usable scratching lifespan when one side wears down",
+      "Non-toxic cornstarch glue construction with no chemical odors",
+      "Includes organic catnip pouch to encourage immediate exploration"
+    ],
+    "pros": [
+      "Dense cardboard construction lasts substantially longer than thin flat pads",
+      "Curved contour naturally cradles cats who love napping right where they scratch",
+      "Large enough for bigger cats to stretch out lengthwise without hanging off",
+      "Neutral wood-grain trim looks tidy in modern living rooms"
+    ],
+    "cons": [
+      "Cardboard inevitably sheds small paper flakes around the base that need quick sweeping",
+      "Not meant for vertical climbers who prefer upright sisal posts"
+    ],
+    "whoItsFor": "Cats that love scratching rugs, carpets, or low ottomans and enjoy curling up on cardboard right afterward.",
+    "whoShouldSkip": "Neat-freaks who strongly dislike sweeping tiny cardboard shreds around a scratching station.",
+    "reviewBody": [
+      "Not every cat wants to reach vertically—many prefer horizontal or angled scratching surfaces that mimic fallen logs. In our research of cardboard scratchers, the PetFusion Ultimate Cat Scratcher Lounge consistently earns long-term loyalty because its dense corrugated layers hold up far longer than flimsy disposable pads.",
+      "Its 34-inch sweeping S-curve gives cats three different angles to dig into: flat stretches, curved inclines, and the sheltered tunnel underneath. Better yet, once the top deck looks thoroughly shredded, you simply flip the entire lounge upside down for a fresh scratching surface.",
+      "Owners frequently report that their cats treat the lounge as a primary living-room sofa within hours of unboxing. Keep a hand broom nearby for routine cardboard confetti, and pair it with a tall sisal post if your cat likes both vertical and horizontal options."
+    ],
+    "relatedGuides": [
+      "best-scratching-posts-for-large-cats",
+      "how-to-stop-cat-scratching-furniture",
+      "best-cat-enrichment-for-small-apartments"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B004X6UEH6?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "yaheetech-54-inch-cat-tree-tower",
+    "name": "Yaheetech 54-Inch Multi-Level Cat Tree Tower",
+    "brand": "Yaheetech",
+    "asin": "B07RYMM738",
+    "category": "Scratchers & Trees",
+    "categorySlug": "scratchers",
+    "priceTier": "premium",
+    "badge": "Best Premium",
+    "bestFor": [
+      "Multi-Cat Homes",
+      "Climbers",
+      "Window Watchers",
+      "Kittens & Adults"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult"
+      ],
+      "sizes": [
+        "small",
+        "medium"
+      ],
+      "personalities": [
+        "playful",
+        "curious",
+        "lounger"
+      ],
+      "budget": "premium"
+    },
+    "verdict": "A well-balanced 54-inch multi-level climbing tower packed with sisal posts, twin condos, and three top perches for vertical territory without overwhelming a room.",
+    "features": [
+      "54-inch height featuring three elevated padded perches and two enclosed condos",
+      "Multiple sisal-wrapped posts plus a sisal scratching ramp",
+      "Engineered wood frame covered in soft plush fabric with included wall anti-tip strap",
+      "Compact 20 x 20 inch base footprint suits apartments and corners"
+    ],
+    "pros": [
+      "Delivers vertical climbing, hiding, and scratching in a single footprint",
+      "Includes wall-anchoring strap for added stability during energetic leaps",
+      "Step-like layout helps smaller or cautious cats climb comfortably",
+      "Strong value within the multi-level cat tree category"
+    ],
+    "cons": [
+      "Top perches are better sized for small-to-average cats than 18-pound giant breeds",
+      "Requires 30 to 45 minutes of assembly and periodic bolt tightening"
+    ],
+    "whoItsFor": "Single- or two-cat homes with average-sized climbers who want elevated window perches, cozy hideaways, and vertical play in one piece.",
+    "whoShouldSkip": "Owners of extra-large 16+ pound breeds who need oversized perches and heavy solid-wood posts.",
+    "reviewBody": [
+      "Vertical space expands an indoor cat's territory dramatically, reducing stress in smaller homes and multi-cat apartments. Looking across owner reviews of mid-sized cat trees, the Yaheetech 54-Inch Multi-Level Cat Tree stands out for combining a modest floor footprint with plenty of elevated lookout spots.",
+      "Cats can climb from the lower scratching ramp into two sheltered cubbies or claim one of three raised top platforms near a sunny window. The sisal-wrapped support pillars encourage scratching along the ascent, protecting adjacent furniture.",
+      "Owner feedback highlights two practical setup tips: install the included wall anti-tip tether if you have fast-leaping cats, and re-check the Allen bolts after the first month as the plush fabric compresses. For small and medium adult cats, it offers a welcoming vertical playground."
+    ],
+    "relatedGuides": [
+      "best-scratching-posts-for-large-cats",
+      "best-cat-enrichment-for-small-apartments"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B07RYMM738?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "smartykat-superscratcher-double-wide",
+    "name": "SmartyKat SuperScratcher+ Double Wide Corrugated Scratcher",
+    "brand": "SmartyKat",
+    "asin": "B0BRBTSK74",
+    "category": "Scratchers & Trees",
+    "categorySlug": "scratchers",
+    "priceTier": "budget",
+    "badge": "Best Budget",
+    "bestFor": [
+      "Budget Setups",
+      "Horizontal Scratchers",
+      "Kittens",
+      "Multi-Room Placement"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "curious",
+        "lounger",
+        "playful"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "An affordable, extra-wide corrugated scratcher that makes it easy to place a scratching outlet in every room your cat visits.",
+    "features": [
+      "Double-wide horizontal scratching surface accommodates wider stances and sprawling naps",
+      "Made from recycled corrugated paper with a textured cardboard finish cats gravitate toward",
+      "Includes a small packet of catnip to encourage initial interest",
+      "Lightweight, flat-pack design ready to use straight out of the box"
+    ],
+    "pros": [
+      "Budget-friendly enough to keep spares in bedrooms, home offices, and hallways",
+      "Zero assembly required—just unwrap and sprinkle a pinch of catnip",
+      "Extra-wide surface prevents the board from tipping when cats lean heavily on one edge",
+      "Great low-entry option for kittens or arthritic senior cats who avoid reaching high"
+    ],
+    "cons": [
+      "Wears out faster than thick architectural lounges or woven sisal posts",
+      "Produces cardboard scraps that require occasional vacuuming"
+    ],
+    "whoItsFor": "Cat owners placing secondary scratchers in multiple rooms, new kitten parents, or senior cats who prefer low horizontal scratching.",
+    "whoShouldSkip": "Owners looking for a permanent, shred-free vertical post.",
+    "reviewBody": [
+      "Behaviorists often note that having scratching surfaces in every main living zone is just as important as buying one expensive tower. The SmartyKat SuperScratcher+ Double Wide fills that exact gap: it offers twice the width of standard narrow pads so your cat can plant both paws solidly without flipping the board.",
+      "Its low profile is particularly welcoming for senior cats with stiff shoulders who no longer enjoy stretching high up a vertical column, as well as young kittens learning where claws belong. Because it requires zero assembly, it is easy to test right next to a doorway or rug edge.",
+      "Expect to replace corrugated pads periodically as your cat works through the layers—that visible wear means the cardboard is doing its job instead of your sofa."
+    ],
+    "relatedGuides": [
+      "best-scratching-posts-for-large-cats",
+      "how-to-stop-cat-scratching-furniture",
+      "first-time-indoor-cat-starter-gear-buying-guide"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B0BRBTSK74?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "kh-ez-mount-window-bed",
+    "name": "K&H Pet Products EZ Mount Window Bed",
+    "brand": "K&H Pet Products",
+    "asin": "B00YGZACQ2",
+    "category": "Beds & Hammocks",
+    "categorySlug": "beds",
+    "priceTier": "mid",
+    "badge": "Top Pick",
+    "bestFor": [
+      "Sunbathers",
+      "Bird Watchers",
+      "Small Apartments",
+      "Large Cats"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "curious",
+        "lounger"
+      ],
+      "budget": "mid"
+    },
+    "verdict": "The most trusted window-mounted cat hammock, engineered with heavy-duty suction cups, a rigid frame, and zero floor footprint for daily bird-watching.",
+    "features": [
+      "Industrial-strength suction cups rated to support heavy cats up to 50 pounds when properly mounted",
+      "Open-top hammock design with curved bolster sides for secure sunbathing",
+      "Removable, machine-washable fleece cover for simple fur cleanup",
+      "Installs on clean smooth glass without tools, screws, or drilling"
+    ],
+    "pros": [
+      "Turns any sunny apartment window into high-value mental enrichment with zero floor clutter",
+      "Proven suction-cup hardware outlasts generic flimsy knockoffs",
+      "Sturdy steel-reinforced frame avoids sagging in the middle",
+      "Machine-washable pad makes routine maintenance effortless"
+    ],
+    "cons": [
+      "Requires a smooth glass pane at least 27 inches wide and thorough cleaning before mounting",
+      "Extreme temperature swings can loosen suction cups over months—periodic press-checks are wise"
+    ],
+    "whoItsFor": "Indoor cats obsessed with birds, squirrels, and afternoon sunbeams—especially in apartments where floor space is limited.",
+    "whoShouldSkip": "Homes with narrow divided-pane windows or blinds that sit flush against the glass with no clearance.",
+    "reviewBody": [
+      "A sunny window functions as nature's television for indoor cats, and the K&H Pet Products EZ Mount Window Bed has earned its strong reputation by solving the biggest worry with window perches: suction reliability. K&H uses large, thick industrial suction cups paired with a rigid frame that distributes weight evenly against clean glass.",
+      "In thousands of owner reports, the difference between a rock-solid mount and a slipped perch comes down to installation prep. Washing the glass with rubbing alcohol, warming the suction cups briefly in warm water, and pressing out every air bubble produces a hold that supports even large adult cats comfortably.",
+      "For older cats with stiff joints, placing a sturdy ottoman or low bookshelf just beneath the window creates an easy step-up so they can enjoy sunbeams without making a high leap."
+    ],
+    "relatedGuides": [
+      "best-cat-beds-for-senior-cats",
+      "best-cat-enrichment-for-small-apartments",
+      "how-to-choose-the-right-cat-bed"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B00YGZACQ2?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "bedsure-cat-cave-lounge-cube",
+    "name": "Bedsure Cat Cave & Dual-Level Lounge Cube",
+    "brand": "Bedsure",
+    "asin": "B079844872",
+    "category": "Beds & Hammocks",
+    "categorySlug": "beds",
+    "priceTier": "budget",
+    "badge": "Best Budget",
+    "bestFor": [
+      "Shy Cats",
+      "Multi-Cat Homes",
+      "Budget Setups",
+      "Burrowers"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium"
+      ],
+      "personalities": [
+        "shy",
+        "lounger",
+        "curious"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "A clever two-in-one foldable cat cube offering an enclosed hideaway below, a cushioned lookout pad on top, and a side scratching board.",
+    "features": [
+      "Two-level design combines a sheltered bottom den with an open top lounge cushion",
+      "Lightweight MDF structural panels fold completely flat in seconds for travel or storage",
+      "Reversible inner cushions—plush fleece for cooler months and breathable fabric for warmer days",
+      "Side-mounted sisal scratching panel and hanging plush ball add light engagement"
+    ],
+    "pros": [
+      "Serves both cave-loving hiders and open-air loungers in one compact cube",
+      "Sturdy roof reliably supports an adult cat napping on top without collapsing",
+      "Easy to collapse and pack flat when moving or rearranging",
+      "Washable inner cushion covers simplify hygiene"
+    ],
+    "cons": [
+      "Interior den opening can feel snug for very large 15+ pound breeds",
+      "Outer fabric structure itself is spot-clean only"
+    ],
+    "whoItsFor": "Newly adopted cats, shy burrowers, and budget-conscious cat parents wanting both a private den and an elevated nap pad.",
+    "whoShouldSkip": "Owners of extra-large cats who prefer wide, unrestricted sprawl beds.",
+    "reviewBody": [
+      "Cats change sleeping moods throughout the day: hidden and protected when guests arrive, perched out in the open when the house is quiet. The Bedsure Cat Cave Cube handles both preferences cleanly in a tidy footprint that fits beside a desk or end table.",
+      "Unlike soft foam caves that sag inward when a cat jumps on the roof, Bedsure uses rigid foldable panels that keep the ceiling flat and supportive. That makes it popular in two-cat homes where one cat naps inside the cave while the other stretches out above.",
+      "Reviewers frequently praise the quick, tool-free fold-up setup and the reversible mats. Just check the doorway dimensions if you share your home with an extra-large cat."
+    ],
+    "relatedGuides": [
+      "best-cat-beds-for-senior-cats",
+      "how-to-choose-the-right-cat-bed",
+      "first-time-indoor-cat-starter-gear-buying-guide"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B079844872?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "best-friends-by-sheri-calming-donut-cuddler",
+    "name": "Best Friends by Sheri Original Calming Shag Donut Cuddler",
+    "brand": "Best Friends by Sheri",
+    "asin": "B01MV0IX66",
+    "category": "Beds & Hammocks",
+    "categorySlug": "beds",
+    "priceTier": "mid",
+    "badge": "",
+    "bestFor": [
+      "Senior Cats",
+      "Anxious Cats",
+      "Curl-Up Sleepers",
+      "Cold Climates"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "shy",
+        "lounger"
+      ],
+      "budget": "mid"
+    },
+    "verdict": "A deeply cushioned faux-shag donut bed with supportive wrap-around bolsters that cradles curled-up sleepers and keeps chilly senior cats cozy.",
+    "features": [
+      "23 x 23 inch Small size tailored comfortably for cats and small pets",
+      "High wrap-around bolster rim provides head and neck support",
+      "Soft vegan shag faux fur retains natural body warmth",
+      "Water- and dirt-resistant bottom helps protect floors; entire bed is machine washable"
+    ],
+    "pros": [
+      "Immediate biscuit-making favorite for cats that love soft blankets and warm nests",
+      "Raised rim creates a comforting sense of security for anxious or senior cats",
+      "Machine washable on gentle cycle with low-heat drying",
+      "Available in muted neutral shades that look tidy in bedrooms and living rooms"
+    ],
+    "cons": [
+      "Deep shag pile traps shed fur and requires periodic shaking or vacuuming",
+      "Too warm for cats in hot summer climates who prefer cool floors or cotton mats"
+    ],
+    "whoItsFor": "Cats that curl into tight croissants, seek out fleece throws, or benefit from soft, draft-blocking bolsters in cooler rooms.",
+    "whoShouldSkip": "Cats that overheat easily in warm climates or prefer firm, flat orthopedic surfaces.",
+    "reviewBody": [
+      "Few cat beds generate as many 'my cat actually uses this' stories as the Best Friends by Sheri Original Calming Shag Donut Cuddler. Its appeal comes from matching two natural feline comforts: soft, fur-like texture for kneading and a 360-degree padded bolster that blocks drafts while supporting the chin.",
+      "For older cats who feel the chill in air-conditioned or winter rooms, the plush nesting center traps gentle body heat without needing electrical heating wires. The 23-inch Small model gives average and larger curled-up cats ample room without swallowing your sofa corner.",
+      "To keep the filling evenly distributed over time, owners recommend washing the entire bed on a gentle cold cycle and tumbling dry on low heat rather than air-drying, which can cause the faux shag to mat."
+    ],
+    "relatedGuides": [
+      "best-cat-beds-for-senior-cats",
+      "how-to-choose-the-right-cat-bed"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B01MV0IX66?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "meowfia-premium-merino-wool-cat-cave",
+    "name": "Meowfia Premium Merino Wool Felt Cat Cave",
+    "brand": "Meowfia",
+    "asin": "B078NJPCHZ",
+    "category": "Beds & Hammocks",
+    "categorySlug": "beds",
+    "priceTier": "premium",
+    "badge": "Best Premium",
+    "bestFor": [
+      "Natural-Material Lovers",
+      "Burrowers",
+      "Shy Cats",
+      "Design-Conscious Homes"
+    ],
+    "quizProfile": {
+      "ages": [
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "shy",
+        "lounger"
+      ],
+      "budget": "premium"
+    },
+    "verdict": "A handcrafted 100% Merino wool cocoon that breathes naturally year-round, resists synthetic odors, and flattens into a padded wool mat whenever your cat prefers.",
+    "features": [
+      "Hand-felted from 100% natural Merino wool with no synthetic fabrics or harsh dyes",
+      "Naturally temperature-regulating—cozy in winter and breathable in milder seasons",
+      "Flexible dome works upright as a private cave or pressed flat as a cushioned wool pad",
+      "Large size accommodates medium to big adult cats comfortably"
+    ],
+    "pros": [
+      "Natural wool scent and texture attract many cats who ignore synthetic polyester beds",
+      "Naturally odor-resistant and breathable compared to sealed foam dens",
+      "Two ways to use it: enclosed dome cave or flattened pancake lounger",
+      "Artisan handmade look elevates home decor instead of cluttering it"
+    ],
+    "cons": [
+      "Must be hand-washed gently and air-dried to preserve shape—no hot dryer cycles",
+      "Arrives folded flat and needs stuffing with towels for a day or two to hold its round dome"
+    ],
+    "whoItsFor": "Cat parents looking for a plastic-free, breathable hideaway cave that doubles as refined home decor.",
+    "whoShouldSkip": "Anyone who insists on tossing every pet bed into a weekly hot machine-wash and dryer cycle.",
+    "reviewBody": [
+      "Cats often show an uncanny preference for natural wool sweaters over synthetic pet beds, likely thanks to wool's subtle lanolin scent and warm, breathable grip. The Meowfia Premium Merino Wool Cat Cave taps directly into that preference with a thick, hand-felted dome.",
+      "Because it arrives compressed for shipping, owners report the best results when they stuff the interior firmly with rolled bath towels for 24 to 48 hours to restore its crisp igloo shape. Once shaped, shy cats love tucking completely inside, while bolder loungers frequently flatten the roof to nap on top like a thick felt mattress.",
+      "Maintenance is simple if you avoid heat: routine vacuuming with an upholstery nozzle handles shed fur, and occasional hand-washing in cool water keeps the felt fresh for years."
+    ],
+    "relatedGuides": [
+      "best-cat-beds-for-senior-cats",
+      "how-to-choose-the-right-cat-bed"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B078NJPCHZ?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "veken-stainless-steel-cat-water-fountain",
+    "name": "Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)",
+    "brand": "Veken",
+    "asin": "B0CK1MXC7J",
+    "category": "Fountains & Feeders",
+    "categorySlug": "fountains",
+    "priceTier": "mid",
+    "badge": "Top Pick",
+    "bestFor": [
+      "Picky Drinkers",
+      "Multi-Cat Homes",
+      "Chin Acne Prevention",
+      "Everyday Hydration"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "curious",
+        "playful",
+        "lounger",
+        "shy"
+      ],
+      "budget": "mid"
+    },
+    "verdict": "A hygienic 304 stainless steel fountain with a generous 95oz reservoir, whisper-quiet low-voltage pump, and easy disassembly for weekly scrubbing.",
+    "features": [
+      "Food-grade 304 stainless steel drinking tray and basin resist scratches and biofilm buildup",
+      "Large 95oz (2.8L) capacity cuts down on constant refilling in multi-cat homes",
+      "Multi-stage filtration with activated carbon filter and pre-filter pump sponge",
+      "Dual flow modes: gentle flower-stream waterfall or calm bubbling top",
+      "Visible front water-level window lets you check fill level at a glance"
+    ],
+    "pros": [
+      "Stainless steel surface is far easier to sanitize than plastic and helps minimize chin irritation",
+      "Quiet submersible pump rarely startles noise-sensitive cats",
+      "Quick disassembly makes weekly cleaning realistic rather than a chore",
+      "Replacement filters and spare pumps are widely available"
+    ],
+    "cons": [
+      "Requires weekly pump rinsing and regular filter swaps to keep flow crisp and silent",
+      "Corded USB/wall power requires placement near an electrical outlet"
+    ],
+    "whoItsFor": "Cat parents looking to encourage better daily hydration with a hygienic stainless steel fountain that is straightforward to keep clean.",
+    "whoShouldSkip": "Anyone unwilling to spend five minutes each week rinsing the pump impeller and swapping carbon filters.",
+    "reviewBody": [
+      "Many indoor cats instinctively distrust stagnant bowls and drink noticeably more when water circulates cleanly. When comparing top-reviewed stainless steel fountains, the Veken 95oz model strikes the cleanest balance of hygienic materials, quiet operation, and straightforward maintenance.",
+      "Swapping plastic basins for food-grade 304 stainless steel eliminates the microscopic scratches where bacterial slime hides—a major advantage for cats prone to chin blemishes. The removable flower attachment lets you test whether your cat prefers a gentle cascading stream or a softer bubbling pool.",
+      "As with every electric pet fountain, long-term reliability depends on routine care. Opening the pump housing once a week to wipe hair off the magnetic impeller keeps it virtually silent and extends pump lifespan considerably. If you notice sudden changes in your cat's thirst or urination, always check in with your veterinarian."
+    ],
+    "relatedGuides": [
+      "best-cat-water-fountains-stainless-steel-ceramic",
+      "how-to-introduce-cat-to-water-fountain"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B0CK1MXC7J?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "catit-flower-cat-water-fountain",
+    "name": "Catit Flower Cat Water Fountain (3L)",
+    "brand": "Catit",
+    "asin": "B0146QXOB0",
+    "category": "Fountains & Feeders",
+    "categorySlug": "fountains",
+    "priceTier": "mid",
+    "badge": "",
+    "bestFor": [
+      "Faucet Drinkers",
+      "Compact Spaces",
+      "Multi-Flow Testing",
+      "Indoor Cats"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "curious",
+        "playful"
+      ],
+      "budget": "mid"
+    },
+    "verdict": "A compact, ergonomic 3-liter fountain with three distinct flow settings that wins over cats obsessed with drinking from bathroom taps.",
+    "features": [
+      "Compact 3-liter (100 fl oz) reservoir built from BPA-free components",
+      "Three adjustable flow settings: gentle bubbling top, calm streams, or multi-arc flower waterfall",
+      "Elevated drinking height reduces neck strain while keeping whiskers clear",
+      "Triple-action softening filter traps fur, debris, and tap water odors"
+    ],
+    "pros": [
+      "Three flow styles make it easy to match picky faucet-loving cats",
+      "Ergonomic elevated drinking surface keeps long whiskers comfortable",
+      "Small footprint fits easily in tight apartment kitchens",
+      "Filters and replacement pumps are easy to source year-round"
+    ],
+    "cons": [
+      "Plastic basin requires thorough weekly scrubbing to prevent mineral or biofilm buildup",
+      "Some clever cats learn to pull the loose flower cap out unless seated firmly"
+    ],
+    "whoItsFor": "Owners of sink-obsessed cats who want a compact fountain with customizable stream heights and a large water reserve.",
+    "whoShouldSkip": "Cats with known sensitivity to plastic bowls—opt for a stainless steel fountain or glazed ceramic bowl instead.",
+    "reviewBody": [
+      "The Catit Flower Fountain has remained a fixture in cat households for years because its elevated drinking dome solves a subtle discomfort many cats experience: crouching low into a narrow dish. By raising the water streams to a comfortable standing height, it mimics the posture cats use at a bathroom faucet.",
+      "Its signature feature is flexibility. Inserting the flower with its cap produces long arcing streams; removing the cap creates a gentle bubbling dome; removing the flower entirely offers a calm surface pool for cautious beginners.",
+      "Because the reservoir is BPA-free plastic rather than steel or ceramic, consistent weekly washing with mild dish soap and soft sponges is essential to keep the surface clean and odor-free."
+    ],
+    "relatedGuides": [
+      "best-cat-water-fountains-stainless-steel-ceramic",
+      "how-to-introduce-cat-to-water-fountain"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B0146QXOB0?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "necoichi-extra-wide-raised-ceramic-bowl",
+    "name": "Necoichi Extra Wide Raised Ceramic Cat Food Bowl",
+    "brand": "Necoichi",
+    "asin": "B07Q43N7NH",
+    "category": "Fountains & Feeders",
+    "categorySlug": "fountains",
+    "priceTier": "budget",
+    "badge": "Best Budget",
+    "bestFor": [
+      "Senior Cats",
+      "Whisker-Sensitive Cats",
+      "Messy Eaters",
+      "Wet & Dry Food"
+    ],
+    "quizProfile": {
+      "ages": [
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "lounger",
+        "shy",
+        "curious"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "A thoughtfully designed porcelain raised bowl with an extra-wide shallow dish and subtle inner lip that keeps whiskers comfortable and food off the floor.",
+    "features": [
+      "Elevated pedestal brings food closer to a natural standing posture",
+      "Extra-wide, shallow glazed porcelain dish prevents whisker brushing",
+      "Curved inner spill-guard lip keeps kibble and wet food centered",
+      "Dishwasher- and microwave-safe lead- and cadmium-free ceramic",
+      "Removable non-slip silicone base ring prevents scooting across tile"
+    ],
+    "pros": [
+      "Hygienic non-porous porcelain cleans spotless in the dishwasher",
+      "Noticeably more comfortable for senior cats with neck or joint stiffness",
+      "Inner return lip reduces kibble scatter from enthusiastic eaters",
+      "Zero electricity or replacement parts needed"
+    ],
+    "cons": [
+      "Breakable ceramic requires careful handling during sink washing",
+      "Shallow bowl holds standard meal portions rather than full-day free-feeding piles"
+    ],
+    "whoItsFor": "Senior cats, flat-faced breeds, and cats that paw food out of narrow bowls onto the floor before eating.",
+    "whoShouldSkip": "Households where bowls are frequently knocked off elevated counters onto hard tile.",
+    "reviewBody": [
+      "If your cat eats only from the dead center of a deep dish and leaves a ring of kibble around the edges, whisker discomfort is often the culprit. The Necoichi Extra Wide Raised Ceramic Bowl tackles both whisker stress and hunching posture in one clean piece of porcelain.",
+      "Its wide, gently curved plate keeps sensitive whiskers free of the rim, while a small interior lip catches food pushed toward the back edge instead of letting it tumble onto your floor. For aging cats who experience neck or shoulder stiffness, raising the dish a few inches makes mealtime noticeably easier.",
+      "Because it is solid glazed ceramic with a detachable silicone ring on the base, it goes straight into the top rack of the dishwasher with zero crevices to harbor wet-food residue. (If your cat frequently vomits after eating, consult your veterinarian to rule out underlying medical causes.)"
+    ],
+    "relatedGuides": [
+      "best-cat-water-fountains-stainless-steel-ceramic",
+      "first-time-indoor-cat-starter-gear-buying-guide"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B07Q43N7NH?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "doc-and-phoebes-indoor-hunting-feeder",
+    "name": "Doc & Phoebe's Indoor Hunting Cat Feeder Kit",
+    "brand": "Doc & Phoebe's",
+    "asin": "B07HFKDJF8",
+    "category": "Fountains & Feeders",
+    "categorySlug": "fountains",
+    "priceTier": "budget",
+    "badge": "",
+    "bestFor": [
+      "Fast Eaters",
+      "Bored Indoor Cats",
+      "Scarf-and-Barf Prevention",
+      "Apartment Living"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "playful",
+        "curious"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "A vet-invented set of three fabric-wrapped foraging mice that replaces passive bowl grazing with natural hide-and-hunt mealtime enrichment.",
+    "features": [
+      "Includes three BPA-free mouse-shaped kibble dispensers, one trainer dispenser, and a portion scoop",
+      "Soft tactile outer fabric skins mimic prey texture for batting and pouncing",
+      "Dishwasher-safe internal plastic pods with washable fabric sleeves",
+      "Designed to split daily dry rations into small hidden hunting sessions"
+    ],
+    "pros": [
+      "Dramatically slows down rapid eating and channels early-morning energy into foraging",
+      "Requires zero batteries, apps, or mechanical motors",
+      "Trainer mouse helps hesitant cats understand the concept before hiding full pods",
+      "Helps reduce boredom-driven begging between meals"
+    ],
+    "cons": [
+      "Designed exclusively for dry kibble—cannot be used with wet or canned cat food",
+      "You will occasionally need to retrieve a mouse batted underneath a sofa"
+    ],
+    "whoItsFor": "Owners of bored indoor cats or fast kibble eaters who want natural hunting enrichment built directly into daily meals.",
+    "whoShouldSkip": "Cats eating an exclusively wet-food diet or households with dogs that might chew the small fabric mice.",
+    "reviewBody": [
+      "Wild felines spend hours stalking and catching small meals rather than walking up to a brimming bowl twice a day. Created by a feline veterinarian, Doc & Phoebe's Indoor Hunting Feeder translates that instinct into a simple daily routine: scoop dry food into three plush-sleeved mice and hide them around your home.",
+      "Owner reviews highlight how smoothly the included trainer mouse eases hesitant cats into the game. You start with the open trainer beside the usual food spot, then gradually tuck the three mice behind chair legs, inside cat trees, and along bookshelves.",
+      "Many owners find that hiding the mice right before bedtime cuts down on 4 a.m. wake-up calls, giving cats a productive quiet mission instead. Because the pods are dishwasher-safe and contain no electronics, there is almost nothing to malfunction."
+    ],
+    "relatedGuides": [
+      "best-cat-enrichment-for-small-apartments",
+      "indoor-cat-enrichment-ideas-for-bored-cats"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B07HFKDJF8?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "chomchom-roller-pet-hair-remover",
+    "name": "ChomChom Roller Pet Hair Remover",
+    "brand": "ChomChom",
+    "asin": "B00BAGTNAQ",
+    "category": "Grooming & Litter Accessories",
+    "categorySlug": "grooming",
+    "priceTier": "mid",
+    "badge": "Top Pick",
+    "bestFor": [
+      "Shedding Seasons",
+      "Sofas & Bedding",
+      "Multi-Cat Homes",
+      "Eco-Minded Owners"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "playful",
+        "curious",
+        "lounger",
+        "shy"
+      ],
+      "budget": "mid"
+    },
+    "verdict": "A brilliantly engineered reusable furniture hair roller that lifts embedded cat fur off sofas, cat trees, and duvets without ever buying sticky tape refills.",
+    "features": [
+      "Reusable electrostatic nylon bristle roller with twin rubber squeegee strips",
+      "Built-in rear fur chamber opens with one thumb button for quick emptying",
+      "Zero sticky adhesive sheets, batteries, or power cords required",
+      "Works effectively across couches, bedding, rugs, car seats, and plush cat condos"
+    ],
+    "pros": [
+      "Pulls deeply woven cat hair out of upholstery faster than most handheld vacuums",
+      "Eliminates the ongoing expense and waste of disposable lint-roller tape",
+      "Sturdy mechanical design lasts for years of weekly sofa cleanups",
+      "Also refreshes plush cat beds and tree perches in seconds"
+    ],
+    "cons": [
+      "Requires short back-and-forth scrubbing strokes rather than continuous one-way rolling",
+      "Not designed for smooth bare floors or loose clothing worn on your body"
+    ],
+    "whoItsFor": "Every cat household with fabric couches, upholstered chairs, comforters, or plush cat trees that turn furry overnight.",
+    "whoShouldSkip": "Shoppers looking for a pocket lint roller for jackets—the rigid head works best on flat, taut upholstery.",
+    "reviewBody": [
+      "Managing shedding starts with brushing your cat, but keeping fabric furniture guest-ready takes the right upholstery tool. Across tens of thousands of pet-owner reviews, the ChomChom Roller earns near-universal praise because it outperforms sticky tape rolls without costing a cent in refills.",
+      "Its effectiveness comes from a quick back-and-forth motion: two rubber strips flex against textured bristles, creating static lift that sweeps hair cleanly into an internal catch bin. Press the release latch over a trash can, dump the fur ball, and you are done.",
+      "The learning curve takes about ten seconds—avoid rolling in one straight line like a paint roller, and instead use brisk short strokes. For plush cat beds, sofa cushions, and duvet covers, it is one of the highest-utility cat-owner tools available."
+    ],
+    "relatedGuides": [
+      "best-cat-grooming-brushes-for-shedding",
+      "cat-litter-area-setup-buying-guide"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B00BAGTNAQ?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "furminator-cat-undercoat-deshedding-tool",
+    "name": "FURminator Undercoat deShedding Tool for Cats",
+    "brand": "FURminator",
+    "asin": "B0040QS3PO",
+    "category": "Grooming & Litter Accessories",
+    "categorySlug": "grooming",
+    "priceTier": "mid",
+    "badge": "Best Premium",
+    "bestFor": [
+      "Heavy Shedders",
+      "Medium & Long Hair",
+      "Hairball Reduction",
+      "Seasonal Coat Blowouts"
+    ],
+    "quizProfile": {
+      "ages": [
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "lounger",
+        "curious"
+      ],
+      "budget": "mid"
+    },
+    "verdict": "A precision stainless steel undercoat comb that gently lifts trapped loose fur before it ends up on your couch or turns into hairballs.",
+    "features": [
+      "Precision stainless steel deShedding edge reaches past the topcoat to lift loose undercoat",
+      "Skin Guard glides smoothly over skin contours to help prevent digging at the edges",
+      "One-click FURejector button releases collected fur directly into the trash",
+      "Ergonomic non-slip grip with protective edge cover for drawer storage"
+    ],
+    "pros": [
+      "Removes astonishing amounts of loose seasonal undercoat in short weekly sessions",
+      "Release button keeps grooming tidy without pulling hair off teeth by hand",
+      "Durable stainless steel blade stays effective for years",
+      "Helps reduce the volume of loose fur swallowed during self-grooming"
+    ],
+    "cons": [
+      "Requires a very light touch—over-brushing the same spot can irritate sensitive skin or thin the topcoat",
+      "Not meant for detangling tight mats (use a wide-tooth metal comb first)"
+    ],
+    "whoItsFor": "Owners of double-coated or heavy-shedding cats looking for a once-a-week 10-minute grooming session during spring and autumn coat blowouts.",
+    "whoShouldSkip": "Single-coated breeds with minimal undercoat (such as Sphynx or Oriental Shorthairs) or cats with active skin irritation.",
+    "reviewBody": [
+      "Ordinary bristle brushes glide over the top of a cat's coat while leaving dense loose undercoat packed underneath. The FURminator Undercoat deShedding Tool solves that by slipping fine stainless steel teeth gently beneath the guard hairs to pull out dead fur cleanly.",
+      "Experienced groomers and long-term reviewers emphasize one golden rule with any deshedding rake: use feather-light pressure, follow the direction of hair growth, and cap sessions at once or twice a week for 5 to 10 minutes. Used properly, most cats relax into the strokes while you collect a surprising cloud of loose fluff.",
+      "Always work out knots or mats gently before running a deshedding blade across the coat, and consult your veterinarian if you ever notice bald patches, flaking skin, or sudden excessive shedding."
+    ],
+    "relatedGuides": [
+      "best-cat-grooming-brushes-for-shedding"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B0040QS3PO?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "litter-genie-plus-disposal-system",
+    "name": "Litter Genie Plus Cat Litter Disposal System",
+    "brand": "Litter Genie",
+    "asin": "B007IRMTXE",
+    "category": "Grooming & Litter Accessories",
+    "categorySlug": "grooming",
+    "priceTier": "budget",
+    "badge": "",
+    "bestFor": [
+      "Apartment Living",
+      "Odor Control",
+      "Daily Scooping",
+      "Multi-Cat Homes"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "playful",
+        "curious",
+        "lounger",
+        "shy"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "An odor-sealing bedside litter pail with a sliding air-lock handle that makes daily scooping effortless and keeps apartment rooms smelling fresh.",
+    "features": [
+      "Sliding air-lock clamp seals used litter clumps inside the lower compartment",
+      "Seven-layer odor-barrier refill bags trap ammonia smells between trash days",
+      "Compact narrow footprint tucks discreetly right beside the litter box",
+      "Includes matching scoop, side scoop holder, and starter refill cartridge"
+    ],
+    "pros": [
+      "Encourages consistent daily scooping since you never need to walk outside with tiny plastic bags",
+      "Locks odors remarkably well—even in small studio apartments or bathrooms",
+      "Holds up to two weeks of waste for a single cat before emptying",
+      "Built-in safe internal bag cutter simplifies tying off full bags"
+    ],
+    "cons": [
+      "Requires ongoing purchase of proprietary or compatible multi-layer refill cartridges",
+      "Included plastic scoop is basic; many owners eventually pair it with a metal scoop"
+    ],
+    "whoItsFor": "Apartment dwellers and busy cat owners who want a clean, zero-odor daily scooping workflow right next to the litter box.",
+    "whoShouldSkip": "Owners who strictly avoid ongoing consumable bag cartridges and prefer walking bagged scoops straight to an outdoor bin.",
+    "reviewBody": [
+      "Consistent daily scooping is the single best habit for keeping cats happy with their litter box, and the Litter Genie Plus removes the friction that makes people put it off. Rather than tying up grocery bags every evening, you drop clumps into the top chute and pull the sliding handle to seal them below.",
+      "The Plus model adds antimicrobial protection to the pail lining and pairs with multi-layer barrier bags that hold stubborn ammonia odors in check for days. In tight apartments where the litter box sits in a bathroom, laundry nook, or closet, the difference in ambient smell is immediate.",
+      "Budget for replacement refill cassettes as a recurring household supply, and wipe the sliding rim clean whenever you swap cartridges to keep the air-lock seal tight."
+    ],
+    "relatedGuides": [
+      "cat-litter-area-setup-buying-guide",
+      "first-time-indoor-cat-starter-gear-buying-guide"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B007IRMTXE?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
+  },
+  {
+    "slug": "gorilla-grip-cat-litter-trapping-mat",
+    "name": "Gorilla Grip Cat Litter Trapping Mat",
+    "brand": "Gorilla Grip",
+    "asin": "B073P53X46",
+    "category": "Grooming & Litter Accessories",
+    "categorySlug": "grooming",
+    "priceTier": "budget",
+    "badge": "Best Budget",
+    "bestFor": [
+      "Tracking Control",
+      "Hardwood & Tile Floors",
+      "Sensitive Paws",
+      "Multi-Cat Homes"
+    ],
+    "quizProfile": {
+      "ages": [
+        "kitten",
+        "adult",
+        "senior"
+      ],
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "personalities": [
+        "playful",
+        "curious",
+        "lounger",
+        "shy"
+      ],
+      "budget": "budget"
+    },
+    "verdict": "A heavy-duty, paw-friendly mesh litter mat with deep trapping grooves and a waterproof non-slip backing that keeps scattered granules off bare floors.",
+    "features": [
+      "Deep textured mesh weave gently dislodges litter granules from cat paws on exit",
+      "Waterproof, slip-resistant backing stays flat and protects hardwood floors",
+      "Soft, flexible PVC-free feel is comfortable for sensitive paws so cats do not jump over it",
+      "Available in multiple generous sizes to span wide litter box entries"
+    ],
+    "pros": [
+      "Significantly cuts down on crunchy litter tracked into hallways and beds",
+      "Soft surface encourages cats to walk across it rather than vaulting over the mat",
+      "Easy to vacuum directly, shake outside, or hose off when needed",
+      "Stays put on smooth tile thanks to grippy underside"
+    ],
+    "cons": [
+      "Fine dusty clay granules cling deep in the mesh and clean best with a vacuum attachment",
+      "Ships folded or rolled and may need a day flat under books to relax completely"
+    ],
+    "whoItsFor": "Anyone tired of stepping on stray litter grains around the house—especially in homes with hardwood, laminate, or tile flooring.",
+    "whoShouldSkip": "Owners who strictly want a two-layer honeycomb envelope mat that pours trapped litter back into the box.",
+    "reviewBody": [
+      "Half the battle with litter tracking is choosing a mat your cat will actually step on. Stiff plastic grates feel uncomfortable on paw pads, causing cats to leap straight over them and scatter litter even farther. The Gorilla Grip Cat Litter Trapping Mat avoids that trap with a cushioned, springy mesh weave.",
+      "Deep channels catch stray granules kicked out of the box and brush debris from between toes as your cat walks across. Meanwhile, the waterproof backing protects wood flooring from accidental splashes and keeps the mat from sliding out of place during enthusiastic exits.",
+      "In our buying research, sizing up is the best tip: choosing a mat wider and longer than your litter box entrance catches far more scatter than a cramped mini mat."
+    ],
+    "relatedGuides": [
+      "cat-litter-area-setup-buying-guide",
+      "first-time-indoor-cat-starter-gear-buying-guide"
+    ],
+    "amazon_image_html": "",
+    "affiliateUrl": "https://www.amazon.com/dp/B073P53X46?tag=catastrophy02-20",
+    "verificationStatus": "search_verified"
   }
 ]

@@ -1,0 +1,12 @@
+{
+  "name": "catastrophy-website",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency static site generator for Catastrophy (catastrophy.protechsystems.lk)",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:dist": "node scripts/build.mjs --out _site",
+    "audit": "node scripts/audit.mjs"
+  }
+}

@@ -3,19 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Catastrophy — Thoughtful, Research-Backed Gear Reviews for Indoor Cats</title>
-  <meta name="description" content="Independent, research-backed cat product reviews, comparisons, and practical indoor cat care guides across toys, scratchers, beds, fountains, and litter care.">
+  <title>Catastrophy — A little more purr in your day — cat stories, care &amp; curated finds</title>
+  <meta name="description" content="A little more purr in your day — warm cat stories, feline behaviour, breed spotlights, care guides, and a separate curated Cat Store.">
+  
   <link rel="canonical" href="https://catastrophy.protechsystems.lk/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  <meta name="theme-color" content="#FAF6F0">
+  <meta name="theme-color" content="#FFF9F0">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Catastrophy">
-  <meta property="og:title" content="Catastrophy — Thoughtful, Research-Backed Gear Reviews for Indoor Cats">
-  <meta property="og:description" content="Independent, research-backed cat product reviews, comparisons, and practical indoor cat care guides across toys, scratchers, beds, fountains, and litter care.">
+  <meta property="og:title" content="Catastrophy — A little more purr in your day — cat stories, care &amp; curated finds">
+  <meta property="og:description" content="A little more purr in your day — warm cat stories, feline behaviour, breed spotlights, care guides, and a separate curated Cat Store.">
   <meta property="og:url" content="https://catastrophy.protechsystems.lk/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Catastrophy — Thoughtful, Research-Backed Gear Reviews for Indoor Cats">
-  <meta name="twitter:description" content="Independent, research-backed cat product reviews, comparisons, and practical indoor cat care guides across toys, scratchers, beds, fountains, and litter care.">
+  <meta property="og:image" content="https://images.pexels.com/photos/4591052/pexels-photo-4591052.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Catastrophy — A little more purr in your day — cat stories, care &amp; curated finds">
+  <meta name="twitter:description" content="A little more purr in your day — warm cat stories, feline behaviour, breed spotlights, care guides, and a separate curated Cat Store.">
+  <meta name="twitter:image" content="https://images.pexels.com/photos/4591052/pexels-photo-4591052.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" rel="stylesheet">
   <script>
     (function(){try{var t=localStorage.getItem("catastrophy_theme");if(t==="dark"||(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();
   </script>
@@ -29,20 +35,20 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand-link" href="/">
-        <img class="brand-logo" src="/favicon.svg" alt="" width="38" height="38">
+        <img class="brand-logo" src="/favicon.svg" alt="" width="40" height="40">
         <span>Catastrophy</span>
       </a>
 
       <nav class="primary-nav" aria-label="Main navigation">
-        <a class="nav-link" href="/" aria-current="page">Home</a><a class="nav-link" href="/shop.html">Shop</a><a class="nav-link" href="/guides/">Guides</a><a class="nav-link" href="/quiz.html">Product Finder</a><a class="nav-link" href="/about.html">About</a>
+        <a class="nav-link" href="/" aria-current="page">Home</a><a class="nav-link" href="/stories/">Stories</a><a class="nav-link" href="/stories/?category=cat-care">Cat Care</a><a class="nav-link" href="/stories/?category=cat-breeds">Breeds</a><a class="nav-link nav-link-store" href="/store/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>&nbsp;Cat Store</a><a class="nav-link" href="/about.html">About</a>
       </nav>
 
       <div class="header-actions">
-        <button id="open-search" type="button" class="icon-btn" aria-label="Search products and guides">
+        <button id="open-search" type="button" class="icon-btn" aria-label="Search stories and Cat Store">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <span class="sr-only">Search</span>
         </button>
-        <button id="open-favorites" type="button" class="icon-btn" aria-label="Open saved favorites">
+        <button id="open-favorites" type="button" class="icon-btn" aria-label="Open saved store items">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
           <span id="fav-count" class="badge-count" data-count="0" aria-live="polite">0</span>
         </button>
@@ -57,7 +63,7 @@
 
     <div id="mobile-drawer" class="mobile-drawer">
       <nav class="mobile-drawer-links" aria-label="Mobile navigation">
-        <a class="nav-link" href="/" aria-current="page">Home</a><a class="nav-link" href="/shop.html">Shop</a><a class="nav-link" href="/guides/">Guides</a><a class="nav-link" href="/quiz.html">Product Finder</a><a class="nav-link" href="/about.html">About</a>
+        <a class="nav-link" href="/" aria-current="page">Home</a><a class="nav-link" href="/stories/">Stories</a><a class="nav-link" href="/stories/?category=cat-care">Cat Care</a><a class="nav-link" href="/stories/?category=cat-breeds">Breeds</a><a class="nav-link" href="/store/">Cat Store</a><a class="nav-link" href="/about.html">About</a>
         <a class="nav-link" href="/contact.html">Contact</a>
       </nav>
     </div>
@@ -65,412 +71,442 @@
 
   <main id="main-content">
     
-  <section class="hero">
-    <div class="container hero-grid">
+  <!-- 2. HERO SECTION -->
+  <section class="mag-hero">
+    <div class="container mag-hero-grid">
       <div>
-        <div class="hero-eyebrow">
-          <span class="pill pill-accent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg> Independent Research Reviews</span>
-        </div>
-        <h1>Calm, Honest Gear Reviews for Happier Indoor Cats.</h1>
-        <p class="hero-lead">No flashy gimmicks, no fragile gadgets, and no filler. We analyze thousands of long-term cat owner reviews, materials, and durability specs to highlight 20 low-risk essentials that earn their space in your home.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="/shop.html">Browse All 20 Picks <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-          <a class="btn btn-secondary" href="/quiz.html">Take the 30-Second Cat Quiz</a>
-        </div>
-        <div class="trust-strip">
-          <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Research-based editorial process</span>
-          <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Zero food, meds or recalled items</span>
-          <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Clear pros, cons &amp; who should skip</span>
+        <span class="pill pill-orange" style="margin-bottom:14px;">Cat Lifestyle Magazine</span>
+        <h1>A little more purr in your day.</h1>
+        <p class="mag-hero-lead">Warm stories, everyday cat behaviour decoded, gentle care guides, and curious discoveries from the feline world—built for people who adore life with cats.</p>
+        <div class="mag-hero-actions">
+          <a class="btn btn-primary" href="/stories/">Explore Stories <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <a class="btn btn-secondary" href="/store/">Discover the Cat Store</a>
         </div>
       </div>
-
-      <aside class="hero-card" aria-label="Catastrophy at a glance">
-        <span class="pill pill-primary">Curated &amp; Low-Risk</span>
-        <h2 style="margin-top:12px;font-size:1.45rem;">What Makes Our Shortlist Different</h2>
-        <p style="font-size:0.93rem;color:var(--ink-muted);">Every product featured on Catastrophy is chosen from proven, widely reviewed cat staples across 20 distinct brands—excluding ingestibles, veterinary meds, and failure-prone electronics.</p>
-        <div class="hero-stat-grid">
-          <div class="hero-stat"><span class="hero-stat-num">20</span><span class="hero-stat-label">Researched Essentials</span></div>
-          <div class="hero-stat"><span class="hero-stat-num">5</span><span class="hero-stat-label">Core Care Categories</span></div>
-          <div class="hero-stat"><span class="hero-stat-num">12</span><span class="hero-stat-label">In-Depth Care Guides</span></div>
-          <div class="hero-stat"><span class="hero-stat-num">100%</span><span class="hero-stat-label">Transparent Pros &amp; Cons</span></div>
-        </div>
-      </aside>
+      <figure class="hero-photo-frame" style="margin:0;">
+        <img src="https://images.pexels.com/photos/4591052/pexels-photo-4591052.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Expressive close-up portrait of a warm-eyed curious tabby cat" width="940" height="650" fetchpriority="high">
+        <figcaption class="photo-credit">
+          <span>Catastrophy Magazine</span>
+          <a href="https://www.pexels.com/photo/close-up-photo-of-cat-4591052/" rel="noopener noreferrer" target="_blank">Photo by Rooban babu V B on Pexels</a>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
-  <section class="section-tight">
+  <!-- 3. FEATURED STORY -->
+  <section class="section">
     <div class="container">
-      <aside class="disclosure-bar" aria-label="Affiliate disclosure">
-  <div><strong>Reader Transparency:</strong> As an Amazon Associate I earn from qualifying purchases. We research owner reviews, materials, and specs independently.</div>
-  <a href="/disclaimer.html">Full disclosure</a>
-</aside>
       <div class="section-head">
         <div>
-          <h2>Explore by Category</h2>
-          <p class="section-sub">Four carefully vetted essentials in every everyday indoor cat category.</p>
+          <span class="pill pill-blush" style="margin-bottom:8px;">Featured Story</span>
+          <h2 style="margin-bottom:0;">Editor's Latest Pick</h2>
         </div>
-        <a class="btn btn-secondary btn-sm" href="/shop.html">View full directory</a>
+        <a class="btn btn-secondary btn-sm" href="/stories/">All Stories</a>
       </div>
-      <div class="grid-5">
-        
-          <a class="cat-tile" href="/shop.html?category=toys">
-            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 8.5c2 2 5 2 7 0"/><path d="M8.5 15.5c2-2 5-2 7 0"/><circle cx="12" cy="12" r="2"/></svg></span>
-            <span class="cat-tile-title">Toys</span>
-            <span class="cat-tile-count">4 reviewed picks</span>
-          </a>
-          <a class="cat-tile" href="/shop.html?category=scratchers">
-            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="4" width="6" height="14" rx="1"/><path d="M5 20h14"/><path d="M9 8h6"/><path d="M9 11.5h6"/><path d="M9 15h6"/></svg></span>
-            <span class="cat-tile-title">Scratchers &amp; Trees</span>
-            <span class="cat-tile-count">4 reviewed picks</span>
-          </a>
-          <a class="cat-tile" href="/shop.html?category=beds">
-            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14c0-4 3.5-7 9-7s9 3 9 7v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3Z"/><path d="M7 15c1.5-1.2 3.2-1.8 5-1.8s3.5.6 5 1.8"/></svg></span>
-            <span class="cat-tile-title">Beds &amp; Hammocks</span>
-            <span class="cat-tile-count">4 reviewed picks</span>
-          </a>
-          <a class="cat-tile" href="/shop.html?category=fountains">
-            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s4.5 5 4.5 8.5a4.5 4.5 0 0 1-9 0C7.5 8 12 3 12 3Z"/><path d="M4 18h16"/><path d="M6 21h12"/></svg></span>
-            <span class="cat-tile-title">Fountains &amp; Feeders</span>
-            <span class="cat-tile-count">4 reviewed picks</span>
-          </a>
-          <a class="cat-tile" href="/shop.html?category=grooming">
-            <span class="cat-tile-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="2"/><path d="M7 11v5"/><path d="M10.3 11v5"/><path d="M13.7 11v5"/><path d="M17 11v5"/><path d="M9 20h6"/></svg></span>
-            <span class="cat-tile-title">Grooming &amp; Litter Accessories</span>
-            <span class="cat-tile-count">4 reviewed picks</span>
-          </a>
-      </div>
+      <article class="featured-story">
+        <a class="featured-story-media" href="/guides/fascinating-facts-about-cat-whiskers-purring-and-sleep.html">
+          <img src="https://images.pexels.com/photos/6247958/pexels-photo-6247958.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Expressive close-up portrait of a curious tabby kitten with bright eyes and long whiskers" loading="lazy" width="760" height="475">
+        </a>
+        <div class="featured-story-body">
+          <div class="card-meta" style="margin-bottom:12px;">
+            <span class="pill pill-orange">Cat Facts</span>
+            <time datetime="2026-12-06">Dec 6, 2026</time>
+          </div>
+          <h2 style="margin-bottom:12px;"><a style="color:var(--ink);text-decoration:none;" href="/guides/fascinating-facts-about-cat-whiskers-purring-and-sleep.html">10 Surprising Everyday Facts About Cat Whiskers, Purring, and Night Vision</a></h2>
+          <p class="card-excerpt" style="font-size:1.02rem;margin-bottom:20px;">Explore ten fascinating, science-backed facts about how cats navigate dim rooms, communicate with slow blinks, smell the world, and balance mid-air.</p>
+          <div>
+            <a class="btn btn-primary" href="/guides/fascinating-facts-about-cat-whiskers-purring-and-sleep.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
-  <section class="section section-tinted">
+  <!-- 4. LATEST ARTICLES SECTION -->
+  <section class="section section-cream">
     <div class="container">
       <div class="section-head">
         <div>
-          <h2>Category Top Picks</h2>
-          <p class="section-sub">One standout performer from each category based on durability, material hygiene, and long-term owner feedback.</p>
+          <h2>Fresh from the cat world</h2>
+          <p class="section-sub">Daily cat reads, breed spotlights, fun feline quirks, and practical indoor care stories.</p>
         </div>
-        <a class="btn btn-primary btn-sm" href="/shop.html">Compare all 20 items</a>
+        <a class="btn btn-secondary btn-sm" href="/stories/">Browse Archive</a>
       </div>
-      <div class="grid-3">
-        <article class="card" data-product-card data-cat="toys" data-tier="budget" data-slug="catstages-tower-of-tracks" data-name="Catstages Tower of Tracks Interactive Cat Toy" data-index="0" data-search="Catstages Tower of Tracks Interactive Cat Toy Catstages Toys Budget-Friendly Indoor Cats Kittens Solo Play Multi-Cat Homes A remarkably simple three-tier ball track that keeps solo indoor cats batting and swatting for months with zero batteries or electronics to wear out.">
-  <div class="product-visual" data-cat="toys">
-  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B00DT2WL26 -->
-  <span class="pill pill-accent product-visual-badge">Top Pick</span>
-  <button type="button" class="fav-toggle" data-fav-slug="catstages-tower-of-tracks" data-fav-name="Catstages Tower of Tracks Interactive Cat Toy" aria-pressed="false" aria-label="Save Catstages Tower of Tracks Interactive Cat Toy to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
-  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 8.5c2 2 5 2 7 0"/><path d="M8.5 15.5c2-2 5-2 7 0"/><circle cx="12" cy="12" r="2"/></svg></div>
-  <span class="product-visual-brand">Catstages</span>
-  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Toys</span>
-</div>
+
+      
+      <div class="mag-lead-grid">
+        <article class="card" data-story-card data-story-cat="cat-breeds" data-search="7 Calm, Affectionate Cat Breeds That Thrive in Indoor Apartments Cat Breeds Meet seven easygoing, indoor-friendly cat breeds loved for their warm temperaments, adaptable energy, and cozy apartment companionship.">
+  <a class="card-media" href="/guides/gentle-indoor-cat-breeds-for-apartments.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/41062292/pexels-photo-41062292.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Two fluffy Ragdoll cats relaxing together indoors on a soft surface" loading="lazy" width="640" height="400">
+  </a>
   <div class="card-body">
     <div class="card-meta">
-      <span>Catstages</span>
-      <span class="pill pill-neutral">Budget-Friendly</span>
+      <span class="pill pill-orange">Cat Breeds</span>
+      <time datetime="2026-12-06">Dec 6, 2026</time>
     </div>
-    <h3 class="card-title"><a href="/products/catstages-tower-of-tracks.html">Catstages Tower of Tracks Interactive Cat Toy</a></h3>
-    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">A remarkably simple three-tier ball track that keeps solo indoor cats batting and swatting for months with zero batteries or electronics to wear out.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
-      <span class="pill pill-neutral" style="font-size:0.7rem;">Indoor Cats</span><span class="pill pill-neutral" style="font-size:0.7rem;">Kittens</span>
-    </div>
+    <h3 class="card-title"><a href="/guides/gentle-indoor-cat-breeds-for-apartments.html">7 Calm, Affectionate Cat Breeds That Thrive in Indoor Apartments</a></h3>
+    <p class="card-excerpt">Meet seven easygoing, indoor-friendly cat breeds loved for their warm temperaments, adaptable energy, and cozy apartment companionship.</p>
     <div class="card-footer">
-      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B00DT2WL26?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-      <a class="btn btn-secondary btn-sm btn-block" href="/products/catstages-tower-of-tracks.html">Read Full Review</a>
+      <a class="btn btn-soft btn-sm" href="/guides/gentle-indoor-cat-breeds-for-apartments.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
   </div>
-</article><article class="card" data-product-card data-cat="scratchers" data-tier="premium" data-slug="smartcat-ultimate-scratching-post" data-name="SmartCat Ultimate Scratching Post (32-Inch)" data-index="1" data-search="SmartCat Ultimate Scratching Post (32-Inch) SmartCat Scratchers &amp; Trees Premium Large Cats Full-Body Stretchers Furniture Protection Multi-Cat Homes The benchmark tall vertical scratching post: 32 inches of tightly woven fibrous sisal on a heavy 16x16-inch base that refuses to wobble under large cats.">
-  <div class="product-visual" data-cat="scratchers">
-  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B000634MH8 -->
-  <span class="pill pill-accent product-visual-badge">Top Pick</span>
-  <button type="button" class="fav-toggle" data-fav-slug="smartcat-ultimate-scratching-post" data-fav-name="SmartCat Ultimate Scratching Post (32-Inch)" aria-pressed="false" aria-label="Save SmartCat Ultimate Scratching Post (32-Inch) to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
-  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="4" width="6" height="14" rx="1"/><path d="M5 20h14"/><path d="M9 8h6"/><path d="M9 11.5h6"/><path d="M9 15h6"/></svg></div>
-  <span class="product-visual-brand">SmartCat</span>
-  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Scratchers &amp; Trees</span>
-</div>
+</article>
+        <div class="mag-supporting-stack">
+          
+            <article class="story-row-card">
+              <a href="/guides/why-cats-knock-things-off-tables-and-other-quirks.html" tabindex="-1" aria-hidden="true">
+                <img src="https://images.pexels.com/photos/34418097/pexels-photo-34418097.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Playful ginger kitten batting cheerfully at a small toy ball indoors" loading="lazy" width="120" height="96">
+              </a>
+              <div>
+                <div class="card-meta" style="margin-bottom:6px;">
+                  <span class="pill pill-orange" style="font-size:0.68rem;">Funny Cats</span>
+                  <time datetime="2026-12-06">Dec 6, 2026</time>
+                </div>
+                <h3 style="font-size:1.05rem;margin:0 0 6px;"><a style="color:var(--ink);text-decoration:none;" href="/guides/why-cats-knock-things-off-tables-and-other-quirks.html">Why Cats Knock Pens Off Your Desk (And 6 Other Hilarious Feline Habits)</a></h3>
+                <a style="font-size:0.86rem;font-weight:700;" href="/guides/why-cats-knock-things-off-tables-and-other-quirks.html">Read article &rarr;</a>
+              </div>
+            </article>
+            <article class="story-row-card">
+              <a href="/guides/best-cat-water-fountains-stainless-steel-ceramic.html" tabindex="-1" aria-hidden="true">
+                <img src="https://images.pexels.com/photos/40362195/pexels-photo-40362195.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="White indoor cat resting comfortably in a bright clean room" loading="lazy" width="120" height="96">
+              </a>
+              <div>
+                <div class="card-meta" style="margin-bottom:6px;">
+                  <span class="pill pill-orange" style="font-size:0.68rem;">Cat Nutrition</span>
+                  <time datetime="2026-12-05">Dec 5, 2026</time>
+                </div>
+                <h3 style="font-size:1.05rem;margin:0 0 6px;"><a style="color:var(--ink);text-decoration:none;" href="/guides/best-cat-water-fountains-stainless-steel-ceramic.html">Best Cat Water Fountains and Hydration Setups for Picky Drinkers</a></h3>
+                <a style="font-size:0.86rem;font-weight:700;" href="/guides/best-cat-water-fountains-stainless-steel-ceramic.html">Read article &rarr;</a>
+              </div>
+            </article>
+        </div>
+      </div>
+
+      <div id="latest-stories-grid" class="grid-3">
+        <article class="card" data-story-card data-story-cat="cat-care" data-search="Best Scratching Posts and Trees for Large Cats Cat Care A practical, research-backed guide to tall sisal scratching posts, wide cardboard lounges, and stable multi-level trees built for heavy indoor cats.">
+  <a class="card-media" href="/guides/best-scratching-posts-for-large-cats.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/41246932/pexels-photo-41246932.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Two ginger and white cats relaxing in warm afternoon sunlight indoors" loading="lazy" width="640" height="400">
+  </a>
   <div class="card-body">
     <div class="card-meta">
-      <span>SmartCat</span>
-      <span class="pill pill-neutral">Premium</span>
+      <span class="pill pill-orange">Cat Care</span>
+      <time datetime="2026-12-05">Dec 5, 2026</time>
     </div>
-    <h3 class="card-title"><a href="/products/smartcat-ultimate-scratching-post.html">SmartCat Ultimate Scratching Post (32-Inch)</a></h3>
-    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">The benchmark tall vertical scratching post: 32 inches of tightly woven fibrous sisal on a heavy 16x16-inch base that refuses to wobble under large cats.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
-      <span class="pill pill-neutral" style="font-size:0.7rem;">Large Cats</span><span class="pill pill-neutral" style="font-size:0.7rem;">Full-Body Stretchers</span>
-    </div>
+    <h3 class="card-title"><a href="/guides/best-scratching-posts-for-large-cats.html">Best Scratching Posts and Trees for Large Cats</a></h3>
+    <p class="card-excerpt">A practical, research-backed guide to tall sisal scratching posts, wide cardboard lounges, and stable multi-level trees built for heavy indoor cats.</p>
     <div class="card-footer">
-      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B000634MH8?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-      <a class="btn btn-secondary btn-sm btn-block" href="/products/smartcat-ultimate-scratching-post.html">Read Full Review</a>
+      <a class="btn btn-soft btn-sm" href="/guides/best-scratching-posts-for-large-cats.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
   </div>
-</article><article class="card" data-product-card data-cat="beds" data-tier="mid" data-slug="kh-ez-mount-window-bed" data-name="K&amp;H Pet Products EZ Mount Window Bed" data-index="2" data-search="K&amp;H Pet Products EZ Mount Window Bed K&amp;H Pet Products Beds &amp; Hammocks Mid-Range Sunbathers Bird Watchers Small Apartments Large Cats The most trusted window-mounted cat hammock, engineered with heavy-duty suction cups, a rigid frame, and zero floor footprint for daily bird-watching.">
-  <div class="product-visual" data-cat="beds">
-  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B00YGZACQ2 -->
-  <span class="pill pill-accent product-visual-badge">Top Pick</span>
-  <button type="button" class="fav-toggle" data-fav-slug="kh-ez-mount-window-bed" data-fav-name="K&amp;H Pet Products EZ Mount Window Bed" aria-pressed="false" aria-label="Save K&amp;H Pet Products EZ Mount Window Bed to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
-  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14c0-4 3.5-7 9-7s9 3 9 7v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3Z"/><path d="M7 15c1.5-1.2 3.2-1.8 5-1.8s3.5.6 5 1.8"/></svg></div>
-  <span class="product-visual-brand">K&amp;H Pet Products</span>
-  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Beds &amp; Hammocks</span>
-</div>
+</article><article class="card" data-story-card data-story-cat="cat-health" data-search="Best Cat Beds and Cozy Perches for Senior Cats Cat Health Research-based guide to supportive donut cuddlers, breathable Merino wool caves, foldable lounge cubes, and sunny window hammocks for aging indoor cats.">
+  <a class="card-media" href="/guides/best-cat-beds-for-senior-cats.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/39802844/pexels-photo-39802844.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Cozy orange cat sleeping peacefully inside a warm woven basket" loading="lazy" width="640" height="400">
+  </a>
   <div class="card-body">
     <div class="card-meta">
-      <span>K&amp;H Pet Products</span>
-      <span class="pill pill-neutral">Mid-Range</span>
+      <span class="pill pill-orange">Cat Health</span>
+      <time datetime="2026-12-04">Dec 4, 2026</time>
     </div>
-    <h3 class="card-title"><a href="/products/kh-ez-mount-window-bed.html">K&amp;H Pet Products EZ Mount Window Bed</a></h3>
-    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">The most trusted window-mounted cat hammock, engineered with heavy-duty suction cups, a rigid frame, and zero floor footprint for daily bird-watching.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
-      <span class="pill pill-neutral" style="font-size:0.7rem;">Sunbathers</span><span class="pill pill-neutral" style="font-size:0.7rem;">Bird Watchers</span>
-    </div>
+    <h3 class="card-title"><a href="/guides/best-cat-beds-for-senior-cats.html">Best Cat Beds and Cozy Perches for Senior Cats</a></h3>
+    <p class="card-excerpt">Research-based guide to supportive donut cuddlers, breathable Merino wool caves, foldable lounge cubes, and sunny window hammocks for aging indoor cats.</p>
     <div class="card-footer">
-      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B00YGZACQ2?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-      <a class="btn btn-secondary btn-sm btn-block" href="/products/kh-ez-mount-window-bed.html">Read Full Review</a>
+      <a class="btn btn-soft btn-sm" href="/guides/best-cat-beds-for-senior-cats.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
   </div>
-</article><article class="card" data-product-card data-cat="fountains" data-tier="mid" data-slug="veken-stainless-steel-cat-water-fountain" data-name="Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)" data-index="3" data-search="Veken Stainless Steel Cat Water Fountain (95oz / 2.8L) Veken Fountains &amp; Feeders Mid-Range Picky Drinkers Multi-Cat Homes Chin Acne Prevention Everyday Hydration A hygienic 304 stainless steel fountain with a generous 95oz reservoir, whisper-quiet low-voltage pump, and easy disassembly for weekly scrubbing.">
-  <div class="product-visual" data-cat="fountains">
-  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B0CK1MXC7J -->
-  <span class="pill pill-accent product-visual-badge">Top Pick</span>
-  <button type="button" class="fav-toggle" data-fav-slug="veken-stainless-steel-cat-water-fountain" data-fav-name="Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)" aria-pressed="false" aria-label="Save Veken Stainless Steel Cat Water Fountain (95oz / 2.8L) to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
-  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s4.5 5 4.5 8.5a4.5 4.5 0 0 1-9 0C7.5 8 12 3 12 3Z"/><path d="M4 18h16"/><path d="M6 21h12"/></svg></div>
-  <span class="product-visual-brand">Veken</span>
-  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Fountains &amp; Feeders</span>
-</div>
+</article><article class="card" data-story-card data-story-cat="cat-behaviour" data-search="Best Interactive Toys for Bored Indoor Cats Cat Behaviour Research-backed reviews of the best non-motorized cat toys for solo play, interactive wand sessions, foraging puzzles, and apartment ambush games.">
+  <a class="card-media" href="/guides/best-interactive-toys-for-indoor-cats.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/45170/kittens-cat-cat-puppy-rush-45170.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Playful kittens exploring and rushing playfully together" loading="lazy" width="640" height="400">
+  </a>
   <div class="card-body">
     <div class="card-meta">
-      <span>Veken</span>
-      <span class="pill pill-neutral">Mid-Range</span>
+      <span class="pill pill-orange">Cat Behaviour</span>
+      <time datetime="2026-12-04">Dec 4, 2026</time>
     </div>
-    <h3 class="card-title"><a href="/products/veken-stainless-steel-cat-water-fountain.html">Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)</a></h3>
-    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">A hygienic 304 stainless steel fountain with a generous 95oz reservoir, whisper-quiet low-voltage pump, and easy disassembly for weekly scrubbing.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
-      <span class="pill pill-neutral" style="font-size:0.7rem;">Picky Drinkers</span><span class="pill pill-neutral" style="font-size:0.7rem;">Multi-Cat Homes</span>
-    </div>
+    <h3 class="card-title"><a href="/guides/best-interactive-toys-for-indoor-cats.html">Best Interactive Toys for Bored Indoor Cats</a></h3>
+    <p class="card-excerpt">Research-backed reviews of the best non-motorized cat toys for solo play, interactive wand sessions, foraging puzzles, and apartment ambush games.</p>
     <div class="card-footer">
-      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B0CK1MXC7J?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-      <a class="btn btn-secondary btn-sm btn-block" href="/products/veken-stainless-steel-cat-water-fountain.html">Read Full Review</a>
+      <a class="btn btn-soft btn-sm" href="/guides/best-interactive-toys-for-indoor-cats.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
   </div>
-</article><article class="card" data-product-card data-cat="grooming" data-tier="mid" data-slug="chomchom-roller-pet-hair-remover" data-name="ChomChom Roller Pet Hair Remover" data-index="4" data-search="ChomChom Roller Pet Hair Remover ChomChom Grooming &amp; Litter Accessories Mid-Range Shedding Seasons Sofas &amp; Bedding Multi-Cat Homes Eco-Minded Owners A brilliantly engineered reusable furniture hair roller that lifts embedded cat fur off sofas, cat trees, and duvets without ever buying sticky tape refills.">
-  <div class="product-visual" data-cat="grooming">
-  <!-- TODO: Paste SiteStripe product image HTML into data/products.json ("amazon_image_html") for ASIN B00BAGTNAQ -->
-  <span class="pill pill-accent product-visual-badge">Top Pick</span>
-  <button type="button" class="fav-toggle" data-fav-slug="chomchom-roller-pet-hair-remover" data-fav-name="ChomChom Roller Pet Hair Remover" aria-pressed="false" aria-label="Save ChomChom Roller Pet Hair Remover to favorites"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></button>
-  <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="2"/><path d="M7 11v5"/><path d="M10.3 11v5"/><path d="M13.7 11v5"/><path d="M17 11v5"/><path d="M9 20h6"/></svg></div>
-  <span class="product-visual-brand">ChomChom</span>
-  <span style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Grooming &amp; Litter Accessories</span>
-</div>
+</article><article class="card" data-story-card data-story-cat="cat-behaviour" data-search="Best Cat Enrichment Gear for Small Apartments Cat Behaviour Smart, space-saving enrichment picks—window perches, foldable tunnels, compact tracks, and hunting feeders—that turn small apartments into thriving feline territory.">
+  <a class="card-media" href="/guides/best-cat-enrichment-for-small-apartments.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/4961908/pexels-photo-4961908.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Curious white and gray kitten perched on a living room sofa indoors" loading="lazy" width="640" height="400">
+  </a>
   <div class="card-body">
     <div class="card-meta">
-      <span>ChomChom</span>
-      <span class="pill pill-neutral">Mid-Range</span>
+      <span class="pill pill-orange">Cat Behaviour</span>
+      <time datetime="2026-12-03">Dec 3, 2026</time>
     </div>
-    <h3 class="card-title"><a href="/products/chomchom-roller-pet-hair-remover.html">ChomChom Roller Pet Hair Remover</a></h3>
-    <p style="font-size:0.93rem;color:var(--ink-muted);margin-bottom:12px;">A brilliantly engineered reusable furniture hair roller that lifts embedded cat fur off sofas, cat trees, and duvets without ever buying sticky tape refills.</p>
-    <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
-      <span class="pill pill-neutral" style="font-size:0.7rem;">Shedding Seasons</span><span class="pill pill-neutral" style="font-size:0.7rem;">Sofas &amp; Bedding</span>
-    </div>
+    <h3 class="card-title"><a href="/guides/best-cat-enrichment-for-small-apartments.html">Best Cat Enrichment Gear for Small Apartments</a></h3>
+    <p class="card-excerpt">Smart, space-saving enrichment picks—window perches, foldable tunnels, compact tracks, and hunting feeders—that turn small apartments into thriving feline territory.</p>
     <div class="card-footer">
-      <a class="btn btn-primary btn-sm btn-block" href="https://www.amazon.com/dp/B00BAGTNAQ?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-      <a class="btn btn-secondary btn-sm btn-block" href="/products/chomchom-roller-pet-hair-remover.html">Read Full Review</a>
+      <a class="btn btn-soft btn-sm" href="/guides/best-cat-enrichment-for-small-apartments.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-story-card data-story-cat="cat-care" data-search="Best Cat Grooming Brushes and Fur Removers for Heavy Shedders Cat Care How to control seasonal cat shedding at the source and on upholstery using research-backed undercoat tools and reusable furniture rollers.">
+  <a class="card-media" href="/guides/best-cat-grooming-brushes-for-shedding.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/5270658/pexels-photo-5270658.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Close-up portrait of a fluffy domestic long-haired cat with a soft coat" loading="lazy" width="640" height="400">
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-orange">Cat Care</span>
+      <time datetime="2026-12-03">Dec 3, 2026</time>
+    </div>
+    <h3 class="card-title"><a href="/guides/best-cat-grooming-brushes-for-shedding.html">Best Cat Grooming Brushes and Fur Removers for Heavy Shedders</a></h3>
+    <p class="card-excerpt">How to control seasonal cat shedding at the source and on upholstery using research-backed undercoat tools and reusable furniture rollers.</p>
+    <div class="card-footer">
+      <a class="btn btn-soft btn-sm" href="/guides/best-cat-grooming-brushes-for-shedding.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-story-card data-story-cat="cat-care" data-search="How to Choose the Right Cat Bed for Your Cat&#39;s Sleeping Style Cat Care Stop buying cat beds your cat ignores. Learn how to match sleeping postures, room temperatures, and materials to beds your cat will actually use daily.">
+  <a class="card-media" href="/guides/how-to-choose-the-right-cat-bed.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/866496/pexels-photo-866496.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Gray and white cat curled comfortably on a soft cushioned pillow" loading="lazy" width="640" height="400">
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-orange">Cat Care</span>
+      <time datetime="2026-12-02">Dec 2, 2026</time>
+    </div>
+    <h3 class="card-title"><a href="/guides/how-to-choose-the-right-cat-bed.html">How to Choose the Right Cat Bed for Your Cat&#39;s Sleeping Style</a></h3>
+    <p class="card-excerpt">Stop buying cat beds your cat ignores. Learn how to match sleeping postures, room temperatures, and materials to beds your cat will actually use daily.</p>
+    <div class="card-footer">
+      <a class="btn btn-soft btn-sm" href="/guides/how-to-choose-the-right-cat-bed.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-story-card data-story-cat="cat-behaviour" data-search="How to Stop a Cat From Scratching Your Furniture (Without Stress) Cat Behaviour A humane, practical blueprint for redirecting furniture scratching using height, texture, placement, and positive reinforcement—no spray bottles needed." data-story-hidden="true" style="display:none;">
+  <a class="card-media" href="/guides/how-to-stop-cat-scratching-furniture.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/39676512/pexels-photo-39676512.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Domestic cat resting calmly on a cozy patterned living room sofa" loading="lazy" width="640" height="400">
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-orange">Cat Behaviour</span>
+      <time datetime="2026-12-02">Dec 2, 2026</time>
+    </div>
+    <h3 class="card-title"><a href="/guides/how-to-stop-cat-scratching-furniture.html">How to Stop a Cat From Scratching Your Furniture (Without Stress)</a></h3>
+    <p class="card-excerpt">A humane, practical blueprint for redirecting furniture scratching using height, texture, placement, and positive reinforcement—no spray bottles needed.</p>
+    <div class="card-footer">
+      <a class="btn btn-soft btn-sm" href="/guides/how-to-stop-cat-scratching-furniture.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-story-card data-story-cat="cat-nutrition" data-search="How to Introduce a Suspicious Cat to a Water Fountain Cat Nutrition A patient, stress-free 7-day transition guide to help hesitant or noise-sensitive indoor cats accept and love a circulating water fountain." data-story-hidden="true" style="display:none;">
+  <a class="card-media" href="/guides/how-to-introduce-cat-to-water-fountain.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/35912493/pexels-photo-35912493.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Fluffy white kitten observing curiously indoors near a bright doorway" loading="lazy" width="640" height="400">
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-orange">Cat Nutrition</span>
+      <time datetime="2026-12-01">Dec 1, 2026</time>
+    </div>
+    <h3 class="card-title"><a href="/guides/how-to-introduce-cat-to-water-fountain.html">How to Introduce a Suspicious Cat to a Water Fountain</a></h3>
+    <p class="card-excerpt">A patient, stress-free 7-day transition guide to help hesitant or noise-sensitive indoor cats accept and love a circulating water fountain.</p>
+    <div class="card-footer">
+      <a class="btn btn-soft btn-sm" href="/guides/how-to-introduce-cat-to-water-fountain.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-story-card data-story-cat="cat-behaviour" data-search="Practical Indoor Cat Enrichment Ideas for Bored Cats Cat Behaviour Everyday routines, foraging games, sensory stations, and low-cost environmental tweaks that turn restless indoor cats into calm, satisfied companions." data-story-hidden="true" style="display:none;">
+  <a class="card-media" href="/guides/indoor-cat-enrichment-ideas-for-bored-cats.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/40289473/pexels-photo-40289473.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Fluffy kitten perched alertly on a warm indoor couch" loading="lazy" width="640" height="400">
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-orange">Cat Behaviour</span>
+      <time datetime="2026-12-01">Dec 1, 2026</time>
+    </div>
+    <h3 class="card-title"><a href="/guides/indoor-cat-enrichment-ideas-for-bored-cats.html">Practical Indoor Cat Enrichment Ideas for Bored Cats</a></h3>
+    <p class="card-excerpt">Everyday routines, foraging games, sensory stations, and low-cost environmental tweaks that turn restless indoor cats into calm, satisfied companions.</p>
+    <div class="card-footer">
+      <a class="btn btn-soft btn-sm" href="/guides/indoor-cat-enrichment-ideas-for-bored-cats.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-story-card data-story-cat="cat-health" data-search="The Clean Litter Area Buying Guide (Mats, Pails &amp; Odor Control) Cat Health How to design a low-odor, low-tracking indoor litter station using proven odor-sealing pails, paw-friendly mats, and smart placement rules." data-story-hidden="true" style="display:none;">
+  <a class="card-media" href="/guides/cat-litter-area-setup-buying-guide.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/40933354/pexels-photo-40933354.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Fluffy calico cat relaxing cleanly indoors on a neat floor" loading="lazy" width="640" height="400">
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-orange">Cat Health</span>
+      <time datetime="2026-11-30">Nov 30, 2026</time>
+    </div>
+    <h3 class="card-title"><a href="/guides/cat-litter-area-setup-buying-guide.html">The Clean Litter Area Buying Guide (Mats, Pails &amp; Odor Control)</a></h3>
+    <p class="card-excerpt">How to design a low-odor, low-tracking indoor litter station using proven odor-sealing pails, paw-friendly mats, and smart placement rules.</p>
+    <div class="card-footer">
+      <a class="btn btn-soft btn-sm" href="/guides/cat-litter-area-setup-buying-guide.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-story-card data-story-cat="cat-care" data-search="First-Time Indoor Cat Starter Gear Buying Guide (What to Buy &amp; Skip) Cat Care A clear, no-regret starter checklist for new cat parents—focusing on durable essentials across scratching, hydration, sleep, play, and litter care." data-story-hidden="true" style="display:none;">
+  <a class="card-media" href="/guides/first-time-indoor-cat-starter-gear-buying-guide.html" tabindex="-1" aria-hidden="true">
+    <img src="https://images.pexels.com/photos/12481529/pexels-photo-12481529.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940" alt="Bright-eyed curious kitten settling comfortably into a new indoor home" loading="lazy" width="640" height="400">
+  </a>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-orange">Cat Care</span>
+      <time datetime="2026-11-29">Nov 29, 2026</time>
+    </div>
+    <h3 class="card-title"><a href="/guides/first-time-indoor-cat-starter-gear-buying-guide.html">First-Time Indoor Cat Starter Gear Buying Guide (What to Buy &amp; Skip)</a></h3>
+    <p class="card-excerpt">A clear, no-regret starter checklist for new cat parents—focusing on durable essentials across scratching, hydration, sleep, play, and litter care.</p>
+    <div class="card-footer">
+      <a class="btn btn-soft btn-sm" href="/guides/first-time-indoor-cat-starter-gear-buying-guide.html">Read Story <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
     </div>
   </div>
 </article>
       </div>
 
-      <div style="margin-top:36px;">
-        <h3>Quick Top-Pick Comparison</h3>
-        <div class="table-wrap" role="region" aria-label="Top picks comparison table" tabindex="0">
-          <table>
-            <thead>
-              <tr>
-                <th scope="col">Product</th>
-                <th scope="col">Category</th>
-                <th scope="col">Best For</th>
-                <th scope="col">Tier</th>
-                <th scope="col">Action</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><a href="/products/catstages-tower-of-tracks.html"><strong>Catstages Tower of Tracks Interactive Cat Toy</strong></a></td>
-                <td>Toys</td>
-                <td>Indoor Cats, Kittens</td>
-                <td><span class="pill pill-neutral">Budget-Friendly</span></td>
-                <td><a href="https://www.amazon.com/dp/B00DT2WL26?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
-              </tr><tr>
-                <td><a href="/products/smartcat-ultimate-scratching-post.html"><strong>SmartCat Ultimate Scratching Post (32-Inch)</strong></a></td>
-                <td>Scratchers &amp; Trees</td>
-                <td>Large Cats, Full-Body Stretchers</td>
-                <td><span class="pill pill-neutral">Premium</span></td>
-                <td><a href="https://www.amazon.com/dp/B000634MH8?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
-              </tr><tr>
-                <td><a href="/products/kh-ez-mount-window-bed.html"><strong>K&amp;H Pet Products EZ Mount Window Bed</strong></a></td>
-                <td>Beds &amp; Hammocks</td>
-                <td>Sunbathers, Bird Watchers</td>
-                <td><span class="pill pill-neutral">Mid-Range</span></td>
-                <td><a href="https://www.amazon.com/dp/B00YGZACQ2?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
-              </tr><tr>
-                <td><a href="/products/veken-stainless-steel-cat-water-fountain.html"><strong>Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)</strong></a></td>
-                <td>Fountains &amp; Feeders</td>
-                <td>Picky Drinkers, Multi-Cat Homes</td>
-                <td><span class="pill pill-neutral">Mid-Range</span></td>
-                <td><a href="https://www.amazon.com/dp/B0CK1MXC7J?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
-              </tr><tr>
-                <td><a href="/products/chomchom-roller-pet-hair-remover.html"><strong>ChomChom Roller Pet Hair Remover</strong></a></td>
-                <td>Grooming &amp; Litter Accessories</td>
-                <td>Shedding Seasons, Sofas &amp; Bedding</td>
-                <td><span class="pill pill-neutral">Mid-Range</span></td>
-                <td><a href="https://www.amazon.com/dp/B00BAGTNAQ?tag=catastrophy02-20" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+      
+      <div style="text-align:center;margin-top:28px;">
+        <button id="load-more-stories" type="button" class="btn btn-secondary">Load More Stories</button>
       </div>
     </div>
   </section>
 
-  <section class="section" id="quiz">
-    <div class="container">
-      <section class="quiz-box" aria-labelledby="quiz-heading">
-  <span class="pill pill-accent" style="margin-bottom:10px;">Interactive Product Matcher</span>
-  <h2 id="quiz-heading" style="margin-bottom:8px;">Find the Right Gear for Your Cat</h2>
-  <p class="section-sub">Answer four quick questions about your cat and we will match tailored picks from our 20 researched essentials.</p>
-  <form id="cat-finder-quiz">
-    <div class="quiz-grid">
-      <fieldset class="quiz-fieldset">
-        <legend>1. Cat's Life Stage</legend>
-        <div class="quiz-options">
-          <div class="quiz-option"><input type="radio" id="q-age-kitten" name="age" value="kitten"><label for="q-age-kitten">Kitten (under 1 yr)</label></div>
-          <div class="quiz-option"><input type="radio" id="q-age-adult" name="age" value="adult" checked><label for="q-age-adult">Adult (1–9 yrs)</label></div>
-          <div class="quiz-option"><input type="radio" id="q-age-senior" name="age" value="senior"><label for="q-age-senior">Senior (10+ yrs)</label></div>
-        </div>
-      </fieldset>
-      <fieldset class="quiz-fieldset">
-        <legend>2. Body Size</legend>
-        <div class="quiz-options">
-          <div class="quiz-option"><input type="radio" id="q-size-small" name="size" value="small"><label for="q-size-small">Small (under 8 lbs)</label></div>
-          <div class="quiz-option"><input type="radio" id="q-size-medium" name="size" value="medium" checked><label for="q-size-medium">Average (8–12 lbs)</label></div>
-          <div class="quiz-option"><input type="radio" id="q-size-large" name="size" value="large"><label for="q-size-large">Large (13+ lbs)</label></div>
-        </div>
-      </fieldset>
-      <fieldset class="quiz-fieldset">
-        <legend>3. Personality Streak</legend>
-        <div class="quiz-options">
-          <div class="quiz-option"><input type="radio" id="q-pers-playful" name="personality" value="playful" checked><label for="q-pers-playful">Playful Hunter</label></div>
-          <div class="quiz-option"><input type="radio" id="q-pers-curious" name="personality" value="curious"><label for="q-pers-curious">Curious Explorer</label></div>
-          <div class="quiz-option"><input type="radio" id="q-pers-lounger" name="personality" value="lounger"><label for="q-pers-lounger">Cozy Lounger</label></div>
-          <div class="quiz-option"><input type="radio" id="q-pers-shy" name="personality" value="shy"><label for="q-pers-shy">Shy Burrower</label></div>
-        </div>
-      </fieldset>
-      <fieldset class="quiz-fieldset">
-        <legend>4. Preferred Budget Tier</legend>
-        <div class="quiz-options">
-          <div class="quiz-option"><input type="radio" id="q-bud-any" name="budget" value="any" checked><label for="q-bud-any">Any Tier</label></div>
-          <div class="quiz-option"><input type="radio" id="q-bud-budget" name="budget" value="budget"><label for="q-bud-budget">Budget-Friendly</label></div>
-          <div class="quiz-option"><input type="radio" id="q-bud-mid" name="budget" value="mid"><label for="q-bud-mid">Mid-Range</label></div>
-          <div class="quiz-option"><input type="radio" id="q-bud-premium" name="budget" value="premium"><label for="q-bud-premium">Premium</label></div>
-        </div>
-      </fieldset>
-    </div>
-    <button type="submit" class="btn btn-accent">Show Tailored Recommendations <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
-  </form>
-  <div id="quiz-results" aria-live="polite"></div>
-</section>
-    </div>
-  </section>
-
-  <section class="section section-tinted">
+  <!-- 5. CATEGORY DISCOVERY -->
+  <section class="section">
     <div class="container">
       <div class="section-head">
         <div>
-          <h2>Latest Research Guides &amp; Roundups</h2>
-          <p class="section-sub">Practical, jargon-free articles with comparison tables, clear trade-offs, and step-by-step advice.</p>
+          <h2>Explore by Topic</h2>
+          <p class="section-sub">Dive straight into the corners of feline life you are most curious about today.</p>
         </div>
-        <a class="btn btn-secondary btn-sm" href="/guides/">Read all 12 guides</a>
       </div>
-      <div class="grid-3">
-        
-          <article class="card">
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="pill pill-accent">Roundup</span>
-                <span>7 min read</span>
-              </div>
-              <h3 class="card-title"><a href="/guides/best-cat-beds-for-senior-cats.html">Best Cat Beds and Cozy Perches for Senior Cats</a></h3>
-              <p style="font-size:0.93rem;color:var(--ink-muted);">Research-based guide to supportive donut cuddlers, breathable Merino wool caves, foldable lounge cubes, and sunny window hammocks for aging indoor cats.</p>
-              <div class="card-footer">
-                <a class="btn btn-secondary btn-sm" href="/guides/best-cat-beds-for-senior-cats.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              </div>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="pill pill-accent">Roundup</span>
-                <span>7 min read</span>
-              </div>
-              <h3 class="card-title"><a href="/guides/best-cat-enrichment-for-small-apartments.html">Best Cat Enrichment Gear for Small Apartments</a></h3>
-              <p style="font-size:0.93rem;color:var(--ink-muted);">Smart, space-saving enrichment picks—window perches, foldable tunnels, compact tracks, and hunting feeders—that turn small apartments into thriving feline territory.</p>
-              <div class="card-footer">
-                <a class="btn btn-secondary btn-sm" href="/guides/best-cat-enrichment-for-small-apartments.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              </div>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="pill pill-accent">Roundup</span>
-                <span>6 min read</span>
-              </div>
-              <h3 class="card-title"><a href="/guides/best-cat-grooming-brushes-for-shedding.html">Best Cat Grooming Brushes and Fur Removers for Heavy Shedders</a></h3>
-              <p style="font-size:0.93rem;color:var(--ink-muted);">How to control seasonal cat shedding at the source and on upholstery using research-backed undercoat tools and reusable furniture rollers.</p>
-              <div class="card-footer">
-                <a class="btn btn-secondary btn-sm" href="/guides/best-cat-grooming-brushes-for-shedding.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              </div>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="pill pill-accent">Roundup</span>
-                <span>7 min read</span>
-              </div>
-              <h3 class="card-title"><a href="/guides/best-cat-water-fountains-stainless-steel-ceramic.html">Best Cat Water Fountains and Hydration Setups for Picky Drinkers</a></h3>
-              <p style="font-size:0.93rem;color:var(--ink-muted);">Compare stainless steel fountains, multi-flow flower fountains, and whisker-friendly raised ceramic bowls to help indoor cats drink comfortably every day.</p>
-              <div class="card-footer">
-                <a class="btn btn-secondary btn-sm" href="/guides/best-cat-water-fountains-stainless-steel-ceramic.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              </div>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="pill pill-accent">Roundup</span>
-                <span>7 min read</span>
-              </div>
-              <h3 class="card-title"><a href="/guides/best-interactive-toys-for-indoor-cats.html">Best Interactive Toys for Bored Indoor Cats</a></h3>
-              <p style="font-size:0.93rem;color:var(--ink-muted);">Research-backed reviews of the best non-motorized cat toys for solo play, interactive wand sessions, foraging puzzles, and apartment ambush games.</p>
-              <div class="card-footer">
-                <a class="btn btn-secondary btn-sm" href="/guides/best-interactive-toys-for-indoor-cats.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              </div>
-            </div>
-          </article>
-          <article class="card">
-            <div class="card-body">
-              <div class="card-meta">
-                <span class="pill pill-accent">Roundup</span>
-                <span>7 min read</span>
-              </div>
-              <h3 class="card-title"><a href="/guides/best-scratching-posts-for-large-cats.html">Best Scratching Posts and Trees for Large Cats</a></h3>
-              <p style="font-size:0.93rem;color:var(--ink-muted);">A practical, research-backed guide to tall sisal scratching posts, wide cardboard lounges, and stable multi-level trees built for heavy indoor cats.</p>
-              <div class="card-footer">
-                <a class="btn btn-secondary btn-sm" href="/guides/best-scratching-posts-for-large-cats.html">Read Guide <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-              </div>
-            </div>
-          </article>
+      <div class="cat-discovery-grid">
+        <a class="cat-card" href="/stories/?category=cat-care">
+            <span class="cat-card-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></span>
+            <span class="cat-card-name">Cat Care</span>
+            <span class="cat-card-count">4 stories</span>
+          </a><a class="cat-card" href="/stories/?category=cat-health">
+            <span class="cat-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span class="cat-card-name">Cat Health</span>
+            <span class="cat-card-count">2 stories</span>
+          </a><a class="cat-card" href="/stories/?category=cat-nutrition">
+            <span class="cat-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></span>
+            <span class="cat-card-name">Cat Nutrition</span>
+            <span class="cat-card-count">2 stories</span>
+          </a><a class="cat-card" href="/stories/?category=cat-behaviour">
+            <span class="cat-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></span>
+            <span class="cat-card-name">Cat Behaviour</span>
+            <span class="cat-card-count">4 stories</span>
+          </a><a class="cat-card" href="/stories/?category=cat-breeds">
+            <span class="cat-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5c.67 0 1.35.09 2 .26 1.78-2 5.03-2.84 6.42-2.26 1.4.58-.42 7-.42 7 .57 1.07 1 2.24 1 3.44C21 17.9 16.97 21 12 21s-9-3-9-7.56c0-1.25.5-2.4 1-3.44 0 0-1.89-6.42-.5-7 1.39-.58 4.72.23 6.5 2.23A9.04 9.04 0 0 1 12 5Z"/><path d="M8 14v.5"/><path d="M16 14v.5"/><path d="M11.25 16.25h1.5L12 17l-.75-.75Z"/></svg></span>
+            <span class="cat-card-name">Cat Breeds</span>
+            <span class="cat-card-count">1 story</span>
+          </a><a class="cat-card" href="/stories/?category=funny-cats">
+            <span class="cat-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg></span>
+            <span class="cat-card-name">Funny Cats</span>
+            <span class="cat-card-count">1 story</span>
+          </a><a class="cat-card" href="/stories/?category=cat-facts">
+            <span class="cat-card-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+            <span class="cat-card-name">Cat Facts</span>
+            <span class="cat-card-count">1 story</span>
+          </a>
       </div>
     </div>
   </section>
+
+  <!-- 6. COMPACT FEATURED STORE PREVIEW -->
+  <section class="section section-cream" aria-labelledby="store-preview-heading">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="pill pill-neutral" style="margin-bottom:8px;">From the Cat Store</span>
+          <h2 id="store-preview-heading" style="margin-bottom:6px;">A little something for your feline friend.</h2>
+          <p class="section-sub">Thoughtfully selected everyday essentials—kept neatly in our dedicated Cat Store whenever you need gear ideas.</p>
+        </div>
+        <a class="btn btn-primary" href="/store/">Explore Cat Store <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+
+      <div class="grid-4">
+        <article class="card" data-product-card data-cat="cat-toys" data-tier="budget" data-verified-price="0" data-slug="catstages-tower-of-tracks" data-name="Catstages Tower of Tracks Interactive Cat Toy" data-index="0" data-search="Catstages Tower of Tracks Interactive Cat Toy Catstages Cat Toys Indoor Cats Kittens Solo Play Multi-Cat Homes A remarkably simple three-tier ball track that keeps solo indoor cats batting and swatting for months with zero batteries or electronics to wear out.">
+  <div class="product-visual">
+    <!-- TODO: Authorized PA-API product image loads automatically when synced, or paste SiteStripe HTML into data/products.json ("amazon_image_html") for ASIN B00DT2WL26 -->
+    <span class="pill pill-teal product-visual-badge">Top Pick</span>
     
+    <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 8.5c2 2 5 2 7 0"/><path d="M8.5 15.5c2-2 5-2 7 0"/><circle cx="12" cy="12" r="2"/></svg></div>
+    <span class="product-visual-brand">Catstages</span>
+    <span style="font-size:0.78rem;color:var(--ink-secondary);margin-top:4px;">Cat Toys</span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-neutral">Cat Toys</span>
+      <span>Catstages</span>
+    </div>
+    <h3 class="card-title"><a href="/products/catstages-tower-of-tracks.html">Catstages Tower of Tracks Interactive Cat Toy</a></h3>
+    <p class="card-excerpt">A remarkably simple three-tier ball track that keeps solo indoor cats batting and swatting for months with zero batteries or electronics to wear out.</p>
     
+    <div class="card-footer">
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/catstages-tower-of-tracks.html">View Product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-product-card data-cat="cat-beds-and-furniture" data-tier="premium" data-verified-price="0" data-slug="smartcat-ultimate-scratching-post" data-name="SmartCat Ultimate Scratching Post (32-Inch)" data-index="1" data-search="SmartCat Ultimate Scratching Post (32-Inch) SmartCat Cat Beds and Furniture Large Cats Full-Body Stretchers Furniture Protection Multi-Cat Homes The benchmark tall vertical scratching post: 32 inches of tightly woven fibrous sisal on a heavy 16x16-inch base that refuses to wobble under large cats.">
+  <div class="product-visual">
+    <!-- TODO: Authorized PA-API product image loads automatically when synced, or paste SiteStripe HTML into data/products.json ("amazon_image_html") for ASIN B000634MH8 -->
+    <span class="pill pill-teal product-visual-badge">Top Pick</span>
+    
+    <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14c0-4 3.5-7 9-7s9 3 9 7v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3Z"/><path d="M7 15c1.5-1.2 3.2-1.8 5-1.8s3.5.6 5 1.8"/></svg></div>
+    <span class="product-visual-brand">SmartCat</span>
+    <span style="font-size:0.78rem;color:var(--ink-secondary);margin-top:4px;">Cat Beds and Furniture</span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-neutral">Cat Beds and Furniture</span>
+      <span>SmartCat</span>
+    </div>
+    <h3 class="card-title"><a href="/products/smartcat-ultimate-scratching-post.html">SmartCat Ultimate Scratching Post (32-Inch)</a></h3>
+    <p class="card-excerpt">The benchmark tall vertical scratching post: 32 inches of tightly woven fibrous sisal on a heavy 16x16-inch base that refuses to wobble under large cats.</p>
+    
+    <div class="card-footer">
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/smartcat-ultimate-scratching-post.html">View Product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-product-card data-cat="cat-beds-and-furniture" data-tier="mid" data-verified-price="0" data-slug="kh-ez-mount-window-bed" data-name="K&amp;H Pet Products EZ Mount Window Bed" data-index="2" data-search="K&amp;H Pet Products EZ Mount Window Bed K&amp;H Pet Products Cat Beds and Furniture Sunbathers Bird Watchers Small Apartments Large Cats The most trusted window-mounted cat hammock, engineered with heavy-duty suction cups, a rigid frame, and zero floor footprint for daily bird-watching.">
+  <div class="product-visual">
+    <!-- TODO: Authorized PA-API product image loads automatically when synced, or paste SiteStripe HTML into data/products.json ("amazon_image_html") for ASIN B00YGZACQ2 -->
+    <span class="pill pill-teal product-visual-badge">Top Pick</span>
+    
+    <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14c0-4 3.5-7 9-7s9 3 9 7v3a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3v-3Z"/><path d="M7 15c1.5-1.2 3.2-1.8 5-1.8s3.5.6 5 1.8"/></svg></div>
+    <span class="product-visual-brand">K&amp;H Pet Products</span>
+    <span style="font-size:0.78rem;color:var(--ink-secondary);margin-top:4px;">Cat Beds and Furniture</span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-neutral">Cat Beds and Furniture</span>
+      <span>K&amp;H Pet Products</span>
+    </div>
+    <h3 class="card-title"><a href="/products/kh-ez-mount-window-bed.html">K&amp;H Pet Products EZ Mount Window Bed</a></h3>
+    <p class="card-excerpt">The most trusted window-mounted cat hammock, engineered with heavy-duty suction cups, a rigid frame, and zero floor footprint for daily bird-watching.</p>
+    
+    <div class="card-footer">
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/kh-ez-mount-window-bed.html">View Product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article><article class="card" data-product-card data-cat="feeding-and-nutrition" data-tier="mid" data-verified-price="0" data-slug="veken-stainless-steel-cat-water-fountain" data-name="Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)" data-index="3" data-search="Veken Stainless Steel Cat Water Fountain (95oz / 2.8L) Veken Feeding and Nutrition Picky Drinkers Multi-Cat Homes Chin Acne Prevention Everyday Hydration A hygienic 304 stainless steel fountain with a generous 95oz reservoir, whisper-quiet low-voltage pump, and easy disassembly for weekly scrubbing.">
+  <div class="product-visual">
+    <!-- TODO: Authorized PA-API product image loads automatically when synced, or paste SiteStripe HTML into data/products.json ("amazon_image_html") for ASIN B0CK1MXC7J -->
+    <span class="pill pill-teal product-visual-badge">Top Pick</span>
+    
+    <div class="product-visual-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s4.5 5 4.5 8.5a4.5 4.5 0 0 1-9 0C7.5 8 12 3 12 3Z"/><path d="M4 18h16"/><path d="M6 21h12"/></svg></div>
+    <span class="product-visual-brand">Veken</span>
+    <span style="font-size:0.78rem;color:var(--ink-secondary);margin-top:4px;">Feeding and Nutrition</span>
+  </div>
+  <div class="card-body">
+    <div class="card-meta">
+      <span class="pill pill-neutral">Feeding and Nutrition</span>
+      <span>Veken</span>
+    </div>
+    <h3 class="card-title"><a href="/products/veken-stainless-steel-cat-water-fountain.html">Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)</a></h3>
+    <p class="card-excerpt">A hygienic 304 stainless steel fountain with a generous 95oz reservoir, whisper-quiet low-voltage pump, and easy disassembly for weekly scrubbing.</p>
+    
+    <div class="card-footer">
+      <a class="btn btn-secondary btn-sm btn-block" href="/products/veken-stainless-steel-cat-water-fountain.html">View Product <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</article>
+      </div>
+
+      <aside class="disclosure-bar" aria-label="Affiliate disclosure">
+  <div><strong>Affiliate Notice:</strong> As an Amazon Associate I earn from qualifying purchases. Catastrophy links to third-party retailers and does not manufacture or sell these products directly.</div>
+  <a href="/disclaimer.html">Full disclosure</a>
+</aside>
+    </div>
+  </section>
   </main>
 
   
@@ -483,55 +519,63 @@
             <img class="brand-logo" src="/favicon.svg" alt="" width="34" height="34">
             <span>Catastrophy</span>
           </a>
-          <p style="font-size:0.92rem;color:var(--ink-muted);max-width:34ch;">Independent, research-backed indoor cat gear reviews and practical care guides built to help cat parents buy once and buy well.</p>
+          <p style="font-size:0.92rem;color:var(--ink-secondary);max-width:34ch;">A warm, curious cat lifestyle magazine sharing stories, feline care guides, and a thoughtfully curated Cat Store.</p>
+          <p style="font-size:0.86rem;margin-top:10px;">
+            <a href="https://facebook.com/755219111014730" rel="noopener noreferrer" target="_blank">Follow Catastrophy on Facebook <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+          </p>
         </div>
         <div>
-          <h2 class="footer-heading">Categories</h2>
+          <h2 class="footer-heading">Magazine</h2>
           <ul class="footer-links">
-            <li><a href="/shop.html?category=toys">Toys</a></li><li><a href="/shop.html?category=scratchers">Scratchers &amp; Trees</a></li><li><a href="/shop.html?category=beds">Beds &amp; Hammocks</a></li><li><a href="/shop.html?category=fountains">Fountains &amp; Feeders</a></li><li><a href="/shop.html?category=grooming">Grooming &amp; Litter Accessories</a></li>
+            <li><a href="/stories/">All Stories</a></li>
+            <li><a href="/stories/?category=cat-care">Cat Care</a></li>
+            <li><a href="/stories/?category=cat-breeds">Cat Breeds</a></li>
+            <li><a href="/stories/?category=cat-behaviour">Cat Behaviour</a></li>
+            <li><a href="/stories/?category=funny-cats">Funny Cats &amp; Facts</a></li>
           </ul>
         </div>
         <div>
-          <h2 class="footer-heading">Explore</h2>
+          <h2 class="footer-heading">Cat Store</h2>
           <ul class="footer-links">
-            <li><a href="/shop.html">All 20 Reviewed Products</a></li>
-            <li><a href="/guides/">Guides &amp; Roundups</a></li>
+            <li><a href="/store/">Browse Cat Store</a></li>
+            <li><a href="/store/?category=cat-toys">Cat Toys</a></li>
+            <li><a href="/store/?category=cat-beds-and-furniture">Beds &amp; Furniture</a></li>
+            <li><a href="/store/?category=feeding-and-nutrition">Feeding &amp; Nutrition</a></li>
             <li><a href="/quiz.html">Product Finder Quiz</a></li>
-            <li><a href="/about.html">About Our Research</a></li>
-            <li><a href="/contact.html">Contact</a></li>
           </ul>
         </div>
         <div>
-          <h2 class="footer-heading">Policies</h2>
+          <h2 class="footer-heading">About &amp; Policies</h2>
           <ul class="footer-links">
-            <li><a href="/disclaimer.html">Affiliate Disclosure</a></li>
+            <li><a href="/about.html">About Catastrophy</a></li>
+            <li><a href="/contact.html">Contact</a></li>
             <li><a href="/privacy-policy.html">Privacy Policy</a></li>
             <li><a href="/terms.html">Terms of Service</a></li>
-            <li><a href="/sitemap.xml">XML Sitemap</a></li>
+            <li><a href="/disclaimer.html">Affiliate Disclosure</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-disclosure">
-        <strong>Amazon Affiliate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Product information is based on independent research of specifications and owner feedback; informational content is never a substitute for licensed veterinary care. <a href="/disclaimer.html">Read full disclosure</a>.
+        <strong>Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Editorial articles are written for everyday cat enthusiasts and do not replace licensed veterinary care. Stock photography is transparently credited to its creators. <a href="/disclaimer.html">Read full affiliate disclosure</a>.
       </div>
 
       <div class="footer-bottom">
         <span>&copy; 2026 Catastrophy (catastrophy.protechsystems.lk). All rights reserved.</span>
-        <span>Last site review: 2026-12-05</span>
+        <span>Updated 2026-12-06</span>
       </div>
     </div>
   </footer>
 
-  <!-- Global Search Modal -->
+  <!-- Search Modal -->
   <div id="search-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
     <div class="modal-panel">
       <div class="modal-head">
-        <h2 id="search-modal-title" style="margin:0;font-size:1.25rem;">Search Products &amp; Guides</h2>
+        <h2 id="search-modal-title" style="margin:0;font-size:1.3rem;">Search Catastrophy</h2>
         <button id="close-search" type="button" class="icon-btn" aria-label="Close search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
       </div>
-      <label for="global-search-input" class="sr-only">Search catalog</label>
-      <input id="global-search-input" type="search" class="input" style="width:100%;" placeholder="Search scratcher, fountain, senior bed, litter mat...">
+      <label for="global-search-input" class="sr-only">Search stories and products</label>
+      <input id="global-search-input" type="search" class="input" style="width:100%;" placeholder="Search cat stories, breeds, care tips, or store items...">
       <ul id="global-search-results" class="search-results" aria-live="polite"></ul>
     </div>
   </div>
@@ -540,17 +584,17 @@
   <div id="favorites-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="favorites-modal-title">
     <div class="modal-panel">
       <div class="modal-head">
-        <h2 id="favorites-modal-title" style="margin:0;font-size:1.25rem;">Saved Shortlist</h2>
+        <h2 id="favorites-modal-title" style="margin:0;font-size:1.3rem;">Saved Cat Store Shortlist</h2>
         <button id="close-favorites" type="button" class="icon-btn" aria-label="Close saved list"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
       </div>
-      <p style="font-size:0.88rem;color:var(--ink-muted);margin-bottom:10px;">Saved locally in your browser so you can compare picks anytime.</p>
+      <p style="font-size:0.88rem;color:var(--ink-secondary);margin-bottom:10px;">Saved locally in your browser so you can revisit items anytime.</p>
       <ul id="favorites-list" class="search-results" aria-live="polite"></ul>
     </div>
   </div>
 
-  <!-- Lightweight Privacy-Friendly Cookie Notice -->
+  <!-- Lightweight Privacy Notice -->
   <aside id="cookie-banner" class="cookie-banner" aria-label="Cookie and storage notice">
-    <p style="margin:0;color:var(--ink-muted);"><strong style="color:var(--ink);">Privacy-first notice:</strong> We use local browser storage only for your theme choice and saved shortlist. Outbound Amazon links use Amazon Associates tracking cookies. <a href="/privacy-policy.html">Privacy Policy</a></p>
+    <p style="margin:0;color:var(--ink-secondary);"><strong style="color:var(--ink);">Warm &amp; privacy-friendly:</strong> We only use browser storage for your theme and saved store items. Outbound Amazon links use Amazon Associates cookies. <a href="/privacy-policy.html">Privacy Policy</a></p>
     <div style="display:flex;justify-content:flex-end;">
       <button id="cookie-accept" type="button" class="btn btn-primary btn-sm">Got it</button>
     </div>

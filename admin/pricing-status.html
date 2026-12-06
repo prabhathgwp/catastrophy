@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin — Amazon US Pricing Sync Overview | Catastrophy</title>
+  <meta name="description" content="Read-only administrative overview of Amazon US PA-API pricing synchronization status.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://catastrophy.protechsystems.lk/admin/pricing-status.html">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta name="theme-color" content="#FFF9F0">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Catastrophy">
+  <meta property="og:title" content="Admin — Amazon US Pricing Sync Overview | Catastrophy">
+  <meta property="og:description" content="Read-only administrative overview of Amazon US PA-API pricing synchronization status.">
+  <meta property="og:url" content="https://catastrophy.protechsystems.lk/admin/pricing-status.html">
+  <meta property="og:image" content="https://images.pexels.com/photos/4591052/pexels-photo-4591052.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Admin — Amazon US Pricing Sync Overview | Catastrophy">
+  <meta name="twitter:description" content="Read-only administrative overview of Amazon US PA-API pricing synchronization status.">
+  <meta name="twitter:image" content="https://images.pexels.com/photos/4591052/pexels-photo-4591052.jpeg?auto=compress&amp;cs=tinysrgb&amp;h=650&amp;w=940">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&display=swap" rel="stylesheet">
+  <script>
+    (function(){try{var t=localStorage.getItem("catastrophy_theme");if(t==="dark"||(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)){document.documentElement.setAttribute("data-theme","dark");}}catch(e){}})();
+  </script>
+  <link rel="stylesheet" href="/assets/css/main.css">
+  
+</head>
+<body class="">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/">
+        <img class="brand-logo" src="/favicon.svg" alt="" width="40" height="40">
+        <span>Catastrophy</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a class="nav-link" href="/">Home</a><a class="nav-link" href="/stories/">Stories</a><a class="nav-link" href="/stories/?category=cat-care">Cat Care</a><a class="nav-link" href="/stories/?category=cat-breeds">Breeds</a><a class="nav-link nav-link-store" href="/store/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>&nbsp;Cat Store</a><a class="nav-link" href="/about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="open-search" type="button" class="icon-btn" aria-label="Search stories and Cat Store">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="sr-only">Search</span>
+        </button>
+        <button id="open-favorites" type="button" class="icon-btn" aria-label="Open saved store items">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <span id="fav-count" class="badge-count" data-count="0" aria-live="polite">0</span>
+        </button>
+        <button id="theme-toggle" type="button" class="icon-btn" aria-pressed="false" aria-label="Switch to dark mode">
+          <svg data-icon-moon width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg data-icon-sun width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+        <button id="mobile-menu-toggle" type="button" class="icon-btn mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <nav class="mobile-drawer-links" aria-label="Mobile navigation">
+        <a class="nav-link" href="/">Home</a><a class="nav-link" href="/stories/">Stories</a><a class="nav-link" href="/stories/?category=cat-care">Cat Care</a><a class="nav-link" href="/stories/?category=cat-breeds">Breeds</a><a class="nav-link" href="/store/">Cat Store</a><a class="nav-link" href="/about.html">About</a>
+        <a class="nav-link" href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    
+      <section class="section-tight">
+        <div class="container">
+          <span class="pill pill-neutral" style="margin-bottom:10px;">Internal Admin Overview &middot; Read-Only</span>
+          <h1>Amazon US Pricing Synchronization Status</h1>
+          <p class="section-sub" style="margin-bottom:20px;">Automated pricing runs strictly server-side via <code>scripts/pricing/admin.mjs</code> and GitHub Actions (<code>sync-pricing.yml</code>). Zero credentials are stored or exposed in browser code.</p>
+
+          <div class="grid-4" style="margin-bottom:24px;">
+            <div class="card" style="padding:18px;"><span class="pill pill-orange" style="align-self:flex-start;">Marketplace</span><strong style="font-size:1.25rem;margin-top:8px;">US (USD)</strong></div>
+            <div class="card" style="padding:18px;"><span class="pill pill-neutral" style="align-self:flex-start;">Operational Status</span><strong style="font-size:1.15rem;margin-top:8px;">blocked_by_api_access</strong></div>
+            <div class="card" style="padding:18px;"><span class="pill pill-teal" style="align-self:flex-start;">Verified Live Prices</span><strong style="font-size:1.25rem;margin-top:8px;">0 / 20</strong></div>
+            <div class="card" style="padding:18px;"><span class="pill pill-neutral" style="align-self:flex-start;">Sync Policy</span><strong style="font-size:1.05rem;margin-top:8px;">Every 12h (TTL 24h)</strong></div>
+          </div>
+
+          <div class="verdict-box">
+            <div class="verdict-box-title">Manual &amp; Scheduled Controls</div>
+            <p style="margin:0;">To trigger an authorized manual sync or single-ASIN refresh: run <strong>Actions → Sync Amazon US Product Pricing (PA-API 5.0) → Run workflow</strong> in GitHub, or execute <code>npm run pricing:sync</code> / <code>node scripts/pricing/admin.mjs refresh --asin B00DT2WL26</code> locally with server-side <code>.env</code> credentials.</p>
+          </div>
+
+          <h2>Catalog Price Verification Table</h2>
+          <div class="table-wrap" role="region" aria-label="Product pricing verification table" tabindex="0">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">ASIN</th>
+                  <th scope="col">Product</th>
+                  <th scope="col">Category</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Display Price</th>
+                  <th scope="col">Last Verified</th>
+                  <th scope="col">Last Error / Note</th>
+                </tr>
+              </thead>
+              <tbody><tr>
+      <td><code>B00DT2WL26</code></td>
+      <td><a href="/products/catstages-tower-of-tracks.html">Catstages Tower of Tracks Interactive Cat Toy</a></td>
+      <td>Cat Toys</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B000F9JJJE</code></td>
+      <td><a href="/products/go-cat-da-bird-feather-wand.html">Go Cat Da Bird Feather Teaser Wand</a></td>
+      <td>Cat Toys</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B009R3SFBC</code></td>
+      <td><a href="/products/cat-amazing-interactive-treat-maze.html">Cat Amazing Classic Interactive Treat Maze</a></td>
+      <td>Cat Toys</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B0C36RQR4C</code></td>
+      <td><a href="/products/pawz-road-collapsible-cat-play-tunnel.html">PAWZ Road 51-Inch Collapsible Cat Play Tunnel</a></td>
+      <td>Cat Toys</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B000634MH8</code></td>
+      <td><a href="/products/smartcat-ultimate-scratching-post.html">SmartCat Ultimate Scratching Post (32-Inch)</a></td>
+      <td>Cat Beds and Furniture</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B004X6UEH6</code></td>
+      <td><a href="/products/petfusion-ultimate-cat-scratcher-lounge.html">PetFusion Ultimate Cat Scratcher Lounge</a></td>
+      <td>Cat Beds and Furniture</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B07RYMM738</code></td>
+      <td><a href="/products/yaheetech-54-inch-cat-tree-tower.html">Yaheetech 54-Inch Multi-Level Cat Tree Tower</a></td>
+      <td>Cat Beds and Furniture</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B0BRBTSK74</code></td>
+      <td><a href="/products/smartykat-superscratcher-double-wide.html">SmartyKat SuperScratcher+ Double Wide Corrugated Scratcher</a></td>
+      <td>Cat Beds and Furniture</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B00YGZACQ2</code></td>
+      <td><a href="/products/kh-ez-mount-window-bed.html">K&amp;H Pet Products EZ Mount Window Bed</a></td>
+      <td>Cat Beds and Furniture</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B079844872</code></td>
+      <td><a href="/products/bedsure-cat-cave-lounge-cube.html">Bedsure Cat Cave &amp; Dual-Level Lounge Cube</a></td>
+      <td>Cat Beds and Furniture</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B01MV0IX66</code></td>
+      <td><a href="/products/best-friends-by-sheri-calming-donut-cuddler.html">Best Friends by Sheri Original Calming Shag Donut Cuddler</a></td>
+      <td>Cat Beds and Furniture</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B078NJPCHZ</code></td>
+      <td><a href="/products/meowfia-premium-merino-wool-cat-cave.html">Meowfia Premium Merino Wool Felt Cat Cave</a></td>
+      <td>Cat Beds and Furniture</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B0CK1MXC7J</code></td>
+      <td><a href="/products/veken-stainless-steel-cat-water-fountain.html">Veken Stainless Steel Cat Water Fountain (95oz / 2.8L)</a></td>
+      <td>Feeding and Nutrition</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B0146QXOB0</code></td>
+      <td><a href="/products/catit-flower-cat-water-fountain.html">Catit Flower Cat Water Fountain (3L)</a></td>
+      <td>Feeding and Nutrition</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B07Q43N7NH</code></td>
+      <td><a href="/products/necoichi-extra-wide-raised-ceramic-bowl.html">Necoichi Extra Wide Raised Ceramic Cat Food Bowl</a></td>
+      <td>Feeding and Nutrition</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B07HFKDJF8</code></td>
+      <td><a href="/products/doc-and-phoebes-indoor-hunting-feeder.html">Doc &amp; Phoebe&#39;s Indoor Hunting Cat Feeder Kit</a></td>
+      <td>Feeding and Nutrition</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B00BAGTNAQ</code></td>
+      <td><a href="/products/chomchom-roller-pet-hair-remover.html">ChomChom Roller Pet Hair Remover</a></td>
+      <td>Accessories</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B0040QS3PO</code></td>
+      <td><a href="/products/furminator-cat-undercoat-deshedding-tool.html">FURminator Undercoat deShedding Tool for Cats</a></td>
+      <td>Grooming</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B007IRMTXE</code></td>
+      <td><a href="/products/litter-genie-plus-disposal-system.html">Litter Genie Plus Cat Litter Disposal System</a></td>
+      <td>Health and Hygiene</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr><tr>
+      <td><code>B073P53X46</code></td>
+      <td><a href="/products/gorilla-grip-cat-litter-trapping-mat.html">Gorilla Grip Cat Litter Trapping Mat</a></td>
+      <td>Health and Hygiene</td>
+      <td><span class="pill pill-neutral">unverified</span></td>
+      <td>Fallback</td>
+      <td>—</td>
+      <td style="font-size:0.82rem;color:var(--ink-secondary);">PA-API credentials not configured</td>
+    </tr></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+  </main>
+
+  
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="/" style="margin-bottom:10px;">
+            <img class="brand-logo" src="/favicon.svg" alt="" width="34" height="34">
+            <span>Catastrophy</span>
+          </a>
+          <p style="font-size:0.92rem;color:var(--ink-secondary);max-width:34ch;">A warm, curious cat lifestyle magazine sharing stories, feline care guides, and a thoughtfully curated Cat Store.</p>
+          <p style="font-size:0.86rem;margin-top:10px;">
+            <a href="https://facebook.com/755219111014730" rel="noopener noreferrer" target="_blank">Follow Catastrophy on Facebook <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+          </p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Magazine</h2>
+          <ul class="footer-links">
+            <li><a href="/stories/">All Stories</a></li>
+            <li><a href="/stories/?category=cat-care">Cat Care</a></li>
+            <li><a href="/stories/?category=cat-breeds">Cat Breeds</a></li>
+            <li><a href="/stories/?category=cat-behaviour">Cat Behaviour</a></li>
+            <li><a href="/stories/?category=funny-cats">Funny Cats &amp; Facts</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Cat Store</h2>
+          <ul class="footer-links">
+            <li><a href="/store/">Browse Cat Store</a></li>
+            <li><a href="/store/?category=cat-toys">Cat Toys</a></li>
+            <li><a href="/store/?category=cat-beds-and-furniture">Beds &amp; Furniture</a></li>
+            <li><a href="/store/?category=feeding-and-nutrition">Feeding &amp; Nutrition</a></li>
+            <li><a href="/quiz.html">Product Finder Quiz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">About &amp; Policies</h2>
+          <ul class="footer-links">
+            <li><a href="/about.html">About Catastrophy</a></li>
+            <li><a href="/contact.html">Contact</a></li>
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms.html">Terms of Service</a></li>
+            <li><a href="/disclaimer.html">Affiliate Disclosure</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclosure">
+        <strong>Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Editorial articles are written for everyday cat enthusiasts and do not replace licensed veterinary care. Stock photography is transparently credited to its creators. <a href="/disclaimer.html">Read full affiliate disclosure</a>.
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Catastrophy (catastrophy.protechsystems.lk). All rights reserved.</span>
+        <span>Updated 2026-12-06</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Search Modal -->
+  <div id="search-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="search-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="search-modal-title" style="margin:0;font-size:1.3rem;">Search Catastrophy</h2>
+        <button id="close-search" type="button" class="icon-btn" aria-label="Close search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <label for="global-search-input" class="sr-only">Search stories and products</label>
+      <input id="global-search-input" type="search" class="input" style="width:100%;" placeholder="Search cat stories, breeds, care tips, or store items...">
+      <ul id="global-search-results" class="search-results" aria-live="polite"></ul>
+    </div>
+  </div>
+
+  <!-- Saved Favorites Modal -->
+  <div id="favorites-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="favorites-modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <h2 id="favorites-modal-title" style="margin:0;font-size:1.3rem;">Saved Cat Store Shortlist</h2>
+        <button id="close-favorites" type="button" class="icon-btn" aria-label="Close saved list"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <p style="font-size:0.88rem;color:var(--ink-secondary);margin-bottom:10px;">Saved locally in your browser so you can revisit items anytime.</p>
+      <ul id="favorites-list" class="search-results" aria-live="polite"></ul>
+    </div>
+  </div>
+
+  <!-- Lightweight Privacy Notice -->
+  <aside id="cookie-banner" class="cookie-banner" aria-label="Cookie and storage notice">
+    <p style="margin:0;color:var(--ink-secondary);"><strong style="color:var(--ink);">Warm &amp; privacy-friendly:</strong> We only use browser storage for your theme and saved store items. Outbound Amazon links use Amazon Associates cookies. <a href="/privacy-policy.html">Privacy Policy</a></p>
+    <div style="display:flex;justify-content:flex-end;">
+      <button id="cookie-accept" type="button" class="btn btn-primary btn-sm">Got it</button>
+    </div>
+  </aside>
+
+  <script src="/assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+name: Sync Catastrophy Blogger Stories
+
+on:
+  schedule:
+    # Refresh Catastrophy Blogger feed every 6 hours
+    - cron: "30 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-blogger:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch dedicated Catastrophy Blogger feed
+        env:
+          CATASTROPHY_BLOGGER_BLOG_ID: ${{ secrets.CATASTROPHY_BLOGGER_BLOG_ID }}
+          CATASTROPHY_BLOGGER_FEED_URL: ${{ secrets.CATASTROPHY_BLOGGER_FEED_URL }}
+          BLOGGER_API_KEY: ${{ secrets.BLOGGER_API_KEY }}
+        run: node scripts/sync-blogger.mjs
+
+      - name: Rebuild static magazine pages
+        run: node scripts/build.mjs
+
+      - name: Commit updated stories if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add data/blogger-cache.json index.html stories/ assets/data/ sitemap.xml
+            git commit -m "chore(stories): sync latest Catastrophy Blogger stories"
+            git push
+          else
+            echo "No new Blogger stories to commit."
+          fi

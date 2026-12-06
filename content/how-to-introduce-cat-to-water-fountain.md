@@ -3,9 +3,15 @@ slug: how-to-introduce-cat-to-water-fountain
 title: How to Introduce a Suspicious Cat to a Water Fountain
 description: A patient, stress-free 7-day transition guide to help hesitant or noise-sensitive indoor cats accept and love a circulating water fountain.
 type: Guide
-category: Fountains & Feeders
+category: Cat Nutrition
 keyword: how to get a scared cat to use a water fountain
 lastReviewed: 2026-12-05
+publishedDate: 2026-12-01
+image: https://images.pexels.com/photos/35912493/pexels-photo-35912493.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+imageAlt: Fluffy white kitten observing curiously indoors near a bright doorway
+imageCredit: Photo by Fahad Puthawala on Pexels
+imageSourceUrl: https://www.pexels.com/photo/adorable-fluffy-white-kitten-sitting-by-the-door-35912493/
+hasAffiliateLinks: true
 readingTime: 6
 quickVerdict: Never pull away your cat's old bowl on day one. Wash the new fountain thoroughly, set it unplugged beside the familiar bowl for two days so it smells neutral, then switch it on at the lowest, calmest flow setting—like the gentle bubbling mode on the Veken Stainless Steel or Catit Flower fountains.
 featuredProducts:

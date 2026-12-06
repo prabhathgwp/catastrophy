@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "status": "not_configured",
+  "blogId": null,
+  "blogName": null,
+  "lastAttemptAt": "2026-12-06T16:41:50.327Z",
+  "lastSuccessfulSyncAt": null,
+  "lastError": "CATASTROPHY_BLOGGER_BLOG_ID / CATASTROPHY_BLOGGER_FEED_URL not configured in server environment.",
+  "posts": []
+}

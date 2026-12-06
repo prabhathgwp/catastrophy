@@ -3,9 +3,15 @@ slug: indoor-cat-enrichment-ideas-for-bored-cats
 title: Practical Indoor Cat Enrichment Ideas for Bored Cats
 description: Everyday routines, foraging games, sensory stations, and low-cost environmental tweaks that turn restless indoor cats into calm, satisfied companions.
 type: Guide
-category: Toys
+category: Cat Behaviour
 keyword: indoor cat enrichment ideas for bored apartment cats
 lastReviewed: 2026-12-05
+publishedDate: 2026-12-01
+image: https://images.pexels.com/photos/40289473/pexels-photo-40289473.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+imageAlt: Fluffy kitten perched alertly on a warm indoor couch
+imageCredit: Photo by Melisa Umul on Pexels
+imageSourceUrl: https://www.pexels.com/photo/adorable-fluffy-kitten-on-cozy-sofa-indoors-40289473/
+hasAffiliateLinks: true
 readingTime: 7
 quickVerdict: Beating indoor cat boredom does not require a room full of expensive gadgets. Combine two 10-minute wand hunting sessions before meals (using Go Cat Da Bird), replace one passive bowl meal with foraging puzzles (Cat Amazing Treat Maze or Doc & Phoebe's mice), open up window bird-watching, and rotate toys weekly.
 featuredProducts:

@@ -3,9 +3,15 @@ slug: best-scratching-posts-for-large-cats
 title: Best Scratching Posts and Trees for Large Cats
 description: A practical, research-backed guide to tall sisal scratching posts, wide cardboard lounges, and stable multi-level trees built for heavy indoor cats.
 type: Roundup
-category: Scratchers & Trees
+category: Cat Care
 keyword: best scratching posts for large heavy cats
 lastReviewed: 2026-12-05
+publishedDate: 2026-12-05
+image: https://images.pexels.com/photos/41246932/pexels-photo-41246932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+imageAlt: Two ginger and white cats relaxing in warm afternoon sunlight indoors
+imageCredit: Photo by Tuğba on Pexels
+imageSourceUrl: https://www.pexels.com/photo/two-ginger-and-white-cats-in-sunlight-41246932/
+hasAffiliateLinks: true
 readingTime: 7
 quickVerdict: For heavy or long-bodied cats, height and base weight matter far more than extra dangling toys. The SmartCat Ultimate Scratching Post is our top vertical pick thanks to its 32-inch woven sisal column and sturdy 16-inch square base, while the PetFusion Ultimate Lounge is the strongest choice for cats that prefer horizontal stretching.
 featuredProducts:

@@ -3,9 +3,15 @@ slug: how-to-stop-cat-scratching-furniture
 title: How to Stop a Cat From Scratching Your Furniture (Without Stress)
 description: A humane, practical blueprint for redirecting furniture scratching using height, texture, placement, and positive reinforcement—no spray bottles needed.
 type: Guide
-category: Scratchers & Trees
+category: Cat Behaviour
 keyword: how to stop a cat from scratching furniture naturally
 lastReviewed: 2026-12-05
+publishedDate: 2026-12-02
+image: https://images.pexels.com/photos/39676512/pexels-photo-39676512.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+imageAlt: Domestic cat resting calmly on a cozy patterned living room sofa
+imageCredit: Photo by Sara Ghadersahi on Pexels
+imageSourceUrl: https://www.pexels.com/photo/domestic-cat-resting-on-patterned-sofa-39676512/
+hasAffiliateLinks: true
 readingTime: 7
 quickVerdict: You cannot train a cat to stop scratching altogether—it is a core physical and territorial instinct. Instead, win the battle effortlessly by placing a tall, rock-solid vertical scratcher (like the SmartCat Ultimate) right in front of the sofa corner they target, matching horizontal scratchers to rug-clawers, and making furniture temporarily uninteresting.
 featuredProducts:

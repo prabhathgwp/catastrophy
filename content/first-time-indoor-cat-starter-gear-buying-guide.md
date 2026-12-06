@@ -3,9 +3,15 @@ slug: first-time-indoor-cat-starter-gear-buying-guide
 title: First-Time Indoor Cat Starter Gear Buying Guide (What to Buy & Skip)
 description: A clear, no-regret starter checklist for new cat parents—focusing on durable essentials across scratching, hydration, sleep, play, and litter care.
 type: Buying Guide
-category: Cat Care Essentials
+category: Cat Care
 keyword: first time indoor cat essential supplies buying guide
 lastReviewed: 2026-12-05
+publishedDate: 2026-11-29
+image: https://images.pexels.com/photos/12481529/pexels-photo-12481529.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+imageAlt: Bright-eyed curious kitten settling comfortably into a new indoor home
+imageCredit: Photo by Jul L. G. on Pexels
+imageSourceUrl: https://www.pexels.com/photo/close-up-shot-of-a-kitten-12481529/
+hasAffiliateLinks: true
 readingTime: 8
 quickVerdict: Spend your starter budget where durability and daily habits matter most—a tall stable scratcher (SmartCat Ultimate), hygienic porcelain or steel feeding/water gear (Necoichi Bowl & Veken Fountain), a clean litter setup (Litter Genie Plus & Gorilla Grip Mat), a safe starter den (Bedsure Cube), and two reliable toys (Go Cat Da Bird & Catstages Tower).
 featuredProducts:

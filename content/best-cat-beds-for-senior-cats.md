@@ -3,9 +3,15 @@ slug: best-cat-beds-for-senior-cats
 title: Best Cat Beds and Cozy Perches for Senior Cats
 description: Research-based guide to supportive donut cuddlers, breathable Merino wool caves, foldable lounge cubes, and sunny window hammocks for aging indoor cats.
 type: Roundup
-category: Beds & Hammocks
+category: Cat Health
 keyword: best cozy and supportive cat beds for senior cats
 lastReviewed: 2026-12-05
+publishedDate: 2026-12-04
+image: https://images.pexels.com/photos/39802844/pexels-photo-39802844.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+imageAlt: Cozy orange cat sleeping peacefully inside a warm woven basket
+imageCredit: Photo on Pexels
+imageSourceUrl: https://www.pexels.com/photo/sleeping-orange-cat-in-basket-against-artistic-wall-39802844/
+hasAffiliateLinks: true
 readingTime: 7
 quickVerdict: Senior cats prize warmth, draft protection, and easy low-effort entry above all else. The Best Friends by Sheri Calming Donut Cuddler is our favorite plush nesting bed for curled-up sleepers, while the Meowfia Merino Wool Cave excels for burrowers and the Bedsure Cat Cube gives cautious seniors a low ground-level den.
 featuredProducts:

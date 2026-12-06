@@ -3,9 +3,15 @@ slug: best-cat-enrichment-for-small-apartments
 title: Best Cat Enrichment Gear for Small Apartments
 description: Smart, space-saving enrichment picks—window perches, foldable tunnels, compact tracks, and hunting feeders—that turn small apartments into thriving feline territory.
 type: Roundup
-category: Toys
+category: Cat Behaviour
 keyword: best cat enrichment gear for small apartments
 lastReviewed: 2026-12-05
+publishedDate: 2026-12-03
+image: https://images.pexels.com/photos/4961908/pexels-photo-4961908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+imageAlt: Curious white and gray kitten perched on a living room sofa indoors
+imageCredit: Photo by Tranmautritam on Pexels
+imageSourceUrl: https://www.pexels.com/photo/a-white-and-gray-kitten-sitting-on-sofa-4961908/
+hasAffiliateLinks: true
 readingTime: 7
 quickVerdict: Great apartment cat setups think vertically and choose stowable gear. Mount a K&H EZ Mount Window Bed for zero-footprint daylight enrichment, keep a compact Catstages Tower of Tracks beside the couch, hide meals in Doc & Phoebe's Hunting Feeder, and pop open the PAWZ Road Collapsible Tunnel for evening zoomies.
 featuredProducts:

@@ -1,12 +1,17 @@
 {
   "name": "catastrophy-website",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
-  "description": "Zero-dependency static site generator for Catastrophy (catastrophy.protechsystems.lk)",
+  "description": "Catastrophy — Playful Cat Lifestyle Magazine & Amazon US Cat Store (catastrophy.protechsystems.lk)",
   "scripts": {
     "build": "node scripts/build.mjs",
     "build:dist": "node scripts/build.mjs --out _site",
-    "audit": "node scripts/audit.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "audit": "node scripts/audit.mjs",
+    "pricing:status": "node scripts/pricing/admin.mjs status",
+    "pricing:sync": "node scripts/pricing/admin.mjs sync --force",
+    "pricing:failed": "node scripts/pricing/admin.mjs failed",
+    "blogger:sync": "node scripts/sync-blogger.mjs"
   }
 }

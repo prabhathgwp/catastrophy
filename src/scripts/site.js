@@ -1,4 +1,4 @@
-/* Catastrophy Vanilla JS — Minimal, Resilient, Zero-Dependency */
+/* Catastrophy Magazine & Cat Store — Vanilla JS (Zero Dependencies) */
 (function () {
   "use strict";
 
@@ -20,9 +20,7 @@
   function safeWrite(key, value) {
     try {
       window.localStorage.setItem(key, value);
-    } catch (_) {
-      /* Storage unavailable (private mode / blocked) — degrade silently */
-    }
+    } catch (_) {}
   }
 
   function getFavorites() {
@@ -36,6 +34,14 @@
 
   function saveFavorites(list) {
     safeWrite(STORAGE_KEYS.favorites, JSON.stringify(list));
+  }
+
+  function escapeHtml(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
   }
 
   /* ---- Theme Toggle ---- */
@@ -73,9 +79,8 @@
     });
   }
 
-  /* ---- Favorites / Wishlist ---- */
+  /* ---- Shared Catalog / Search Index Loader ---- */
   let catalogCache = null;
-
   async function loadCatalog() {
     if (catalogCache) return catalogCache;
     try {
@@ -84,10 +89,11 @@
       catalogCache = await res.json();
       return catalogCache;
     } catch (_) {
-      return { products: [], guides: [] };
+      return { products: [], stories: [] };
     }
   }
 
+  /* ---- Favorites Shortlist ---- */
   function updateFavoritesUI() {
     const favs = getFavorites();
     const countEl = document.getElementById("fav-count");
@@ -119,9 +125,7 @@
       saveFavorites(favs);
       updateFavoritesUI();
       const favModal = document.getElementById("favorites-modal");
-      if (favModal && favModal.classList.contains("is-open")) {
-        renderFavoritesModal();
-      }
+      if (favModal && favModal.classList.contains("is-open")) renderFavoritesModal();
     });
 
     const openBtn = document.getElementById("open-favorites");
@@ -152,36 +156,25 @@
     if (!listEl) return;
     const favs = getFavorites();
     if (!favs.length) {
-      listEl.innerHTML = '<li class="card-meta" style="padding:12px 0;">No saved products yet. Tap the heart icon on any product to build your shortlist.</li>';
+      listEl.innerHTML = '<li class="card-meta" style="padding:12px 0;">No saved items yet. Tap the heart icon on any Cat Store item to save it here.</li>';
       return;
     }
     const data = await loadCatalog();
     const matched = (data.products || []).filter(function (p) { return favs.includes(p.slug); });
-    if (!matched.length) {
-      listEl.innerHTML = '<li class="card-meta" style="padding:12px 0;">No saved products found.</li>';
-      return;
-    }
     listEl.innerHTML = matched.map(function (p) {
+      const priceText = p.formattedPrice || "Check current price on Amazon";
       return (
         '<li class="search-result-item">' +
         '<a href="/products/' + p.slug + '.html">' +
-        '<span><strong>' + escapeHtml(p.name) + '</strong><br><small style="color:var(--ink-muted)">' + escapeHtml(p.category) + ' · ' + escapeHtml(p.tierLabel) + '</small></span>' +
-        '<span class="pill pill-primary">Review</span>' +
+        '<span><strong>' + escapeHtml(p.name) + '</strong><br><small style="color:var(--ink-secondary)">' + escapeHtml(p.storeCategory) + ' &middot; ' + escapeHtml(priceText) + '</small></span>' +
+        '<span class="pill pill-orange">View</span>' +
         '</a>' +
         '</li>'
       );
     }).join("");
   }
 
-  function escapeHtml(str) {
-    return String(str || "")
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
-  /* ---- Global Client-Side Search Modal ---- */
+  /* ---- Global Search Modal (Prioritizes Editorial Stories First!) ---- */
   function initSearchModal() {
     const openBtn = document.getElementById("open-search");
     const modal = document.getElementById("search-modal");
@@ -221,30 +214,45 @@
       const data = await loadCatalog();
       const q = (query || "").trim().toLowerCase();
       const combined = [];
-      (data.products || []).forEach(function (p) {
-        const hay = [p.name, p.brand, p.category, p.tierLabel, (p.bestFor || []).join(" ")].join(" ").toLowerCase();
+
+      (data.stories || []).forEach(function (s) {
+        const hay = [s.title, s.category, s.excerpt].join(" ").toLowerCase();
         if (!q || hay.includes(q)) {
-          combined.push({ title: p.name, subtitle: p.brand + " · " + p.category, badge: "Product", url: "/products/" + p.slug + ".html" });
+          combined.push({
+            title: s.title,
+            subtitle: s.category + " · " + s.publishedDate,
+            badge: "Story",
+            url: s.url,
+            external: Boolean(s.isExternal),
+          });
         }
       });
-      (data.guides || []).forEach(function (g) {
-        const hay = [g.title, g.type, g.description].join(" ").toLowerCase();
+
+      (data.products || []).forEach(function (p) {
+        const hay = [p.name, p.brand, p.storeCategory, (p.bestFor || []).join(" ")].join(" ").toLowerCase();
         if (!q || hay.includes(q)) {
-          combined.push({ title: g.title, subtitle: g.type, badge: "Guide", url: "/guides/" + g.slug + ".html" });
+          combined.push({
+            title: p.name,
+            subtitle: p.brand + " · " + p.storeCategory,
+            badge: "Store",
+            url: "/products/" + p.slug + ".html",
+            external: false,
+          });
         }
       });
 
       if (!combined.length) {
-        resultsEl.innerHTML = '<li style="padding:14px 0;color:var(--ink-muted);">No matching products or guides for "' + escapeHtml(query) + '". Try searching "fountain", "scratcher", or "senior".</li>';
+        resultsEl.innerHTML = '<li style="padding:14px 0;color:var(--ink-secondary);">No matching stories or products for "' + escapeHtml(query) + '". Try "breeds", "whiskers", "fountain", or "scratcher".</li>';
         return;
       }
 
       resultsEl.innerHTML = combined.slice(0, 10).map(function (item) {
+        const extAttrs = item.external ? ' rel="noopener noreferrer" target="_blank"' : "";
         return (
           '<li class="search-result-item">' +
-          '<a href="' + item.url + '">' +
-          '<span><strong>' + escapeHtml(item.title) + '</strong><br><small style="color:var(--ink-muted)">' + escapeHtml(item.subtitle) + '</small></span>' +
-          '<span class="pill ' + (item.badge === "Product" ? "pill-primary" : "pill-accent") + '">' + item.badge + '</span>' +
+          '<a href="' + item.url + '"' + extAttrs + '>' +
+          '<span><strong>' + escapeHtml(item.title) + '</strong><br><small style="color:var(--ink-secondary)">' + escapeHtml(item.subtitle) + '</small></span>' +
+          '<span class="pill ' + (item.badge === "Story" ? "pill-orange" : "pill-neutral") + '">' + item.badge + '</span>' +
           '</a>' +
           '</li>'
         );
@@ -254,18 +262,97 @@
     input.addEventListener("input", function () { renderSearch(input.value); });
   }
 
-  /* ---- Shop Directory Filtering, Sorting & Search ---- */
-  function initShopFilters() {
-    const grid = document.getElementById("shop-grid");
+  /* ---- Homepage "Load More Stories" Pagination ---- */
+  function initLoadMoreStories() {
+    const btn = document.getElementById("load-more-stories");
+    const grid = document.getElementById("latest-stories-grid");
+    if (!btn || !grid) return;
+
+    const hiddenCards = function () {
+      return Array.from(grid.querySelectorAll("[data-story-hidden='true']"));
+    };
+
+    function syncBtn() {
+      const remaining = hiddenCards().length;
+      if (remaining === 0) {
+        btn.style.display = "none";
+      } else {
+        btn.textContent = "Load More Stories (" + remaining + " more)";
+      }
+    }
+
+    btn.addEventListener("click", function () {
+      hiddenCards().slice(0, 6).forEach(function (card) {
+        card.removeAttribute("data-story-hidden");
+        card.style.display = "";
+      });
+      syncBtn();
+    });
+
+    syncBtn();
+  }
+
+  /* ---- Stories Index Category Filter & Search ---- */
+  function initStoriesFilter() {
+    const grid = document.getElementById("stories-directory-grid");
+    if (!grid) return;
+
+    const cards = Array.from(grid.querySelectorAll("[data-story-card]"));
+    const chips = Array.from(document.querySelectorAll("[data-story-cat-btn]"));
+    const searchInput = document.getElementById("stories-search");
+    const countEl = document.getElementById("stories-results-count");
+    const emptyEl = document.getElementById("stories-empty");
+
+    let activeCat = "all";
+    const params = new URLSearchParams(window.location.search);
+    const paramCat = params.get("category");
+    if (paramCat && chips.some(function (c) { return c.getAttribute("data-story-cat-btn") === paramCat; })) {
+      activeCat = paramCat;
+    }
+
+    function apply() {
+      const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
+      chips.forEach(function (c) {
+        c.setAttribute("aria-pressed", String(c.getAttribute("data-story-cat-btn") === activeCat));
+      });
+
+      let shown = 0;
+      cards.forEach(function (card) {
+        const cat = card.getAttribute("data-story-cat");
+        const hay = (card.getAttribute("data-search") || "").toLowerCase();
+        const ok = (activeCat === "all" || cat === activeCat) && (!q || hay.includes(q));
+        card.style.display = ok ? "" : "none";
+        if (ok) shown++;
+      });
+
+      if (countEl) countEl.textContent = "Showing " + shown + " of " + cards.length + " published stories";
+      if (emptyEl) emptyEl.style.display = shown ? "none" : "block";
+    }
+
+    chips.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeCat = btn.getAttribute("data-story-cat-btn");
+        apply();
+      });
+    });
+    if (searchInput) searchInput.addEventListener("input", apply);
+    apply();
+  }
+
+  /* ---- Dedicated Cat Store Filters, Price Filtering & Verified USD Sorting ---- */
+  function initStoreFilters() {
+    const grid = document.getElementById("store-grid");
     if (!grid) return;
 
     const cards = Array.from(grid.querySelectorAll("[data-product-card]"));
     const catButtons = Array.from(document.querySelectorAll("[data-filter-cat]"));
-    const tierSelect = document.getElementById("shop-sort-tier");
-    const searchInput = document.getElementById("shop-search");
-    const favOnlyToggle = document.getElementById("shop-fav-only");
-    const statusEl = document.getElementById("shop-results-count");
-    const emptyEl = document.getElementById("shop-empty-state");
+    const priceSelect = document.getElementById("store-price-filter");
+    const sortSelect = document.getElementById("store-sort");
+    const searchInput = document.getElementById("store-search");
+    const favOnlyToggle = document.getElementById("store-fav-only");
+    const statusEl = document.getElementById("store-results-count");
+    const emptyEl = document.getElementById("store-empty-state");
+    const emptyMsgEl = document.getElementById("store-empty-message");
 
     let activeCategory = "all";
     const params = new URLSearchParams(window.location.search);
@@ -274,11 +361,10 @@
       activeCategory = paramCat;
     }
 
-    const tierOrder = { budget: 1, mid: 2, premium: 3 };
-
     function applyFilters() {
       const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
-      const sortMode = tierSelect ? tierSelect.value : "featured";
+      const priceFilter = priceSelect ? priceSelect.value : "all";
+      const sortMode = sortSelect ? sortSelect.value : "featured";
       const favOnly = favOnlyToggle ? favOnlyToggle.getAttribute("aria-pressed") === "true" : false;
       const favs = getFavorites();
 
@@ -290,23 +376,33 @@
       cards.forEach(function (card) {
         const cat = card.getAttribute("data-cat");
         const slug = card.getAttribute("data-slug");
+        const tier = card.getAttribute("data-tier");
+        const verifiedPrice = Number(card.getAttribute("data-verified-price") || "0");
         const text = (card.getAttribute("data-search") || "").toLowerCase();
 
         const okCat = activeCategory === "all" || cat === activeCategory;
         const okQuery = !q || text.includes(q);
         const okFav = !favOnly || favs.includes(slug);
 
-        const show = okCat && okQuery && okFav;
+        let okPrice = true;
+        if (priceFilter === "under-25") okPrice = verifiedPrice > 0 ? verifiedPrice < 25 : tier === "budget";
+        else if (priceFilter === "25-50") okPrice = verifiedPrice > 0 ? (verifiedPrice >= 25 && verifiedPrice <= 50) : tier === "mid";
+        else if (priceFilter === "50-plus") okPrice = verifiedPrice > 0 ? verifiedPrice > 50 : tier === "premium";
+        else if (priceFilter === "verified-only") okPrice = verifiedPrice > 0;
+
+        const show = okCat && okQuery && okFav && okPrice;
         card.style.display = show ? "" : "none";
         if (show) visible.push(card);
       });
 
       visible.sort(function (a, b) {
-        if (sortMode === "tier-asc") {
-          return (tierOrder[a.getAttribute("data-tier")] || 2) - (tierOrder[b.getAttribute("data-tier")] || 2);
-        }
-        if (sortMode === "tier-desc") {
-          return (tierOrder[b.getAttribute("data-tier")] || 2) - (tierOrder[a.getAttribute("data-tier")] || 2);
+        if (sortMode === "price-asc" || sortMode === "price-desc") {
+          const pa = Number(a.getAttribute("data-verified-price") || "0");
+          const pb = Number(b.getAttribute("data-verified-price") || "0");
+          if (pa === 0 && pb === 0) return Number(a.getAttribute("data-index")) - Number(b.getAttribute("data-index"));
+          if (pa === 0) return 1;
+          if (pb === 0) return -1;
+          return sortMode === "price-asc" ? pa - pb : pb - pa;
         }
         if (sortMode === "name") {
           return (a.getAttribute("data-name") || "").localeCompare(b.getAttribute("data-name") || "");
@@ -317,10 +413,19 @@
       visible.forEach(function (card) { grid.appendChild(card); });
 
       if (statusEl) {
-        statusEl.textContent = "Showing " + visible.length + " of " + cards.length + " researched products";
+        statusEl.textContent = "Showing " + visible.length + " of " + cards.length + " curated products";
       }
       if (emptyEl) {
         emptyEl.style.display = visible.length ? "none" : "block";
+        if (emptyMsgEl) {
+          if (activeCategory === "travel-and-safety") {
+            emptyMsgEl.textContent = "We are currently researching low-risk carriers and travel safety gear for this category. Check back soon or explore our other curated store sections.";
+          } else if (priceFilter === "verified-only") {
+            emptyMsgEl.textContent = "No live verified USD prices are currently cached. Once Amazon PA-API synchronization is active, verified USD pricing appears automatically here.";
+          } else {
+            emptyMsgEl.textContent = "Try clearing your search or switching back to all store categories.";
+          }
+        }
       }
     }
 
@@ -330,23 +435,22 @@
         applyFilters();
       });
     });
-
-    if (tierSelect) tierSelect.addEventListener("change", applyFilters);
+    if (priceSelect) priceSelect.addEventListener("change", applyFilters);
+    if (sortSelect) sortSelect.addEventListener("change", applyFilters);
     if (searchInput) searchInput.addEventListener("input", applyFilters);
     if (favOnlyToggle) {
       favOnlyToggle.addEventListener("click", function () {
-        const next = favOnlyToggle.getAttribute("aria-pressed") !== "true";
-        favOnlyToggle.setAttribute("aria-pressed", String(next));
+        favOnlyToggle.setAttribute("aria-pressed", String(favOnlyToggle.getAttribute("aria-pressed") !== "true"));
         applyFilters();
       });
     }
-
-    const resetBtn = document.getElementById("shop-reset-filters");
+    const resetBtn = document.getElementById("store-reset-filters");
     if (resetBtn) {
       resetBtn.addEventListener("click", function () {
         activeCategory = "all";
         if (searchInput) searchInput.value = "";
-        if (tierSelect) tierSelect.value = "featured";
+        if (priceSelect) priceSelect.value = "all";
+        if (sortSelect) sortSelect.value = "featured";
         if (favOnlyToggle) favOnlyToggle.setAttribute("aria-pressed", "false");
         applyFilters();
       });
@@ -386,14 +490,13 @@
 
       scored.sort(function (a, b) { return b.score - a.score; });
 
-      // Pick top 4 across diverse categories when possible
       const picked = [];
       const usedCats = new Set();
       for (const item of scored) {
         if (picked.length >= 4) break;
-        if (!usedCats.has(item.product.categorySlug)) {
+        if (!usedCats.has(item.product.storeCategorySlug)) {
           picked.push(item.product);
-          usedCats.add(item.product.categorySlug);
+          usedCats.add(item.product.storeCategorySlug);
         }
       }
       for (const item of scored) {
@@ -407,19 +510,20 @@
 
       output.innerHTML =
         '<div style="margin-top:24px;">' +
-        '<' + resTag + ' style="margin-bottom:8px;">Recommended Picks for Your Cat</' + resTag + '>' +
-        '<p class="section-sub" style="margin-bottom:18px;">Matched from our 20 researched essentials for a ' + escapeHtml(size) + ' ' + escapeHtml(age) + ' cat with a ' + escapeHtml(personality) + ' streak.</p>' +
+        '<' + resTag + ' style="margin-bottom:8px;">Curated Picks for Your Cat</' + resTag + '>' +
+        '<p class="section-sub" style="margin-bottom:18px;">Matched from our Cat Store catalog for a ' + escapeHtml(size) + ' ' + escapeHtml(age) + ' cat with a ' + escapeHtml(personality) + ' streak.</p>' +
         '<div class="grid-2">' +
         picked.map(function (p) {
+          const priceNote = p.formattedPrice ? '<strong>' + escapeHtml(p.formattedPrice) + ' USD</strong>' : 'Check current price on Amazon';
           return (
             '<article class="card">' +
             '<div class="card-body">' +
-            '<div class="card-meta"><span class="pill pill-accent">' + escapeHtml(p.category) + '</span><span class="pill pill-neutral">' + escapeHtml(p.tierLabel) + '</span></div>' +
+            '<div class="card-meta"><span class="pill pill-orange">' + escapeHtml(p.storeCategory) + '</span><span>' + priceNote + '</span></div>' +
             '<' + cardTag + ' class="card-title"><a href="/products/' + p.slug + '.html">' + escapeHtml(p.name) + '</a></' + cardTag + '>' +
-            '<p style="color:var(--ink-muted);font-size:0.93rem;">' + escapeHtml(p.verdict) + '</p>' +
+            '<p class="card-excerpt">' + escapeHtml(p.verdict) + '</p>' +
             '<div class="card-footer">' +
-            '<a class="btn btn-primary btn-sm" href="' + p.affiliateUrl + '" rel="nofollow sponsored noopener" target="_blank">Check current price on Amazon</a>' +
-            '<a class="btn btn-secondary btn-sm" href="/products/' + p.slug + '.html">Read Full Review</a>' +
+            '<a class="btn btn-primary btn-sm" href="' + p.affiliateUrl + '" rel="nofollow sponsored noopener" target="_blank">View on Amazon</a>' +
+            '<a class="btn btn-secondary btn-sm" href="/products/' + p.slug + '.html">View Product Details</a>' +
             '</div>' +
             '</div>' +
             '</article>'
@@ -453,7 +557,9 @@
     initMobileNav();
     initFavorites();
     initSearchModal();
-    initShopFilters();
+    initLoadMoreStories();
+    initStoriesFilter();
+    initStoreFilters();
     initQuiz();
     initCookieBanner();
   });

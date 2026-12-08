@@ -127,13 +127,16 @@ export function HeroHotspot() {
                         </h3>
                         <div className="mt-1 flex items-center gap-1.5 text-xs">
                           <span className="font-semibold text-[#1C1C1C]">
-                            {product.priceTier}
+                            ${product.price.toFixed(2)}
                           </span>
                           <span className="text-[#6E6A63]">·</span>
                           <span className="text-[11px] text-[#6E6A63]">
                             Amazon US
                           </span>
                         </div>
+                        <p className="mt-0.5 text-[10px] leading-tight text-[#6E6A63]">
+                          Prices may vary with seasonal offers.
+                        </p>
                       </div>
                     </div>
 
@@ -232,7 +235,7 @@ export function HeroHotspot() {
                     {product.name}
                   </h3>
                   <p className="mt-0.5 text-xs font-semibold text-[#1C1C1C]">
-                    {product.priceTier} · Amazon US
+                    ${product.price.toFixed(2)} · Amazon US
                   </p>
                   <div className="mt-2 flex items-center gap-1.5">
                     <a

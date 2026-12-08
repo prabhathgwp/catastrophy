@@ -3,6 +3,7 @@
 import React from "react";
 import { Bookmark, ExternalLink, Trash2, X, Layers } from "lucide-react";
 import { useSavedFinds } from "@/context/SavedFindsContext";
+import { PRICE_DISCLAIMER } from "@/data/products";
 
 export function SavedDrawer() {
   const {
@@ -16,6 +17,8 @@ export function SavedDrawer() {
   } = useSavedFinds();
 
   if (!isDrawerOpen) return null;
+
+  const estimatedTotal = savedProducts.reduce((sum, p) => sum + p.price, 0);
 
   const handleOpenAllInAmazon = () => {
     if (savedProducts.length === 0) return;
@@ -118,8 +121,8 @@ export function SavedDrawer() {
                       <h3 className="mt-0.5 line-clamp-2 font-serif text-sm font-medium text-[#1C1C1C]">
                         {product.name}
                       </h3>
-                      <p className="mt-1 text-xs font-semibold text-[#1C1C1C]">
-                        {product.priceTier} · Amazon US
+                      <p className="mt-1 text-sm font-semibold text-[#1C1C1C]">
+                        ${product.price.toFixed(2)}
                       </p>
                     </div>
 
@@ -146,15 +149,14 @@ export function SavedDrawer() {
           <div className="border-t border-[#E8E2D9] bg-white px-6 py-5">
             <div className="flex items-baseline justify-between">
               <span className="text-xs uppercase tracking-[0.14em] text-[#6E6A63]">
-                Saved Selection
+                Estimated Edit Total
               </span>
               <span className="font-serif text-xl font-semibold text-[#1C1C1C]">
-                {savedProducts.length}{" "}
-                {savedProducts.length === 1 ? "Item" : "Items"}
+                ${estimatedTotal.toFixed(2)}
               </span>
             </div>
             <p className="mt-1 text-[11px] text-[#6E6A63]">
-              Final checkout and live pricing happen directly on Amazon.
+              {PRICE_DISCLAIMER}
             </p>
 
             <button

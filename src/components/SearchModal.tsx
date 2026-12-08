@@ -158,8 +158,8 @@ export function SearchModal() {
                           {product.name}
                         </h4>
                         <div className="mt-1.5 flex items-center gap-1.5">
-                          <span className="text-[11px] font-semibold text-[#1C1C1C]">
-                            {product.priceTier}
+                          <span className="text-xs font-semibold text-[#1C1C1C]">
+                            ${product.price.toFixed(2)}
                           </span>
                           <a
                             href={product.amazonUrl}

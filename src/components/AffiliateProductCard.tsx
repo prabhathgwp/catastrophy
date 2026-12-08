@@ -2,7 +2,7 @@
 
 import React from "react";
 import { Bookmark, ExternalLink } from "lucide-react";
-import { AffiliateProduct } from "@/data/products";
+import { AffiliateProduct, PRICE_DISCLAIMER } from "@/data/products";
 import { useSavedFinds } from "@/context/SavedFindsContext";
 
 interface AffiliateProductCardProps {
@@ -60,12 +60,12 @@ export function AffiliateProductCard({
             </p>
 
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3 pt-2">
-              <div>
-                <p className="text-base font-semibold text-[#1C1C1C]">
-                  {product.priceTier}
+              <div className="max-w-xs">
+                <p className="text-lg font-semibold text-[#1C1C1C]">
+                  ${product.price.toFixed(2)}
                 </p>
-                <p className="text-[11px] text-[#6E6A63]">
-                  Check latest price on Amazon
+                <p className="mt-0.5 text-[10px] leading-snug text-[#6E6A63]">
+                  {PRICE_DISCLAIMER}
                 </p>
               </div>
 
@@ -124,7 +124,7 @@ export function AffiliateProductCard({
             </h4>
             <div className="mt-1 flex items-center gap-1.5">
               <span className="text-xs font-semibold text-[#1C1C1C]">
-                {product.priceTier}
+                ${product.price.toFixed(2)}
               </span>
               <span className="text-[10px] text-[#6E6A63]">·</span>
               <span className="truncate text-[11px] text-[#6E6A63]">
@@ -229,15 +229,20 @@ export function AffiliateProductCard({
           {product.shortDescription}
         </p>
 
-        {/* Price Tier & Compliance Note */}
+        {/* Price & Seasonal Disclaimer */}
         <div className="mt-auto pt-4">
-          <div className="flex items-baseline justify-between border-t border-[#E8E2D9]/80 pt-3.5">
-            <span className="text-sm font-semibold tracking-tight text-[#1C1C1C]">
-              {product.priceTier}
-            </span>
-            <span className="text-[10px] text-[#6E6A63]">
-              Check price on Amazon
-            </span>
+          <div className="border-t border-[#E8E2D9]/80 pt-3.5">
+            <div className="flex items-baseline justify-between gap-2">
+              <span className="text-lg font-semibold tracking-tight text-[#1C1C1C]">
+                ${product.price.toFixed(2)}
+              </span>
+              <span className="text-[10px] uppercase tracking-[0.12em] text-[#6E6A63]">
+                Amazon US
+              </span>
+            </div>
+            <p className="mt-1 text-[10px] leading-snug text-[#6E6A63]">
+              {PRICE_DISCLAIMER}
+            </p>
           </div>
 
           {/* Dual Action Buttons */}

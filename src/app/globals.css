@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-alabaster: #FAF8F5;
+  --color-surface: #FFFFFF;
+  --color-border-warm: #E8E2D9;
+  --color-ink: #1C1C1C;
+  --color-stone: #6E6A63;
+  --color-terracotta: #C86D51;
+  --color-terracotta-dark: #B05B40;
+  --color-amazon: #FF9900;
+  --color-amazon-hover: #E68A00;
+  --font-serif: var(--font-playfair), "Playfair Display", Georgia, serif;
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF8F5;
+    color: #1C1C1C;
+  }
+
+  body {
+    background-color: #FAF8F5;
+    color: #1C1C1C;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Subtle pulsing ring for Hero Hotspots */
+@keyframes hotspot-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+.animate-hotspot-pulse {
+  animation: hotspot-pulse 2.4s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Custom sleek scrollbar for drawers & horizontal mobile strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,17 +1,26 @@
 {
-  "name": "catastrophy-website",
-  "version": "3.0.0",
+  "name": "catastrophy",
+  "version": "1.0.0",
   "private": true,
-  "type": "module",
-  "description": "Catastrophy — Playful Cat Lifestyle Magazine & Amazon US Cat Store (catastrophy.protechsystems.lk)",
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "build:dist": "node scripts/build.mjs --out _site",
-    "test": "node --test tests/*.test.mjs",
-    "audit": "node scripts/audit.mjs",
-    "pricing:status": "node scripts/pricing/admin.mjs status",
-    "pricing:sync": "node scripts/pricing/admin.mjs sync --force",
-    "pricing:failed": "node scripts/pricing/admin.mjs failed",
-    "blogger:sync": "node scripts/sync-blogger.mjs"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.18",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3"
   }
 }

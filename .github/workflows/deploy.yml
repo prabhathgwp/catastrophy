@@ -25,9 +25,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: "npm"
 
-      - name: Build static site
-        run: node scripts/build.mjs --out _site
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build static Next.js site
+        run: npm run build
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
@@ -35,7 +39,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "_site"
+          path: "out"
 
   deploy:
     environment:

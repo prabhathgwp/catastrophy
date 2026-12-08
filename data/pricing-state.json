@@ -9,10 +9,10 @@
     "syncIntervalHours": 12,
     "maxPriceAgeHours": 24
   },
-  "lastAttemptAt": "2026-12-07T15:24:57.527Z",
+  "lastAttemptAt": "2026-12-08T05:03:35.130Z",
   "lastSuccessfulSyncAt": null,
   "lastError": {
-    "at": "2026-12-07T15:24:57.527Z",
+    "at": "2026-12-08T05:03:35.130Z",
     "code": "NO_CREDENTIALS",
     "message": "Amazon PA-API 5.0 credentials not configured; using safe 'Check current price on Amazon' fallback."
   },

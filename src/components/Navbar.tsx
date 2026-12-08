@@ -57,14 +57,6 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-40 w-full">
-      {/* Top Amazon Affiliate Disclosure Bar */}
-      <div className="border-b border-[#E8E2D9] bg-[#F3EFE8] px-4 py-2 text-center text-[11px] tracking-[0.04em] text-[#6E6A63]">
-        <p className="mx-auto max-w-7xl">
-          Reader-supported editorial. As an Amazon Associate, we earn from
-          qualifying purchases.
-        </p>
-      </div>
-
       {/* Main Sticky Navigation Bar */}
       <nav
         aria-label="Primary"

@@ -56,8 +56,6 @@ export const POSTS: ArticlePost[] = [
     "featuredProductIds": [
       "smartcat-ultimate-scratching-post",
       "necoichi-extra-wide-raised-ceramic-bowl",
-      "bedsure-cat-cave-lounge-cube",
-      "litter-genie-plus-disposal-system",
       "catstages-tower-of-tracks"
     ],
     "sections": [
@@ -175,8 +173,7 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "Explore ten fascinating, science-backed facts about how cats navigate dim rooms, communicate with slow blinks, smell the world, and balance mid-air.",
     "featuredProductIds": [
       "necoichi-extra-wide-raised-ceramic-bowl",
-      "best-friends-by-sheri-calming-donut-cuddler",
-      "meowfia-premium-merino-wool-cat-cave"
+      "best-friends-by-sheri-calming-donut-cuddler"
     ],
     "sections": [
       {
@@ -283,7 +280,6 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "Meet seven easygoing, indoor-friendly cat breeds loved for their warm temperaments, adaptable energy, and cozy apartment companionship.",
     "featuredProductIds": [
       "kh-ez-mount-window-bed",
-      "bedsure-cat-cave-lounge-cube",
       "smartcat-ultimate-scratching-post"
     ],
     "sections": [
@@ -387,8 +383,7 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "From deliberate tabletop gravity tests to 2 a.m. hallway sprints and cardboard box obsessions, here is the charming science behind everyday funny cat quirks.",
     "featuredProductIds": [
       "catstages-tower-of-tracks",
-      "go-cat-da-bird-feather-wand",
-      "cat-amazing-interactive-treat-maze"
+      "go-cat-da-bird-feather-wand"
     ],
     "sections": [
       {
@@ -443,8 +438,7 @@ export const POSTS: ArticlePost[] = [
         "paragraphs": [
           "Tucking both front paws snugly underneath their chest until they resemble a freshly baked sourdough loaf is pure comfort engineering. Keeping paws tucked preserves warmth and signals deep relaxation—a cat only folds its feet completely out of reach when it feels thoroughly safe in its surroundings.",
           "Want to discover even more remarkable everyday traits hiding behind your cat's whiskers and purrs? Dive next into our 10 surprising everyday facts about cat whiskers, purring, and night vision."
-        ],
-        "embeddedProductId": "cat-amazing-interactive-treat-maze"
+        ]
       },
       {
         "heading": "Frequently Asked Questions",
@@ -483,7 +477,6 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "Compare stainless steel fountains, multi-flow flower fountains, and whisker-friendly raised ceramic bowls to help indoor cats drink comfortably every day.",
     "featuredProductIds": [
       "veken-stainless-steel-cat-water-fountain",
-      "catit-flower-cat-water-fountain",
       "necoichi-extra-wide-raised-ceramic-bowl"
     ],
     "sections": [
@@ -553,8 +546,7 @@ export const POSTS: ArticlePost[] = [
         "cons": [
           "Plastic construction requires diligent weekly scrubbing to stay fresh.",
           "Clever paw-dippers occasionally nudge the flower topper loose."
-        ],
-        "embeddedProductId": "catit-flower-cat-water-fountain"
+        ]
       },
       {
         "heading": "3. Necoichi Extra Wide Raised Ceramic Bowl — Best Electricity-Free & Senior Backup",
@@ -621,7 +613,6 @@ export const POSTS: ArticlePost[] = [
     "featuredProductIds": [
       "smartcat-ultimate-scratching-post",
       "petfusion-ultimate-cat-scratcher-lounge",
-      "yaheetech-54-inch-cat-tree-tower",
       "smartykat-superscratcher-double-wide"
     ],
     "sections": [
@@ -707,8 +698,7 @@ export const POSTS: ArticlePost[] = [
         "cons": [
           "Top bowls are better suited to small-to-medium adults than giant breeds.",
           "Takes roughly 30 to 45 minutes to assemble."
-        ],
-        "embeddedProductId": "yaheetech-54-inch-cat-tree-tower"
+        ]
       },
       {
         "heading": "4. SmartyKat SuperScratcher+ Double Wide — Best Budget Multi-Room Option",
@@ -775,8 +765,6 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "Research-based guide to supportive donut cuddlers, breathable Merino wool caves, foldable lounge cubes, and sunny window hammocks for aging indoor cats.",
     "featuredProductIds": [
       "best-friends-by-sheri-calming-donut-cuddler",
-      "meowfia-premium-merino-wool-cat-cave",
-      "bedsure-cat-cave-lounge-cube",
       "kh-ez-mount-window-bed"
     ],
     "sections": [
@@ -850,8 +838,7 @@ export const POSTS: ArticlePost[] = [
         "cons": [
           "Hand-wash and air-dry only.",
           "Needs brief towel stuffing out of the box to hold its dome curve."
-        ],
-        "embeddedProductId": "meowfia-premium-merino-wool-cat-cave"
+        ]
       },
       {
         "heading": "3. Bedsure Cat Cave & Dual-Level Lounge Cube — Best Budget Ground-Level Den",
@@ -868,8 +855,7 @@ export const POSTS: ArticlePost[] = [
         "cons": [
           "Opening may feel snug for extra-large 16+ pound breeds.",
           "Outer walls cannot go in the washing machine."
-        ],
-        "embeddedProductId": "bedsure-cat-cave-lounge-cube"
+        ]
       },
       {
         "heading": "4. K&H Pet Products EZ Mount Window Bed — Best Sunny Perch (With a Step-Up)",
@@ -936,9 +922,7 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "Research-backed reviews of the best non-motorized cat toys for solo play, interactive wand sessions, foraging puzzles, and apartment ambush games.",
     "featuredProductIds": [
       "catstages-tower-of-tracks",
-      "go-cat-da-bird-feather-wand",
-      "cat-amazing-interactive-treat-maze",
-      "pawz-road-collapsible-cat-play-tunnel"
+      "go-cat-da-bird-feather-wand"
     ],
     "sections": [
       {
@@ -1011,8 +995,7 @@ export const POSTS: ArticlePost[] = [
         "cons": [
           "Not compatible with canned or wet cat food.",
           "Aggressive paper-chewers can shorten its lifespan."
-        ],
-        "embeddedProductId": "cat-amazing-interactive-treat-maze"
+        ]
       },
       {
         "heading": "4. PAWZ Road 51-Inch Collapsible Cat Play Tunnel — Best Ambush Hideout",
@@ -1029,8 +1012,7 @@ export const POSTS: ArticlePost[] = [
         "cons": [
           "Spot-clean only due to the spring-wire frame.",
           "Surface fabric gathers cat hair and benefits from an occasional pass with a hair roller."
-        ],
-        "embeddedProductId": "pawz-road-collapsible-cat-play-tunnel"
+        ]
       },
       {
         "heading": "Building a Simple Weekly Play Rotation",
@@ -1079,7 +1061,6 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "Smart, space-saving enrichment picks—window perches, foldable tunnels, compact tracks, and hunting feeders—that turn small apartments into thriving feline territory.",
     "featuredProductIds": [
       "kh-ez-mount-window-bed",
-      "pawz-road-collapsible-cat-play-tunnel",
       "doc-and-phoebes-indoor-hunting-feeder",
       "catstages-tower-of-tracks"
     ],
@@ -1135,8 +1116,7 @@ export const POSTS: ArticlePost[] = [
         "cons": [
           "Spot-clean only (cannot go in a washing machine).",
           "Extended 51-inch length needs clear hallway or living room space while open."
-        ],
-        "embeddedProductId": "pawz-road-collapsible-cat-play-tunnel"
+        ]
       },
       {
         "heading": "3. Doc & Phoebe's Indoor Hunting Cat Feeder Kit — Best Zero-Clutter Daily Workout",
@@ -1331,8 +1311,6 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "Stop buying cat beds your cat ignores. Learn how to match sleeping postures, room temperatures, and materials to beds your cat will actually use daily.",
     "featuredProductIds": [
       "best-friends-by-sheri-calming-donut-cuddler",
-      "meowfia-premium-merino-wool-cat-cave",
-      "bedsure-cat-cave-lounge-cube",
       "kh-ez-mount-window-bed"
     ],
     "sections": [
@@ -1354,15 +1332,13 @@ export const POSTS: ArticlePost[] = [
         "heading": "The Covert Burrower (\"Under-the-Blanket\" Sleeper)",
         "paragraphs": [
           "Some cats—especially shy rescues, hair-thin breeds, or cats living in lively households—sleep deepest when they have a solid roof overhead and only one doorway to monitor. Enclosed caves shine here. If you prefer natural, breathable fibers with no synthetic odor, the hand-felted Meowfia Premium Merino Wool Cat Cave lets cats tuck completely out of sight—or smash the dome flat when they feel like lounging in the open."
-        ],
-        "embeddedProductId": "meowfia-premium-merino-wool-cat-cave"
+        ]
       },
       {
         "heading": "The Indecisive Switch-Hitter",
         "paragraphs": [
           "Many cats want a sheltered hideaway when the vacuum cleaner turns on and an elevated lookout pad an hour later. A sturdy structural cube like the Bedsure Cat Cave Lounge Cube satisfies both moods without taking up extra room, giving you a cozy ground-level cave underneath and a cushioned roof pad on top."
-        ],
-        "embeddedProductId": "bedsure-cat-cave-lounge-cube"
+        ]
       },
       {
         "heading": "The Sunbeam Sprawler",
@@ -1578,7 +1554,6 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "A patient, stress-free 7-day transition guide to help hesitant or noise-sensitive indoor cats accept and love a circulating water fountain.",
     "featuredProductIds": [
       "veken-stainless-steel-cat-water-fountain",
-      "catit-flower-cat-water-fountain",
       "necoichi-extra-wide-raised-ceramic-bowl"
     ],
     "sections": [
@@ -1689,9 +1664,7 @@ export const POSTS: ArticlePost[] = [
     "excerpt": "Everyday routines, foraging games, sensory stations, and low-cost environmental tweaks that turn restless indoor cats into calm, satisfied companions.",
     "featuredProductIds": [
       "go-cat-da-bird-feather-wand",
-      "cat-amazing-interactive-treat-maze",
-      "doc-and-phoebes-indoor-hunting-feeder",
-      "pawz-road-collapsible-cat-play-tunnel"
+      "doc-and-phoebes-indoor-hunting-feeder"
     ],
     "sections": [
       {
@@ -1729,8 +1702,7 @@ export const POSTS: ArticlePost[] = [
         "paragraphs": [
           "Cats are hardwired to notice novelty and tune out static scenery. Gather every solo toy in your home into a sealed closet bin—bonus points if you keep a small sealed cloth pouch of dried catnip inside the bin so toys absorb a gentle herbal scent.",
           "Put out only two solo items at a time, such as the Catstages Tower of Tracks and a pair of crinkle balls. Five days later, tuck those away and pop open the PAWZ Road 51-Inch Collapsible Tunnel with a puzzle maze. Your cat gets the thrill of \"new\" toys every single week without spending another dime."
-        ],
-        "embeddedProductId": "pawz-road-collapsible-cat-play-tunnel"
+        ]
       },
       {
         "heading": "4. Create Free Sensory \"Cat TV\" Stations",
@@ -1805,9 +1777,8 @@ export const POSTS: ArticlePost[] = [
     "coverImage": "https://images.pexels.com/photos/40933354/pexels-photo-40933354.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "excerpt": "How to design a low-odor, low-tracking indoor litter station using proven odor-sealing pails, paw-friendly mats, and smart placement rules.",
     "featuredProductIds": [
-      "litter-genie-plus-disposal-system",
-      "gorilla-grip-cat-litter-trapping-mat",
-      "chomchom-roller-pet-hair-remover"
+      "chomchom-roller-pet-hair-remover",
+      "furminator-cat-undercoat-deshedding-tool"
     ],
     "sections": [
       {
@@ -1828,8 +1799,7 @@ export const POSTS: ArticlePost[] = [
           "A physical air-lock clamp between the top lid and lower storage chamber (flip-top trash cans without an inner seal release a cloud of odor every time you open them).",
           "Antimicrobial interior walls that wipe down easily whenever you swap refill cartridges.",
           "Easy availability of replacement barrier bags."
-        ],
-        "embeddedProductId": "litter-genie-plus-disposal-system"
+        ]
       },
       {
         "heading": "Buying Pillar 2: Choose a Mat Your Cat Will Actually Walk Across",
@@ -1842,8 +1812,7 @@ export const POSTS: ArticlePost[] = [
           "Size up: Choose a mat that extends at least 18 to 24 inches in front of the box exit so your cat takes two full steps across it.",
           "Keep a handheld vacuum nearby: A quick ten-second pass with a crevice nozzle once or twice a week lifts trapped dust effortlessly, and you can shake or rinse the mat outdoors monthly.",
           "Flatten on arrival: If your mat ships rolled or folded, lay a couple of heavy books on the corners overnight so the edges sit flush."
-        ],
-        "embeddedProductId": "gorilla-grip-cat-litter-trapping-mat"
+        ]
       },
       {
         "heading": "Buying Pillar 3: Smart Box Placement & Hygiene Habits",

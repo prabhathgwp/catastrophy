@@ -75,59 +75,6 @@ export const PRODUCTS: AffiliateProduct[] = [
     "whoItsFor": "Cat parents willing to spend 10 to 15 minutes a day running interactive hunt-catch-eat sessions to burn off evening energy."
   },
   {
-    "id": "cat-amazing-interactive-treat-maze",
-    "slug": "cat-amazing-interactive-treat-maze",
-    "asin": "B009R3SFBC",
-    "name": "Cat Amazing Classic Interactive Treat Maze",
-    "brand": "Cat Amazing",
-    "category": "Play",
-    "priceTier": "Budget-Friendly",
-    "image": "/images/prod-toys.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B009R3SFBC?tag=catastrophy02-20",
-    "shortDescription": "A clever multi-chamber cardboard puzzle box that turns dry kibble or small toys into a rewarding mental foraging workout.",
-    "editorNote": "Mental fatigue is often just as valuable as physical sprinting for indoor cats, and our research into puzzle enrichment repeatedly pointed to the Cat Amazing Classic Treat Maze. Instead of a single shallow tray, it divides its interior into three progressive chambers so cats learn to drag items from harder alcoves toward larger exit holes.",
-    "bestFor": [
-      "Bored Indoor Cats",
-      "Fast Eaters",
-      "Mental Enrichment",
-      "Kittens"
-    ],
-    "features": [
-      "Three distinct difficulty sections (Beginner, Intermediate, and Advanced) inside one box",
-      "Made from heavy-duty, recyclable corrugated cardboard with plant-based inks",
-      "Strategic paw cutouts encourage fishing, scooping, and problem-solving",
-      "Folds together without glue, tape, or tools in a few minutes"
-    ],
-    "whoItsFor": "Smart, easily bored indoor cats that finish meals in seconds or wake owners early looking for mental stimulation."
-  },
-  {
-    "id": "pawz-road-collapsible-cat-play-tunnel",
-    "slug": "pawz-road-collapsible-cat-play-tunnel",
-    "asin": "B0C36RQR4C",
-    "name": "PAWZ Road 51-Inch Collapsible Cat Play Tunnel",
-    "brand": "PAWZ Road",
-    "category": "Play",
-    "priceTier": "Mid-Range",
-    "badge": "Best Premium",
-    "image": "/images/article-play.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0C36RQR4C?tag=catastrophy02-20",
-    "shortDescription": "A roomier, soft-lined collapsible tunnel that doubles as an ambush runway during zoomies and a quiet hideout for shy cats, then folds flat for storage.",
-    "editorNote": "Ambush play sits right at the heart of feline hunting behavior, and a long tunnel gives indoor cats a safe way to stalk, hide, and burst out during evening bursts of energy. In our comparison of collapsible tunnels, the PAWZ Road 51-inch model stood out for its softer fabric finish and wider entry diameter.",
-    "bestFor": [
-      "Shy Cats",
-      "Apartment Living",
-      "Multi-Cat Chase Games",
-      "Large Cats"
-    ],
-    "features": [
-      "Generous 51-inch length with a wide diameter accommodating larger adult cats",
-      "Soft suede-like exterior with crinkle sound lining and center peekaboo hole",
-      "Spring-steel wire frame pops open immediately and folds down flat",
-      "Hanging pom-pom toy at the entrance for batting and ambush play"
-    ],
-    "whoItsFor": "Apartment cat owners and multi-cat households looking for an ambush play tunnel that blends into home decor and stows away easily."
-  },
-  {
     "id": "smartcat-ultimate-scratching-post",
     "slug": "smartcat-ultimate-scratching-post",
     "asin": "B000634MH8",
@@ -179,33 +126,6 @@ export const PRODUCTS: AffiliateProduct[] = [
       "Includes organic catnip pouch to encourage immediate exploration"
     ],
     "whoItsFor": "Cats that love scratching rugs, carpets, or low ottomans and enjoy curling up on cardboard right afterward."
-  },
-  {
-    "id": "yaheetech-54-inch-cat-tree-tower",
-    "slug": "yaheetech-54-inch-cat-tree-tower",
-    "asin": "B07RYMM738",
-    "name": "Yaheetech 54-Inch Multi-Level Cat Tree Tower",
-    "brand": "Yaheetech",
-    "category": "Living",
-    "priceTier": "Premium",
-    "badge": "Best Premium",
-    "image": "/images/prod-tower.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B07RYMM738?tag=catastrophy02-20",
-    "shortDescription": "A well-balanced 54-inch multi-level climbing tower packed with sisal posts, twin condos, and three top perches for vertical territory without overwhelming a room.",
-    "editorNote": "Vertical space expands an indoor cat's territory dramatically, reducing stress in smaller homes and multi-cat apartments. Looking across owner reviews of mid-sized cat trees, the Yaheetech 54-Inch Multi-Level Cat Tree stands out for combining a modest floor footprint with plenty of elevated lookout spots.",
-    "bestFor": [
-      "Multi-Cat Homes",
-      "Climbers",
-      "Window Watchers",
-      "Kittens & Adults"
-    ],
-    "features": [
-      "54-inch height featuring three elevated padded perches and two enclosed condos",
-      "Multiple sisal-wrapped posts plus a sisal scratching ramp",
-      "Engineered wood frame covered in soft plush fabric with included wall anti-tip strap",
-      "Compact 20 x 20 inch base footprint suits apartments and corners"
-    ],
-    "whoItsFor": "Single- or two-cat homes with average-sized climbers who want elevated window perches, cozy hideaways, and vertical play in one piece."
   },
   {
     "id": "smartykat-superscratcher-double-wide",
@@ -262,33 +182,6 @@ export const PRODUCTS: AffiliateProduct[] = [
     "whoItsFor": "Indoor cats obsessed with birds, squirrels, and afternoon sunbeams—especially in apartments where floor space is limited."
   },
   {
-    "id": "bedsure-cat-cave-lounge-cube",
-    "slug": "bedsure-cat-cave-lounge-cube",
-    "asin": "B079844872",
-    "name": "Bedsure Cat Cave & Dual-Level Lounge Cube",
-    "brand": "Bedsure",
-    "category": "Living",
-    "priceTier": "Budget-Friendly",
-    "badge": "Best Budget",
-    "image": "/images/prod-lounger.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B079844872?tag=catastrophy02-20",
-    "shortDescription": "A clever two-in-one foldable cat cube offering an enclosed hideaway below, a cushioned lookout pad on top, and a side scratching board.",
-    "editorNote": "Cats change sleeping moods throughout the day: hidden and protected when guests arrive, perched out in the open when the house is quiet. The Bedsure Cat Cave Cube handles both preferences cleanly in a tidy footprint that fits beside a desk or end table.",
-    "bestFor": [
-      "Shy Cats",
-      "Multi-Cat Homes",
-      "Budget Setups",
-      "Burrowers"
-    ],
-    "features": [
-      "Two-level design combines a sheltered bottom den with an open top lounge cushion",
-      "Lightweight MDF structural panels fold completely flat in seconds for travel or storage",
-      "Reversible inner cushions—plush fleece for cooler months and breathable fabric for warmer days",
-      "Side-mounted sisal scratching panel and hanging plush ball add light engagement"
-    ],
-    "whoItsFor": "Newly adopted cats, shy burrowers, and budget-conscious cat parents wanting both a private den and an elevated nap pad."
-  },
-  {
     "id": "best-friends-by-sheri-calming-donut-cuddler",
     "slug": "best-friends-by-sheri-calming-donut-cuddler",
     "asin": "B01MV0IX66",
@@ -313,33 +206,6 @@ export const PRODUCTS: AffiliateProduct[] = [
       "Water- and dirt-resistant bottom helps protect floors; entire bed is machine washable"
     ],
     "whoItsFor": "Cats that curl into tight croissants, seek out fleece throws, or benefit from soft, draft-blocking bolsters in cooler rooms."
-  },
-  {
-    "id": "meowfia-premium-merino-wool-cat-cave",
-    "slug": "meowfia-premium-merino-wool-cat-cave",
-    "asin": "B078NJPCHZ",
-    "name": "Meowfia Premium Merino Wool Felt Cat Cave",
-    "brand": "Meowfia",
-    "category": "Living",
-    "priceTier": "Premium",
-    "badge": "Best Premium",
-    "image": "/images/prod-lounger.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B078NJPCHZ?tag=catastrophy02-20",
-    "shortDescription": "A handcrafted 100% Merino wool cocoon that breathes naturally year-round, resists synthetic odors, and flattens into a padded wool mat whenever your cat prefers.",
-    "editorNote": "Cats often show an uncanny preference for natural wool sweaters over synthetic pet beds, likely thanks to wool's subtle lanolin scent and warm, breathable grip. The Meowfia Premium Merino Wool Cat Cave taps directly into that preference with a thick, hand-felted dome.",
-    "bestFor": [
-      "Natural-Material Lovers",
-      "Burrowers",
-      "Shy Cats",
-      "Design-Conscious Homes"
-    ],
-    "features": [
-      "Hand-felted from 100% natural Merino wool with no synthetic fabrics or harsh dyes",
-      "Naturally temperature-regulating—cozy in winter and breathable in milder seasons",
-      "Flexible dome works upright as a private cave or pressed flat as a cushioned wool pad",
-      "Large size accommodates medium to big adult cats comfortably"
-    ],
-    "whoItsFor": "Cat parents looking for a plastic-free, breathable hideaway cave that doubles as refined home decor."
   },
   {
     "id": "veken-stainless-steel-cat-water-fountain",
@@ -368,32 +234,6 @@ export const PRODUCTS: AffiliateProduct[] = [
       "Visible front water-level window lets you check fill level at a glance"
     ],
     "whoItsFor": "Cat parents looking to encourage better daily hydration with a hygienic stainless steel fountain that is straightforward to keep clean."
-  },
-  {
-    "id": "catit-flower-cat-water-fountain",
-    "slug": "catit-flower-cat-water-fountain",
-    "asin": "B0146QXOB0",
-    "name": "Catit Flower Cat Water Fountain (3L)",
-    "brand": "Catit",
-    "category": "Dining",
-    "priceTier": "Mid-Range",
-    "image": "/images/prod-fountain.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B0146QXOB0?tag=catastrophy02-20",
-    "shortDescription": "A compact, ergonomic 3-liter fountain with three distinct flow settings that wins over cats obsessed with drinking from bathroom taps.",
-    "editorNote": "The Catit Flower Fountain has remained a fixture in cat households for years because its elevated drinking dome solves a subtle discomfort many cats experience: crouching low into a narrow dish. By raising the water streams to a comfortable standing height, it mimics the posture cats use at a bathroom faucet.",
-    "bestFor": [
-      "Faucet Drinkers",
-      "Compact Spaces",
-      "Multi-Flow Testing",
-      "Indoor Cats"
-    ],
-    "features": [
-      "Compact 3-liter (100 fl oz) reservoir built from BPA-free components",
-      "Three adjustable flow settings: gentle bubbling top, calm streams, or multi-arc flower waterfall",
-      "Elevated drinking height reduces neck strain while keeping whiskers clear",
-      "Triple-action softening filter traps fur, debris, and tap water odors"
-    ],
-    "whoItsFor": "Owners of sink-obsessed cats who want a compact fountain with customizable stream heights and a large water reserve."
   },
   {
     "id": "necoichi-extra-wide-raised-ceramic-bowl",
@@ -502,59 +342,6 @@ export const PRODUCTS: AffiliateProduct[] = [
       "Ergonomic non-slip grip with protective edge cover for drawer storage"
     ],
     "whoItsFor": "Owners of double-coated or heavy-shedding cats looking for a once-a-week 10-minute grooming session during spring and autumn coat blowouts."
-  },
-  {
-    "id": "litter-genie-plus-disposal-system",
-    "slug": "litter-genie-plus-disposal-system",
-    "asin": "B007IRMTXE",
-    "name": "Litter Genie Plus Cat Litter Disposal System",
-    "brand": "Litter Genie",
-    "category": "Wellness",
-    "priceTier": "Budget-Friendly",
-    "image": "/images/prod-litter.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B007IRMTXE?tag=catastrophy02-20",
-    "shortDescription": "An odor-sealing bedside litter pail with a sliding air-lock handle that makes daily scooping effortless and keeps apartment rooms smelling fresh.",
-    "editorNote": "Consistent daily scooping is the single best habit for keeping cats happy with their litter box, and the Litter Genie Plus removes the friction that makes people put it off. Rather than tying up grocery bags every evening, you drop clumps into the top chute and pull the sliding handle to seal them below.",
-    "bestFor": [
-      "Apartment Living",
-      "Odor Control",
-      "Daily Scooping",
-      "Multi-Cat Homes"
-    ],
-    "features": [
-      "Sliding air-lock clamp seals used litter clumps inside the lower compartment",
-      "Seven-layer odor-barrier refill bags trap ammonia smells between trash days",
-      "Compact narrow footprint tucks discreetly right beside the litter box",
-      "Includes matching scoop, side scoop holder, and starter refill cartridge"
-    ],
-    "whoItsFor": "Apartment dwellers and busy cat owners who want a clean, zero-odor daily scooping workflow right next to the litter box."
-  },
-  {
-    "id": "gorilla-grip-cat-litter-trapping-mat",
-    "slug": "gorilla-grip-cat-litter-trapping-mat",
-    "asin": "B073P53X46",
-    "name": "Gorilla Grip Cat Litter Trapping Mat",
-    "brand": "Gorilla Grip",
-    "category": "Wellness",
-    "priceTier": "Budget-Friendly",
-    "badge": "Best Budget",
-    "image": "/images/prod-litter.jpg",
-    "amazonUrl": "https://www.amazon.com/dp/B073P53X46?tag=catastrophy02-20",
-    "shortDescription": "A heavy-duty, paw-friendly mesh litter mat with deep trapping grooves and a waterproof non-slip backing that keeps scattered granules off bare floors.",
-    "editorNote": "Half the battle with litter tracking is choosing a mat your cat will actually step on. Stiff plastic grates feel uncomfortable on paw pads, causing cats to leap straight over them and scatter litter even farther. The Gorilla Grip Cat Litter Trapping Mat avoids that trap with a cushioned, springy mesh weave.",
-    "bestFor": [
-      "Tracking Control",
-      "Hardwood & Tile Floors",
-      "Sensitive Paws",
-      "Multi-Cat Homes"
-    ],
-    "features": [
-      "Deep textured mesh weave gently dislodges litter granules from cat paws on exit",
-      "Waterproof, slip-resistant backing stays flat and protects hardwood floors",
-      "Soft, flexible PVC-free feel is comfortable for sensitive paws so cats do not jump over it",
-      "Available in multiple generous sizes to span wide litter box entries"
-    ],
-    "whoItsFor": "Anyone tired of stepping on stray litter grains around the house—especially in homes with hardwood, laminate, or tile flooring."
   }
 ];
 

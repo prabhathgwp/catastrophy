@@ -119,6 +119,77 @@
     ]
   },
   {
+    "slug": "two-cats-two-shootings-one-10000-question",
+    "issueNumber": "WELLNESS · FEATURE",
+    "title": "Two Cats. Two Shootings. One $10,000 Question",
+    "subtitle": "When two feline companions share a home, unexpected health scares can test the bond between guardian and cat. This editorial explores how to navigate veterinary decisions with clarity and calm.",
+    "category": "Wellness",
+    "author": {
+      "name": "Catastrophy Editorial",
+      "role": "Research & Care Desk"
+    },
+    "date": "December 9, 2026",
+    "publishedDate": "2026-12-09",
+    "readTime": "5 min read",
+    "coverImage": "https://images.pexels.com/photos/41246932/pexels-photo-41246932.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "excerpt": "When two feline companions share a home, unexpected health scares can test the bond between guardian and cat. This editorial explores how to navigate veterinary decisions with clarity and calm.",
+    "featuredProductIds": [
+      "chomchom-roller-pet-hair-remover",
+      "furminator-cat-undercoat-deshedding-tool"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "Living with more than one cat brings double the purrs, double the play, and occasionally, double the concern. When health issues arise simultaneously, the emotional and financial weight can feel overwhelming. Recently, a viral discussion highlighted a startling scenario: two cats presenting with sudden symptoms, a startling comparison to \"shootings\" in its suddenness, and a looming question about a $10,000 treatment path. While the specifics vary, the core dilemma is familiar to many guardians: how do we make the best medical choices for our beloved companions when the stakes are high?",
+          "The conversation often begins with a single observation. A cat that once greeted you at the door with enthusiasm may suddenly become lethargic. Another may exhibit strange behaviors or physical symptoms. When these events happen in quick succession, it is natural to feel a surge of panic. The immediate instinct is to seek a quick fix, a magic tablet that will restore health overnight. In the realm of feline medicine, products like Capstar often come to mind. Capstar, containing the active ingredient nitenpyram, is well-known as a fast-acting oral treatment designed to kill adult fleas on cats and dogs. It works swiftly, typically beginning to work within thirty minutes, offering relief from the discomfort of flea infestations.",
+          "However, the recent discussion surrounding Capstar has shifted focus. The active ingredient, nitenpyram, is now being explored for broader roles in feline care, specifically in the treatment and management of certain parasitic conditions. It is a reminder that veterinary pharmacology is ever-evolving. While Capstar remains a valuable tool for flea eradication, it is not a panacea for all ailments. The sudden onset of symptoms that some guardians described with vivid, urgent language underscores the importance of understanding exactly what ails our cats before reaching for any medication."
+        ],
+        "pullQuote": "A critical takeaway from any health scare is this: never administer any medication, including fast-acting flea treatments like Capstar, without explicit guidance from your veterinarian. What works for one cat may be unnecessary or inappropriate for another, especially when underlying health conditions are present."
+      },
+      {
+        "heading": "Understanding the Root Cause",
+        "paragraphs": [
+          "When two cats fall ill, the temptation to treat both identically is strong. After all, they share the same environment, the same diet, and often the same routine. However, feline physiology is individual. One cat may have a sensitivity that the other does not. The sudden symptoms some guardians refer to as \"shootings\" are often a signal from the body that something is amiss internally. It could be a reaction to an environmental toxin, a sudden onset of infection, or a chronic condition that has flared up.",
+          "Veterinarians emphasize that a thorough diagnostic workup is the only way to truly understand what is happening. Blood work, urinalysis, and sometimes imaging are the tools that separate a guess from a diagnosis. In the face of a $10,000 treatment question, these initial steps are the most cost-effective investments you can make. They provide the map that guides subsequent decisions, ensuring that any money spent on treatment is targeted and effective rather than speculative."
+        ],
+        "embeddedProductId": "chomchom-roller-pet-hair-remover"
+      },
+      {
+        "heading": "Practical Tips for Cat Guardians",
+        "paragraphs": [],
+        "bullets": [
+          "Observe and Document: Keep a simple log of when symptoms started, what they looked like, and any changes in appetite or litter box habits. This record is invaluable to your vet.",
+          "Isolate if Necessary: If one cat is contagious, separate them temporarily to prevent spread, while you arrange for veterinary care for both.",
+          "Ask About Alternatives: If a treatment plan feels financially out of reach, discuss all options with your vet. There may be phased approaches, different medications, or supportive care that achieves the same goals at a lower immediate cost.",
+          "Consider Pet Insurance: For multi-cat households, insurance can be a safety net. Look into plans that cover accidents and illnesses for each cat, potentially mitigating the kind of $10,000 decision in the future."
+        ]
+      },
+      {
+        "heading": "Is Capstar safe for all cats?",
+        "paragraphs": [
+          "Capstar is generally safe for most cats when used according to label directions and weight requirements. However, it is specifically formulated for flea treatment. Using it for other purposes without veterinary approval can be risky. Always consult your vet to ensure the medication matches the specific health need."
+        ]
+      },
+      {
+        "heading": "How can I afford unexpected vet bills for two cats?",
+        "paragraphs": [
+          "Financial preparedness is key. Start by researching pet insurance options while your cats are young and healthy. Additionally, many veterinary clinics offer payment plans or partner with third-party financing services. It is always worth asking; most vets want to treat your pets and will work with you to find a solution."
+        ]
+      },
+      {
+        "heading": "What should I do if symptoms appear suddenly in both cats?",
+        "paragraphs": [
+          "If both cats exhibit sudden, severe symptoms, contact your veterinarian or an emergency clinic immediately. Do not attempt to medicate them on your own. Describe the symptoms clearly over the phone so the clinic can prepare the appropriate diagnostics. Quick, professional assessment is the best way to ensure both cats receive the care they need without unnecessary delay.",
+          "---",
+          "Navigating the intersection of feline health, unexpected costs, and the love we have for our pets is never simple. But by staying informed, observing our cats closely, and maintaining a strong partnership with our veterinary professionals, we can face the $10,000 question with confidence and care, ensuring that both our companions thrive.",
+          "---",
+          "Category: Cat Care",
+          "Reading Time: 5 minutes"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "so-much-for-a-silent-night-with-these-christmas-cat-antics",
     "issueNumber": "WELLNESS · FEATURE",
     "title": "So Much For A Silent Night With These 11 Christmas Cat Antics",

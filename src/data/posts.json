@@ -119,6 +119,79 @@
     ]
   },
   {
+    "slug": "santa-claws-feline-friendly-festive-foods",
+    "issueNumber": "DINING · FEATURE",
+    "title": "Santa Claws Is Coming To Town With Some Feline-Friendly Festive Foods",
+    "subtitle": "Christmas dinner fills the house with seasonal smells, and cats tend to notice every one of them. A cat's strong sense of smell can lead to begging, and it is natural to want to share a little of the feast. The good news is that a few carefully chosen foods can be safe, while others pose serious risks.",
+    "category": "Dining",
+    "author": {
+      "name": "Catastrophy Editorial",
+      "role": "Research & Care Desk"
+    },
+    "date": "December 16, 2026",
+    "publishedDate": "2026-12-16",
+    "readTime": "7 min read",
+    "coverImage": "https://images.pexels.com/photos/28879553/pexels-photo-28879553.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "excerpt": "Christmas dinner fills the house with seasonal smells, and cats tend to notice every one of them. A cat's strong sense of smell can lead to begging, and it is natural to want to share a little of the feast. The good news is that a few carefully chosen foods can be safe, while others pose serious risks.",
+    "featuredProductIds": [
+      "veken-stainless-steel-cat-water-fountain",
+      "necoichi-extra-wide-raised-ceramic-bowl",
+      "doc-and-phoebes-indoor-hunting-feeder"
+    ],
+    "sections": [
+      {
+        "paragraphs": [
+          "The holiday season brings twinkling lights, the scent of pine, and the comforting aroma of a festive feast. For cat guardians, this time of year also means navigating a house full of tempting smells that our feline friends are all too eager to investigate. A cat's sense of smell is roughly fourteen times more sensitive than ours, making the Christmas buffet an irresistible siren song. While the urge to share a morsel from our plates is natural, the reality of feline nutrition during the holidays requires a discerning eye. Many traditional holiday foods are safe for humans but can be dangerous for cats. Understanding which treats are feline-friendly and which to avoid ensures that the season remains joyful for every member of the household, whiskers included."
+        ]
+      },
+      {
+        "heading": "Foods to Approach With Caution",
+        "paragraphs": [
+          "Before slipping a piece of turkey or a spoonful of stuffing under the table, it is essential to recognize the ingredients that can cause harm. Many holiday staples contain hidden threats for cats. Onions, garlic, and chives, often found in stuffing and gravies, can damage a cat's red blood cells and lead to anemia. Even small, repeated amounts can be toxic over time. Similarly, rich, fatty foods such as buttery mashed potatoes or skin-on turkey can trigger pancreatitis, a painful and potentially serious inflammation of the pancreas. Bones, particularly cooked poultry bones, are another hazard; they can splinter and cause choking or internal blockages. Alcohol, of course, is strictly off-limits, as even a small amount can cause severe toxicity in a cat's smaller system. Being aware of these risks is the first step toward a safe holiday season."
+        ],
+        "pullQuote": "A practical editorial takeaway: When in doubt, stick to plain, unseasoned protein. A small piece of plain, cooked turkey breast—free of skin, bones, and gravy—is often the safest way to include your cat in the festivities without compromising their health.",
+        "embeddedProductId": "veken-stainless-steel-cat-water-fountain"
+      },
+      {
+        "heading": "Feline-Friendly Festive Options",
+        "paragraphs": [
+          "Not all holiday fare is forbidden. There are several options that can be shared in moderation, provided they are prepared simply. Plain, cooked turkey or chicken, free of seasoning, skin, and bones, offers a lean source of protein that most cats find delectable. A small spoonful of plain pumpkin puree (not the spiced pie filling) can be soothing for a cat's digestion and provides a bit of fiber. Steamed green beans or carrots, offered plain, can be a crunchy, low-calorie treat. Even a tiny taste of plain cooked fish, such as salmon or tuna, can be a special indulgence, though fish should not become a regular part of the diet due to potential mercury levels and thiamine deficiency risks if overfed. These options allow guardians to include their cats in the sensory experience of the meal without exposing them to unnecessary risk."
+        ],
+        "bullets": [
+          "Plain, cooked turkey or chicken breast: Ensure it is unseasoned, skinless, and boneless.",
+          "Plain pumpkin puree: A teaspoon can aid digestion; avoid pie filling with added sugar and spices.",
+          "Steamed green beans or carrots: Offer plain, without butter or salt.",
+          "Such as salmon or tuna, given only occasionally."
+        ]
+      },
+      {
+        "heading": "Creating a Calm Festive Environment",
+        "paragraphs": [
+          "The hustle and bustle of holiday gatherings can be stressful for a cat who prefers routine. New faces, loud noises, and changes to the household layout can cause anxiety. Providing a quiet sanctuary—a separate room or a cozy corner with their favorite bed—allows a cat to retreat if the festivities become overwhelming. Maintaining regular feeding times and ensuring fresh water is available prevents a cat from seeking food out of stress or boredom. For the curious cat who loves to investigate the Christmas tree, securing ornaments and avoiding tinsel can prevent accidental ingestion. A calm cat is a happy cat, and a happy cat is more likely to show interest in festive treats in a relaxed, safe manner."
+        ],
+        "pullQuote": "Editorial insight: Respecting a cat's need for space during chaotic holiday moments is as important as the food we choose to share. A stressed cat's digestive system is more sensitive, and a peaceful environment supports overall well-being."
+      },
+      {
+        "heading": "Is it safe to give my cat a small piece of ham during the holidays?",
+        "paragraphs": [
+          "Ham and other cured meats are generally high in sodium and often contain preservatives that are not suitable for feline consumption. Excessive salt can lead to electrolyte imbalances and increased thirst or urination. It is best to avoid ham and stick to plain, cooked poultry options that are lower in sodium and more aligned with a cat's dietary needs."
+        ]
+      },
+      {
+        "heading": "What should I do if my cat ingests something potentially toxic, like onion or chocolate?",
+        "paragraphs": [
+          "If you suspect your cat has consumed a harmful substance, contact your veterinarian or an animal poison control center immediately. Do not wait for symptoms to appear, as some toxins have a delayed effect. Having the packaging or a list of ingredients on hand can help the veterinary professional provide the most accurate guidance and treatment."
+        ]
+      },
+      {
+        "heading": "Can cats have a taste of cranberry sauce?",
+        "paragraphs": [
+          "Plain cranberries in small amounts are generally safe, but most commercial cranberry sauces are loaded with sugar and may contain ingredients like grapes or raisins, which are toxic to cats. If you wish to share a cranberry flavor, offer a tiny piece of fresh, raw cranberry or ensure the sauce is xylitol-free and unseasoned, though moderation is still key."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "black-cat-chooses-home-feline-companionship",
     "issueNumber": "WELLNESS · FEATURE",
     "title": "When a Black Cat Chooses You: Embracing the Unexpected Gift of Feline Companionship",
